@@ -1,0 +1,5 @@
+name: "muse_storyboard"
+title: "Muse storyboard"
+description: "Turns a micro drama script into the nine-column shot list and a storyboard of one Muse Image frame per shot, approved before any video is made."
+category: "Work and knowledge"
+include_in_prompt: true

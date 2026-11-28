@@ -1,0 +1,14 @@
+# part = logline: put the logline in name_or_title
+"# part = character: id = lead, opponent or ally; name_or_title = name; a = want; b = obstacle; c = flaw; d = look; e = first_line"
+# part = episode: id = 1 to 6; name_or_title = episode title; a = hook; b = turn; c = cliffhanger; d = stakes (1 to 5); e = open_question
+part,id,name_or_title,a,b,c,d,e
+logline,,,,,,,
+character,lead,,,,,,
+character,opponent,,,,,,
+character,ally,,,,,,
+episode,1,,,,,,
+episode,2,,,,,,
+episode,3,,,,,,
+episode,4,,,,,,
+episode,5,,,,,,
+episode,6,,,,,,

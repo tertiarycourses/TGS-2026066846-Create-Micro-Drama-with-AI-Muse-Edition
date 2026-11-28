@@ -1,0 +1,5 @@
+name: "micro_drama_showrunner"
+title: "Micro drama showrunner"
+description: "Runs a vertical AI micro drama as a daily show, from the show folder and continuity notes to a finished episode, with a storyboard review and a clip approval before any video is made."
+category: "Work and knowledge"
+include_in_prompt: true

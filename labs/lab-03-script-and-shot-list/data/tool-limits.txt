@@ -1,0 +1,21 @@
+WHAT AI VIDEO DOES WELL AND WHERE IT BREAKS (as at 20 Nov 2026; tools change fast, so test one shot before you plan)
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+WRITE TO THESE STRENGTHS
+- One character, one action, 3 to 10 seconds.
+- Close-ups, inserts of hands and objects, slow camera moves.
+- Mood: light through shutters, steam, rain on a five-foot way.
+- A still image with a slow push-in, carried by voice-over.
+
+PLAN AROUND THESE WEAK SPOTS
+- Readable text (notices, phone screens, signs): type it in the editor instead.
+- Two or more characters interacting in one frame: shoot two singles.
+- The same face across shots: generate ONE character sheet and attach it to every shot.
+- Long takes with several actions: split them.
+- Exact lip-sync on long lines: keep lines short, or put the line over a reaction shot or as voice-over.
+- Hands doing fine work: frame wider, shorter, or cut away.
+
+THREE COVERAGE DECISIONS (one per shot)
+generate = the video model makes the shot.
+imply    = sound, a reaction or a cutaway tells it; nothing new is generated.
+editor   = built in CapCut: typed text, title cards, phone screens, the end card.

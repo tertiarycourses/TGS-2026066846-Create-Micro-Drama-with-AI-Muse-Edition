@@ -1,0 +1,6 @@
+beat,start_sec,end_sec,what_happens,purpose
+hook,0,3,Hands open a dented biscuit tin: recipe cards with one gap,an image that asks a question
+setup,3,20,Mei Lin alone in the dark shop; old photo of Ah Ma; she counts the cards again,who she is and what is missing
+turn,20,34,Darren at the door with the sale notice: 30 days,new information changes what she wants
+escalation,34,52,Mei Lin alone again; her phone buzzes: a voice note from Ah Ma,the stakes become personal
+cliffhanger,52,60,"Ah Ma's voice: 'Don't trust Vivian...' cut to black, end card",an open question that is not answered

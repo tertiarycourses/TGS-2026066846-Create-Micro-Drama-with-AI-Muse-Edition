@@ -1,0 +1,18 @@
+METRIC DEFINITIONS USED IN THIS LAB
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+retention_pct              the percentage of viewers still watching at that second. Second 0 is 100.
+viewed vs swiped away      retention at second 3: the share of viewers who stayed instead of swiping to the next video.
+completion rate            retention at the last second of the episode.
+engagement rate            (likes + comments + shares) divided by views.
+follow rate                follows divided by views.
+steepest drop              the largest fall in retention across any 6-second window AFTER second 3.
+                           The fall in the first three seconds is the swipe decision; it is read separately as viewed vs swiped away.
+
+HOW TO READ A DROP
+1. Note the seconds. 2. Find the beat on screen in data/beat-sheets-ep1-3.csv. 3. Name the cause: STRUCTURE, SCRIPT or EDIT.
+STRUCTURE = a beat is late, missing or in the wrong place.   SCRIPT = a line or scene does not earn its time.
+EDIT = pace, sound, captions or a visible join.
+
+The names of these metrics differ by platform. YouTube Studio shows 'Viewed vs swiped away' for Shorts; TikTok and Instagram report
+average watch time and the share who watched the full video. The reading method is the same.

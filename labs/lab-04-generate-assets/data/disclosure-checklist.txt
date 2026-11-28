@@ -1,0 +1,16 @@
+DISCLOSURE, RIGHTS AND LIKENESS CHECKLIST (read before you generate)
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+BEFORE YOU GENERATE
+[ ] No real person: no celebrity, politician, colleague or relative by name or by photo, unless you hold their written consent.
+[ ] No real brand, logo or shop sign, and no copyrighted character.
+[ ] No voice cloned from a real person without their written consent.
+[ ] Check your tool's terms for commercial use on the plan you are on.
+
+BEFORE YOU PUBLISH
+[ ] TikTok: creators must label AI-generated content that contains realistic images, audio or video. Switch on the AI-generated label.
+[ ] YouTube: disclose AI-generated or altered content that seems realistic (for example, a realistic scene that did not occur). Tick the altered-content box at upload.
+[ ] Say in the caption or the pinned comment that the series is AI-generated fiction.
+[ ] The client has approved the episode.
+
+Sources (checked 20 Nov 2026): support.tiktok.com "AI-generated content"; support.google.com/youtube/answer/14328491 "Disclosing use of GenAI content".

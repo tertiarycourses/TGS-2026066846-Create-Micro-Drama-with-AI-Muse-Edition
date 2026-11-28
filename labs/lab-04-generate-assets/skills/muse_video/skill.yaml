@@ -1,0 +1,5 @@
+name: "muse_video"
+title: "Muse video"
+description: "Generates the clips of a micro drama episode with Muse Video from the approved storyboard and the reference sheets, one shot per clip, and logs every version in the Prompt Log."
+category: "Work and knowledge"
+include_in_prompt: true

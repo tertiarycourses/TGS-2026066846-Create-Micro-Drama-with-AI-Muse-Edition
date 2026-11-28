@@ -1,0 +1,19 @@
+Episode 1  (60s, 48,200 views)
+  viewed vs swiped away (second 3): 71%
+  completion rate:                  41%
+  engagement rate:                  10.3%     follow rate: 1.7%
+  drop: second 13 to second 19, minus 11.0 points
+  drop: second 7 to second 13, minus 4.2 points
+Episode 2  (62s, 31,900 views)
+  viewed vs swiped away (second 3): 68%
+  completion rate:                  33%
+  engagement rate:                  8.4%     follow rate: 0.9%
+  drop: second 28 to second 34, minus 11.1 points
+  drop: second 22 to second 28, minus 3.8 points
+Episode 3  (58s, 24,600 views)
+  viewed vs swiped away (second 3): 59%
+  completion rate:                  30%
+  engagement rate:                  6.3%     follow rate: 0.4%
+  drop: second 43 to second 49, minus 9.0 points
+  drop: second 4 to second 10, minus 3.0 points
+RESULT: REPORT DONE. Now match each drop to data/beat-sheets-ep1-3.csv.

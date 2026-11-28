@@ -1,0 +1,5 @@
+name: "micro_drama_edit"
+title: "Micro drama edit"
+description: "Edits generated clips and voice files into a finished 1080x1920 vertical episode, by hand in CapCut or LahLah Video or with ffmpeg on Muse's computer, with the cinematic finish and the course edit decision list."
+category: "Work and knowledge"
+include_in_prompt: true

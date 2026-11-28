@@ -1,0 +1,27 @@
+# Changelog: Create Micro Drama with AI · Muse Edition (TGS-2026066846)
+
+## Muse Edition v1.0 · 28 November 2026
+Built from the main edition v2.0 (`../courseware/`). Same Course Proposal, learning outcomes, topics, timings, labs and assessment papers (v1.1, word for word). Meta Muse replaces Claude and Higgsfield.
+- Tools: Meta Muse for writing (Labs 1 to 3, 6), Muse Image for the sheets, Muse Video for the clips, Muse voices for every line (dubbed in the edit), ffmpeg on Muse's computer as the third editing route; CapCut stays the assessed timeline.
+- The Muse features the course teaches were tested live in the owner's account on 28 Nov 2026 (`reference/muse-test-28nov2026.md`; clips and stills in `labs/trainer-reference/muse-test/`). Findings now taught: attach the sheets to every clip; no speech inside clips; describe references by content (a named reference was printed on the tin); the camera ignores "static, top-down"; Muse voices have no Singapore accent; Muse's free plan has a weekly usage limit.
+- Topic 4: new slides from the test (Muse plans, draws and shoots in one chat; the Muse workflow's two stops; name the reference, get the name on screen; the real Shot 1 Prompt Log). Topic 5: Muse's rough cut. The toolkit and skills slides are rewritten.
+- Labs: Lab 4 prompts proven in Muse (tin sheet with ONE empty slot, Shot 1 refinements, Shot 6 with three references, voice lines with voice IDs); the reference Prompt Log holds the real test results.
+- Nine Muse skills in Muse's own custom-skill format (`skill.yaml` + `SKILL.md`), with a new `muse_voice`; `lahlah-drama` is dropped (Muse cannot reach an app on the learner's computer).
+
+# Main edition history
+
+## v2.0 · 28 November 2026
+Revamp in the house pitch design of TGS-2023037472 (Business Innovation with Agentic AI and AI Agents).
+- Deck `Create Micro Drama with AI-v2.0.pptx` (209 slides): topic openers with a pitch and the LO, a clickable course map (132 internal links), a room poll and a quote per topic, and a clickable three-question knowledge check per topic.
+- New teaching: the four moves (hook, build-up, escalation, cliffhanger), winning tropes, the five story rules, every cliffhanger is the next hook, signature details and voice cards, shot size and angles, close-ups for tension, camera moves, storyboard first, the three-panel character sheet (front without the head, back, face close-up), prop and location sheets, cinematic prompting, the Claude + Higgsfield workflow, cinematic finishing effects, three ways to edit (CapCut, LahLah Video, all in Claude), covers, the trailer, and free-to-paid monetisation. Figures checked in `reference/sources-v2.md`. The five reference tutorials are long videos, so (house rule, 7 Nov 2026) they are cited only in the trainer's speaker notes; their lessons are taught as native slides.
+- Nine Claude skills in `labs/skills/` (folders and zips), copied into the labs that use them; Lab Prompts page lists them.
+- Labs 2 to 6: new steps (story rules check, storyboard, character and prop sheets, series finish, covers, trailer and money plan); the files the checkers read are unchanged.
+- Assessment v1.1: only the four lab slide numbers in the PP paper and key changed; every question is word for word. FG and AP v2.
+
+## v1.0 · 20 November 2026
+First release, built from Course Proposal `CP_CASL_TIA_Create Micro Drama with AI V2`.
+- Deck `Create Micro Drama with AI-v1.0.pptx` (134 slides) in the Tertiary WSQ house design (ccdeck).
+- Lesson Plan and Learner Guide v1.0: six topics of 140 minutes, Day 1 9:00 AM to 5:00 PM, Day 2 9:00 AM to 7:00 PM.
+- Six labs on one series, The Kueh Heiress for Ondeh Days (fictional), with data, checker scripts and a Lab Prompts page.
+- Assessment v1: Written Exam (WA-SAQ, 7 questions, LO1 and LO6) and Practical Exam (PP, 4 tasks, LO2 to LO5).
+- Facilitator Guide and Assessment Plan v1.

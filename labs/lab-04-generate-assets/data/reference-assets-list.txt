@@ -1,0 +1,14 @@
+REFERENCE ASSETS FROM THE TRAINER'S MUSE TEST (28 Nov 2026; use them if you reach Muse's usage limit)
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+In labs/trainer-reference/muse-test/ (real Muse output; the sheet images are chat-size previews):
+MeiLinSheet.webp           character sheet v1: front without the head, back, face close-up (watch swaps wrists)
+MeiLinSheet-v2.webp        character sheet v2: the watch on her left wrist in every panel (accepted)
+TinSheet.webp              prop sheet v1: six views of the tin (the single empty slot is not clear)
+ShopNight.webp             the empty shop at night, three-quarter view, vertical 9:16
+shot-01-hook-muse.mp4      Shot 1 v1, no references: a different tin, older hands (10 s)
+shot-01-hook-v2-muse.mp4   Shot 1 v2, tin attached: right tin and hands, but "TinSheet" printed on the tin (10 s)
+shot-06-meilin-muse.mp4    Shot 6, three sheets attached: face, shirt, watch, tin and shop match (5 s)
+rough-cut-muse.mp4         Muse's ffmpeg rough cut: Shot 1 + Shot 6 + Mei Lin's voice + caption + freeze + end card (10 s)
+Voices used: Mei Lin = Paloma (speed 115), Ah Ma = Myrtle (speed 80), Darren = Twenty (speed 110).
+Built in the editor: the 1978 photograph push-in (shot 3), the sale notice (shot 5), the phone waveform (shot 7), the end card.

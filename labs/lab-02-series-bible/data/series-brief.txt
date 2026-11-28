@@ -1,0 +1,30 @@
+SERIES BRIEF: THE KUEH HEIRESS
+Client: Ondeh Days, a heritage kueh shop at Joo Chiat, Singapore (fictional)
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+THE SHOP
+Ondeh Days has sold hand-made kueh from the same shophouse since 1978. It was founded by Tan Siew Eng, "Ah Ma".
+Best seller: ondeh-ondeh with gula melaka, 6 pieces for SGD 4.80. The shop has two staff and no marketing budget to speak of.
+
+WHAT THE CLIENT WANTS
+A six-episode vertical micro drama that makes people under 35 care about the shop. Not an advertisement.
+Episodes of 60 to 75 seconds, released daily at 8.00 pm for six days on TikTok, Instagram Reels and YouTube Shorts.
+Success after one week: Episode 1 completion rate of 35% or more, and 1,500 new followers across the three platforms.
+
+STORY INGREDIENTS YOU MAY USE (all fictional)
+- Mei Lin Tan, 27, fintech analyst, Ah Ma's granddaughter. She has not baked since she was twelve.
+- A dented biscuit tin of handwritten recipe cards. One card is missing: the ondeh-ondeh.
+- Vivian Lau, 52, founder of the KuehLab chain, once Ah Ma's apprentice.
+- Darren Koh, 30, property agent and the landlord's son. He ate Ah Ma's kueh every week for ten years.
+- The shophouse will be sold in 30 days.
+
+BRAND RULES
+1. The shop is the setting, not the hero. The product appears on screen at most twice an episode and is never described by a character.
+2. No health claims and no halal claims.
+3. No real people, no real brands, no real shop names other than the fictional ones above.
+4. Everything is AI-generated or AI-assisted: switch on each platform's AI label when you publish.
+5. Nothing is published without the client's approval.
+
+PRODUCTION LIMITS
+Three speaking characters. Two locations: the shop interior and the five-foot way outside.
+Tools: Meta Muse for writing, images (Muse Image), video (Muse Video) and voice, CapCut or Muse's ffmpeg for the edit.

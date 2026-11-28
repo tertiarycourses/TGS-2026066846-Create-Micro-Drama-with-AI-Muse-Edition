@@ -1,0 +1,13 @@
+shot,in_sec,out_sec,length_sec,reason_for_the_cut,continuity_fix
+1,0,3,3,cut the moment the gap is seen: the question is asked,
+2,3,11,8,cut on her finger stopping at the gap,
+3,11,20,9,photo ends when the voice-over line ends,
+4,20,27,7,cut on his hand reaching out: the paper finishes the move in shot 5,"flipped shot 4 so Darren looks screen-left, towards Mei Lin"
+5,27,34,7,hold the notice long enough to read twice,
+6,34,44,10,phone buzz starts 10 frames before the cut to pull us into shot 7,matched colour of shots 2 and 6: same warm adjustment pasted on both
+7,44,53,9,waveform holds while Ah Ma speaks,
+8,53,60,7,cut to black on the half-finished word,
+META:captions_in_safe_zone,,,,yes,
+META:dialogue_peak_db,,,,-6,
+META:music_below_dialogue_db,,,,15,
+META:export,,,,1080x1920 30fps mp4,

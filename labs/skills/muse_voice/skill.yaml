@@ -1,0 +1,5 @@
+name: "muse_voice"
+title: "Muse voice"
+description: "Makes every spoken line of a micro drama episode as a separate voice file with one fixed voice per character, ready to dub over the clips in the edit."
+category: "Work and knowledge"
+include_in_prompt: true

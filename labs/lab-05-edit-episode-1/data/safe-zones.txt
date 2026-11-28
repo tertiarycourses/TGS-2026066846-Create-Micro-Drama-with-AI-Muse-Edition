@@ -1,0 +1,15 @@
+SAFE ZONES FOR A 1080 x 1920 VERTICAL FRAME (a working rule for all three platforms)
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+Top 10% (0 to 192 px)        keep clear: the app shows its tabs and search here
+Middle 70% (192 to 1536 px)  faces in the upper part; captions in the lower part
+Bottom 20% (1536 to 1920 px) keep clear: the app shows the caption, account name and progress bar here
+Right edge, lower half       keep clear: like, comment and share buttons sit here
+
+CAPTIONS
+Two lines at most. About 60 px or larger. White text on a dark band or with a dark outline.
+Centre the caption block between 1150 px and 1500 px from the top. Correct every name by hand.
+
+EXPORT
+1080 x 1920, 30 frames per second, MP4 (H.264), stereo audio. Dialogue peaks near -6 dB; music 12 to 18 dB below the dialogue.
+Each platform draws its buttons in slightly different places and changes them without notice: always preview on a real phone before you publish.

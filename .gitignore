@@ -1,0 +1,56 @@
+# WSQ assessment materials (confidential: never pushed)
+/assessment/
+
+# Facilitator Guide and Assessment Plan carry assessment instructions, answer keys and the rubric:
+# trainer-only (Google Drive and TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
+
+# Builders that hold assessment questions, model answers or the marking rubric (private)
+.claude/skills/courseware-build/build/build_assessment*.py
+.claude/skills/courseware-build/fgap/
+.claude/skills/wsq-assessment/build_assessment.py
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+**/lms_tms_api_key
+
+# Superseded versions, renders and tooling
+courseware/archive/
+.claude/skills/courseware-build/build/_render/
+__pycache__/
+*.pyc
+.DS_Store
+.playwright-mcp/
+~$*
+**/~$*
+courseware/.~lock.*
+*.zip
+
+# The toolchain in .claude/ is local. Only this course's build sources are published.
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/courseware-build/
+/.claude/skills/courseware-build/*
+!/.claude/skills/courseware-build/build/
+!/.claude/skills/courseware-build/assets/
+.claude/skills/courseware-build/build/icons/
+
+# Brochure build data and the Assessment Summary Record (course admin, published on Drive and the TMS, not GitHub)
+courseware/brochure/
+**/Assessment Summary Record*
+
+# Claude skill zips are learner downloads (prompts page links them)
+!labs/skills/zips/
+!labs/skills/zips/*.zip
+
+# Source references (private)
+/reference/

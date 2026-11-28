@@ -1,0 +1,4 @@
+TRAINER REFERENCE
+Completed examples of each lab's work product for The Kueh Heiress, for the trainer to demonstrate from and to hand to a stuck learner.
+Each CSV passes its lab's checker. They are examples, not the only right answers.
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.

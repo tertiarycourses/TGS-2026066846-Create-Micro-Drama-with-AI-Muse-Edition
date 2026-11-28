@@ -1,0 +1,5 @@
+name: "micro_drama_story"
+title: "Micro drama story"
+description: "Writes the premise, logline, three characters, six-episode arc, beat sheet and episode script of a vertical micro drama, and checks them against the five story rules."
+category: "Work and knowledge"
+include_in_prompt: true

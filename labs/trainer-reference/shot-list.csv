@@ -1,0 +1,9 @@
+shot,start_sec,end_sec,framing,subject,action,location,sound,coverage
+1,0,3,ECU,hands with a silver watch and a dented biscuit tin,the lid lifts to show recipe cards with one gap,shop counter,SFX lid scrape,generate
+2,3,11,MCU,"Mei Lin, low ponytail, blue office shirt",she counts the cards with one finger,"shop interior, night",VO Mei Lin,generate
+3,11,20,insert,old photograph of Ah Ma at the counter in 1978,slow push-in on the still image,shop interior,"VO Mei Lin, room tone",editor
+4,20,27,MS,"Darren, white shirt, property folder",he steps through the shutter and holds out a sheet of paper,shop doorway,DIALOGUE Darren,generate
+5,27,34,insert,the sale notice: SOLD IN 30 DAYS,typed notice over a blurred shop still,shop doorway,"DIALOGUE Mei Lin, Darren",editor
+6,34,44,CU,"Mei Lin, face in the upper third",she looks from the paper to the tin,"shop interior, night","SFX phone buzz, room tone",generate
+7,44,53,insert,phone on the counter showing a voice-note waveform,the waveform plays,shop counter,VO Ah Ma,editor
+8,53,60,CU,"Mei Lin's reaction, then black",her eyes lift from the phone,"shop interior, night","VO Ah Ma cut off, silence, end card",imply

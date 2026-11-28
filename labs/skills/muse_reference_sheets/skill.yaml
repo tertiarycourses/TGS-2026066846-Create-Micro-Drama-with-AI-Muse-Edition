@@ -1,0 +1,5 @@
+name: "muse_reference_sheets"
+title: "Muse reference sheets"
+description: "Makes the character, prop and location sheets that keep a micro drama consistent from shot to shot, with Muse Image, and logs each one in the Prompt Log."
+category: "Work and knowledge"
+include_in_prompt: true
