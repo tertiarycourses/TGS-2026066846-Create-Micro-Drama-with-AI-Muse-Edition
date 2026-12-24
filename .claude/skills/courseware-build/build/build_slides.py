@@ -64,7 +64,7 @@ def render(spec, kick):
         if "/shorts/" in spec["url"]: V.video(D, kick, t, spec["url"], spec["points"], sub=sub, src=spec.get("src"), dark=dark)
         else: cards(D, kick, t, [(a_, b_, ic) for (a_, b_), ic in zip(spec["points"], ("bolt", "loop", "rocket", "flag", "check"))], sub=sub, cols=len(spec["points"]),
                     dark=dark, tipt=tp, bottom=5.75 if tp else 6.2, desc_pt=16)
-    elif k == "charsheet": V.charsheet(D, kick, t, spec["notes_"], sub=sub, tipt=tp)
+    elif k == "charsheet": V.charsheet(D, kick, t, asset(spec["path"]), spec["notes_"], sub=sub, label=spec.get("label"), tipt=tp)
     elif k == "angles": V.angles(D, kick, t, spec["items"], sub=sub, tipt=tp)
     elif k == "covers": V.covers(D, kick, t, spec["points"], sub=sub, tipt=tp)
     elif k == "chain": V.chain(D, kick, t, spec["eps"], sub=sub, tipt=tp)

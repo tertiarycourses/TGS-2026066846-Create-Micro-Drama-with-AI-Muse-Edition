@@ -247,28 +247,27 @@ def face(s, cx, cy, d, collar=True):
         _shape(s, MSO_SHAPE.RECTANGLE, cx + sx * d * 0.16 - d * 0.08, cy - d * 0.14, d * 0.16, d * 0.025, HAIR)
     _shape(s, MSO_SHAPE.RECTANGLE, cx - d * 0.09, cy + d * 0.25, d * 0.18, d * 0.025, "A0524A")
 
-def charsheet(D, kicker, title, notes_, sub=None, tipt=None, src=None):
-    """The three-panel character sheet on plain grey: front with no head, back, face close-up. notes_: 3 (title, desc)."""
+def charsheet(D, kicker, title, path, notes_, sub=None, label=None, tipt=None, src=None):
+    """The three-panel character sheet as LahLah Drama shows it (two real cards), the panels of the first one numbered to match notes_ (3 title, desc)."""
     s = D.new(); header(D, s, kicker, title, sub)
-    top = 2.4 if sub else 2.0; bot = 6.2 if tipt else 6.7
-    sw = 8.0; sh_ = bot - top - 0.35
-    box(s, 0.6, top, sw, sh_, fill=GREYBG)
-    text(s, 0.6, bot - 0.32, sw, 0.3, "MeiLinSheet  ·  16:9  ·  plain grey  ·  one face only", 10.5, MUTED, bold=True, align="c", autofit=False)
-    pw = sw / 3; fh = sh_ - 0.75
-    person(s, 0.6 + pw * 0.5, top + 0.3, fh, "front", head=False)
-    person(s, 0.6 + pw * 1.5, top + 0.3, fh, "back")
-    face(s, 0.6 + pw * 2.5, top + sh_ * 0.45, pw * 0.62)
-    for i, lab in enumerate(["1  FRONT · NO HEAD", "2  BACK", "3  FACE CLOSE-UP"]):
-        text(s, 0.6 + pw * i, top + sh_ - 0.36, pw, 0.3, lab, 10.5, CHAR, bold=True, align="c", autofit=False)
-    for i in (1, 2): box(s, 0.6 + pw * i - 0.01, top + 0.15, 0.02, sh_ - 0.55, fill="A3A19C")
-    n = len(notes_); rh = (bot - top) / n
+    top = 2.4 if sub else 2.0; bot = 6.7
+    x, y, w, h = picture(s, path, 0.6, top, maxw=5.6, maxh=bot - top - 0.38)
+    if label: text(s, 0.6, bot - 0.28, 5.6, 0.28, label, 10.5, TEAL, bold=True, align="c", autofit=False)
+    for i in range(3):   # panel positions measured on the capture: image left 2.6%, top 3.8%, width 53.1%, height 42.6%
+        cx = x + w * (0.0263 + 0.5309 * i / 3) + 0.06; cy = y + h * (0.0376 + 0.4264) - 0.35
+        circle(s, cx, cy, 0.29, ACC)
+        text(s, cx, cy, 0.29, 0.29, str(i + 1), 11, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+    rx = 6.75; rh = 1.03
     for i, (t_, d) in enumerate(notes_):
-        y = top + i * rh
-        circle(s, 8.9, y + 0.04, 0.46, ACC)
-        text(s, 8.9, y + 0.04, 0.46, 0.46, str(i + 1), 14, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
-        text(s, 9.5, y, 3.2, 0.42, t_, 15, INK, bold=True, font=SERIF, minpt=11)
-        text(s, 9.5, y + 0.42, 3.2, rh - 0.48, d, 12, MUTED, minpt=9)
-    if tipt: tip(D, s, tipt, y=6.4)
+        yy = top + i * rh
+        circle(s, rx, yy + 0.04, 0.5, ACC)
+        text(s, rx, yy + 0.04, 0.5, 0.5, str(i + 1), 16, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+        text(s, rx + 0.65, yy, 5.3, 0.4, t_, 17, INK, bold=True, font=SERIF, minpt=12)
+        text(s, rx + 0.65, yy + 0.4, 5.3, rh - 0.46, d, 13.5, MUTED, minpt=11)
+    if tipt:
+        ty = top + 3 * rh + 0.08
+        box(s, rx, ty, 5.95, bot - ty - 0.02, fill="EFEBE2")
+        text(s, rx + 0.2, ty + 0.08, 5.55, bot - ty - 0.18, tipt, 13, CHAR, anchor="m", minpt=11)
     if src: K.source(D, s, src)
     return s
 

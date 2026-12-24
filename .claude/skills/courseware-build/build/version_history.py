@@ -6,9 +6,11 @@ VERSIONS = [
     ("1.0", "28 November 2026",
      "Muse Edition, built from the main course v2.0 (same outcomes, topics, timings and assessment). Meta Muse replaces Claude and Higgsfield: Muse Image, "
      "Muse Video, Muse voices and ffmpeg on Muse's computer; nine Muse skills.", C.TRAINER),
-    ("2.0", C.VERSION_DATE,
+    ("2.0", "24 December 2026",
      "LahLah Drama for story, storyboard, shots and prompts; LahLah Video for the edit and export. Genres in detail; good practice for episodes, scenes, "
      "storyboards and shots. Every lab adds an own-prompt challenge; clip and episode are uploaded.", C.TRAINER),
+    ("2.1", C.VERSION_DATE,
+     "Real app screens replace four drawn or text slides: character sheets and locations from LahLah Drama (Topic 4), sound layers and effects from LahLah Video (Topic 5). Slide numbers, labs and assessment unchanged.", C.TRAINER),
 ]
 assert VERSIONS[-1][0] == C.VERSION.lstrip("v"), "add a VERSIONS row for the new course_data.VERSION"
 assert all(len(r[2]) <= 260 for r in VERSIONS)

@@ -2,6 +2,7 @@
 import mock_data as M
 from data_labs import LABS
 
+APP25 = "LahLah Drama, a free course app by Tertiary Infotech Academy. Sample series The Last Cup, drawn with AI; every person is fictional. Screen captured 25 Dec 2026."
 _L4 = LABS[3]
 _SHOT1 = next(st["prompt"] for st in _L4["steps"] if st["title"].startswith("Generate Shot 1"))
 _SRC_HF = "Course test in Meta Muse (free plan, Singapore), 28 Nov 2026. Muse changes often; check the app on the day."
@@ -140,27 +141,29 @@ POLL = ("Mei Lin's Face Changes Between Shot 2 and Shot 3. What Do Viewers Do?",
         "Faces changing between scenes is one of the biggest problems in AI micro drama. Today's first fix is the character sheet.")
 
 _after(A, "One Face Across Every Shot: the Character Sheet Method",
- dict(k="charsheet", t="The Character Sheet: Front Without the Head, Back, Face Close-Up",
+ dict(k="charsheet", t="The Character Sheet: Front Without the Head, Back, Face Close-Up", path="dr-characters.jpg",
       s="One image per character, on plain grey. The video model takes the outfit from the body and the face from one place only.",
       notes_=[("Leave the head off the front", "If two panels show a face, the model may use one in one shot and the other in the next. One face reference, one face."),
-              ("Back view, same outfit", "Shots from behind and over the shoulder stay true to the clothes, the hair and the ponytail."),
-              ("Face close-up on the right", "Made first as its own picture (MeiLinFace), then combined with the outfit into MeiLinSheet.")],
-      tip="Plain grey background, not white or black. A flashback look is a second sheet edited from the first: change the clothes, keep the face.",
-      x="A character sheet is one image with three panels on a plain grey background: the full body from the front with the head left out, the full body from the back, and "
+              ("Back view, same outfit", "Shots from behind and over the shoulder stay true to the clothes, the hair and the bun or ponytail."),
+              ("Face close-up on the right", "Made first as its own picture. In your lab: MeiLinFace first, then the outfit, and the two become MeiLinSheet.")],
+      label="LahLah Drama · Character Sets, The Last Cup", src=APP25,
+      tip="Plain grey background, not white or black. The three look words under each name go into every prompt. A flashback look is a second sheet: change the clothes, keep the face.",
+      x="The screen shows two finished sheets in LahLah Drama: Rachel Seah and Marcus Thio, two characters of the sample series The Last Cup. Both were drawn with AI and both people are fictional. "
+        "A character sheet is one image with three panels on a plain grey background: the full body from the front with the head left out, the full body from the back, and "
         "a close-up of the face. The front panel has no head on purpose: if the sheet showed two faces, the video model might copy one in one shot and the other in the next. "
-        "Make the face first as its own picture, then combine it with the outfit. For a second look, such as a flashback outfit or hair let down, edit the approved sheet and "
-        "keep the face the same."),
- dict(k="cards", t="Props and Places Get Sheets Too", s="If it shows up twice, it gets a sheet. Every sheet gets a name you reuse.", cols=3,
-      items=[("Props: every angle, every state", "TinSheet shows the tin closed, open, with the gap in the cards, and the torn half card.", "box"),
-             ("Small details: their own close-up", "Mei Lin's silver watch or Vivian's jade bangle, attached with the sheet.", "search"),
-             ("Places: empty, three-quarter view", "ShopNight: counter, mosaic floor, one bulb. No people; they come from their own sheets.", "store"),
-             ("Name each reference once", "MeiLinFace, MeiLinSheet, TinSheet, ShopNight. Use the name when you attach it. In the prompt, say what it shows.", "file"),
-             ("Attach in a fixed order", "Location, then people, then props, and the prompt numbers them in that order.", "list"),
-             ("Log every sheet", "Each sheet is a row in the Prompt Log, with its prompt and the version you accepted.", "check")],
-      tip="A straight-on room looks good once. A three-quarter view shows more of the layout, so the model guesses less when the camera angle changes.",
-      x="Anything that appears in more than one shot gets its own reference picture. A prop sheet shows the object from every angle and in every state it appears in, such as "
-        "the tin closed, open and with the missing card. Small details get a separate close-up. Locations are generated empty, in a three-quarter view that shows more of the "
-        "layout, because the people come from their own sheets. Give each reference one name and attach them in the same order every time."))
+        "Make the face first as its own picture, then combine it with the outfit. The three look words under each name, such as sleek high bun, emerald green blazer and gold hoop earrings, go into every prompt. "
+        "For a second look, such as a flashback outfit or hair let down, edit the approved sheet and keep the face the same."),
+ dict(k="shot", t="Props and Places Get Sheets Too", path="dr-locations.jpg", s="If it shows up twice, it gets a sheet. Every sheet gets a name you reuse.",
+      steps=[("Places: empty, with their light", "No people; they come from their own sheets. Write the light under each place."),
+             ("Three-quarter view if you can", "The lobby shows more of its room than the straight-on boardroom, so the model guesses less."),
+             ("Props: every angle, every state", "TinSheet: closed, open, the gap in the cards, the torn half card. The silver watch gets a close-up."),
+             ("One name, one order, one log", "Attach the place, then people, then props. Log each sheet with its prompt.")],
+      label="LahLah Drama · Locations, The Last Cup", src=APP25,
+      x="The screen shows the four places of The Last Cup in LahLah Drama: the office lobby, the boardroom, the coffee stall and the office pantry. Each one is empty and has its light written under it, so every shot in that room is lit the same way. "
+        "Anything that appears in more than one shot gets its own reference picture. Locations are generated empty, because the people come from their own sheets. A three-quarter view shows more of the layout than a straight-on view, "
+        "so the model guesses less when the camera angle changes. In your series, ShopNight is the counter, the mosaic floor and one bulb. A prop sheet shows the object from every angle and in every state it appears in, such as "
+        "the tin closed, open and with the missing card. Small details, such as Mei Lin's silver watch or Vivian's jade bangle, get a separate close-up. Give each reference one name: MeiLinFace, MeiLinSheet, TinSheet, ShopNight. Name it when you attach it; in the prompt, say what it shows. "
+        "Attach them in the same order every time: the location, then the people, then the props. Each sheet is a row in the Prompt Log, with its prompt and the version you accepted."))
 
 _after(B, "Voice, Dialogue and Sound: Generate What the Ear Expects",
  dict(k="table", t="Cinematic Prompting: Beyond the Five Parts", s="Keep the five-part prompt. Add these lines when the shot has people, speech or a move.",

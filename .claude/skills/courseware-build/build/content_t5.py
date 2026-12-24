@@ -1,5 +1,6 @@
 """Topic 5 · Immersive Editing for Vertical Episodes (LO5). Same spec format as content_t1.py."""
 from ccdeck import SOFT, WHITE, INK
+VID25 = "LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026."
 CLEAR = "E9C9BD"; FACE = "DCEBEA"; CAP = "21201C"
 
 A = [
@@ -64,14 +65,15 @@ B = [
       colw=[2.4, 4.0, 5.7],
       x="Shots generated separately do not match on their own. Fix colour and light by pasting the same adjustment on every shot in a scene. Fix eyelines by flipping a shot. "
         "Hide a changed prop by cropping or by cutting away to an insert. Tighten framings so the background matters less. Where a cut still jars, cover it with a cutaway or a sound that starts before the cut."),
- dict(k="rows", t="Sound Design: Four Layers, Mixed in This Order", dark=True, s="Build the sound from the most important layer down. Music comes last and stays under the voices.",
-      items=[("chat", "1 · Dialogue and voice-over", "Place and level the voices first. Peaks near -6 dB. Every word must be clear on a phone speaker."),
-             ("server", "2 · Room tone", "A quiet bed under the whole episode, so silence never drops to digital nothing."),
-             ("bolt", "3 · Sound effects", "Two or three on actions: the lid, the shutter, the phone. Start each a few frames early."),
-             ("megaphone", "4 · Music", "Last, and 12 to 18 dB under the dialogue. Bring it in at the turn; take it out for the last line.")],
-      tip="Check the mix with your eyes closed, then on a phone speaker at arm's length.",
-      x="Mix sound in four layers, in order of importance. Dialogue and voice-over first, peaking near minus six decibels. Then a room tone under the whole episode. Then two or three sound effects on actions. "
-        "Music last, twelve to eighteen decibels under the dialogue. Check the mix with eyes closed and then on a phone speaker."),
+ dict(k="shot", t="Sound Design: Four Layers, Mixed in This Order", path="lv-sound.jpg", s="Build the sound from the most important layer down. Each track has its own fader in the Mixer.",
+      steps=[("Dialogue and voice-over", "Set the voices first. Peaks near -6 dB. Every word must be clear on a phone speaker."),
+             ("Room tone", "A quiet bed under the whole episode, so silence never drops to digital nothing."),
+             ("Sound effects", "Two or three on actions: the lid, the shutter, the phone. Start each a few frames early."),
+             ("Music, last", "12 to 18 dB under the dialogue. Bring it in at the turn; take it out for the last line.")],
+      label="LahLah Video · Audio and Mixer, The Last Cup, Episode 1", src=VID25,
+      x="The screen shows LahLah Video with Audio open on the left and the Mixer on the right. Record voice-over and Import sound effect put sound on the Voice-over and SFX track; Add music fills the Music track. The Mixer has one fader for each track, and Lower music under voice-over is already ticked. "
+        "Mix sound in four layers, in order of importance. Dialogue and voice-over first, peaking near minus six decibels. Then a room tone under the whole episode. Then two or three sound effects on actions. "
+        "Music last, twelve to eighteen decibels under the dialogue. Check the mix with eyes closed and then on a phone speaker at arm's length."),
  dict(k="phone", t="Colour, Captions and Titles: One Look from First Frame to End Card",
       s="A consistent look tells the viewer every shot belongs to the same story.",
       phones=[dict(cap="Episode frame", bands=[(0, 0.10, "", CLEAR, INK), (0.10, 1, "", "EFEBE2", INK), (0.62, 0.76, "Thirty days, Mei Lin.", CAP, WHITE), (0.80, 1.0, "", CLEAR, INK)], dots=[(0.5, 0.33, 0.6, SOFT)]),
@@ -112,17 +114,15 @@ POLL = ("The Last Shot Is Mei Lin's Face. How Do You End the Episode?",
         "There is no single right answer, but the freeze-frame in black and white is the micro drama signature: it stops time at the question.")
 
 _after(B, "Colour, Captions and Titles: One Look from First Frame to End Card",
- dict(k="cards", t="Cinematic Effects That Each Do One Job", s="Every effect here earns its place by telling the viewer something. Skip any that do not.", cols=3,
-      items=[("Freeze and drain the colour", "Stop the last frame on the reaction face and pull it to black and white. Time stops on the question.", "pause"),
-             ("White flash into a flashback", "A white flash in and out, with a soft dreamy look in between, says 'the past' without a caption.", "history"),
-             ("Name card at first sight", "Each character's name on screen the first time we meet them, never again.", "user"),
-             ("Push-in in the edit", "Scale a held shot from 100% to 108% so a still moment keeps moving.", "target"),
-             ("Silence before the reveal", "Drop the music a beat before the line that matters. The ear leans in.", "megaphone"),
-             ("Speed ramp on the turn", "Slow the frame as the new information lands, then snap back to speed.", "gauge")],
-      tip="Captions sit above the app buttons. Most people watch with the sound off, so the captions carry the story.",
-      x="Cinematic effects are worth adding when each one tells the viewer something. Freeze the last frame on the reaction face and drain the colour, so time stops on the question. "
-        "Use a white flash in and out of a flashback, with a soft dreamy look between, so the viewer knows it is the past. Put each character's name on screen the first time we meet them. "
-        "Push in on a held shot in the edit, drop the music a beat before a reveal, and slow the picture as the turn lands."),
+ dict(k="shot", t="Cinematic Effects That Each Do One Job", path="lv-effects.jpg", s="Every effect here earns its place by telling the viewer something. Skip any that do not.",
+      steps=[("Slow zoom on a held shot", "In Effects. The picture grows a little, so a still moment keeps moving."),
+             ("Freeze and drain the colour", "More, Freeze frame on the last reaction face, then the Noir filter. Time stops on the question."),
+             ("Flash into a flashback", "The Flash transition in and out says 'the past'. Show a name card once, at first sight."),
+             ("Slow the turn, hush the reveal", "Drop the speed as the news lands. Cut the music a beat before the line that matters.")],
+      label="LahLah Video · Effects, The Last Cup, Episode 1", src=VID25,
+      x="The screen shows LahLah Video with Effects open and Slow zoom applied to Shot 5. Cinematic effects are worth adding when each one tells the viewer something. Freeze the last frame on the reaction face and drain the colour, so time stops on the question: Freeze frame is in the More menu, and Noir is under Filters. "
+        "Use a white flash in and out of a flashback, with a soft dreamy look between, so the viewer knows it is the past; Flash is under Transitions. Put each character's name on screen the first time we meet them, and never again. "
+        "Push in on a held shot with Slow zoom, drop the music a beat before a reveal, and slow the picture as the turn lands. Captions sit above the app buttons, because most people watch with the sound off and the captions carry the story."),
  dict(k="video", t="A Full Episode Assembled: Hook, Flashback, Captions, Music", url="https://youtu.be/HpSCjCTPKqQ",
       s="A published example, not our series: six clips around a slap, a flashback and a will.",
       points=[("Hook first, reason later", "The slap opens the episode; the flashback explains it."),
