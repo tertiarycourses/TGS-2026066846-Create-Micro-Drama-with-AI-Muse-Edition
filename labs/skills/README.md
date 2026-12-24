@@ -10,7 +10,7 @@ Nine custom skills that carry the course method into Meta Muse: write the story,
 | `muse_reference_sheets` | Character sheets (front with the head left out, back, face close-up on grey), looks, prop sheets with every state, empty location plates, with Muse Image | Lab 4 |
 | `muse_video` | Muse Video clips: five-part prompts, one shot per clip, the sheets attached, no speech in the clip, one change per version, the Prompt Log | Lab 4 |
 | `muse_voice` | One fixed voice per character; every line as its own MP3, dubbed in the edit | Lab 4 |
-| `micro_drama_edit` | CapCut, LahLah Video, or all in Muse with ffmpeg on its own computer; the cinematic finish: freeze-frame cliffhanger, name cards, captions above the buttons, white-flash flashbacks, music under the voices | Lab 5 |
+| `micro_drama_edit` | LahLah Video, CapCut, or all in Muse with ffmpeg on its own computer; the cinematic finish: freeze-frame cliffhanger, name cards, captions above the buttons, white-flash flashbacks, music under the voices | Lab 5 |
 | `micro_drama_cover_trailer` | Covers in 3:4 and 9:16 (with and without the title) and a 60 to 90 second trailer that ends on a motion poster | Lab 6 |
 | `micro_drama_publish` | Release plan, the AI label, free teaser then paid, the publishing pack, a Reel drafted for your approval, reading retention and deciding the next change | Lab 6 |
 

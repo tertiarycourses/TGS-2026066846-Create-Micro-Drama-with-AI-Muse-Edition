@@ -34,7 +34,7 @@ pre.cmd{background:#16302F}.exp{color:#2D6664;font-size:14.5px;margin:6px 0 0}.s
 table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}th,td{border:1px solid var(--rule);padding:6px 8px;vertical-align:top;background:#fff;text-align:left}th{background:#21201C;color:#fff}
 .card{background:#21201C;color:#E8E5DE;padding:10px 13px;border-radius:8px;margin:10px 0}.note{background:#fff;border:1px dashed var(--acc);padding:9px 12px;border-radius:8px;font-size:14px}.foot{color:var(--muted);font-size:12px;margin-top:20px;border-top:1px solid var(--rule);padding-top:8px}
 code{font:13px Menlo,Consolas,monospace}a{color:var(--acc)}"""
-PRINT = "@page{size:A4;margin:14mm}body{background:#fff;font-size:13.5px}.wrap{max-width:none;padding:0}.step{border-color:#ddd}"
+PRINT = "@page{size:A4;margin:14mm}body{background:#fff;font-size:13.5px}.wrap{max-width:none;padding:0}.step{border-color:#ddd}h2,h3,.k{break-after:avoid}tr{break-inside:avoid}table tr:first-child,h2+p{break-after:avoid}"
 def e(t): return html.escape(str(t))
 
 import re, shutil
@@ -47,6 +47,13 @@ def skill_desc(name):
 def slides_of(L):
     a, b = MAP.get(f"lab{L['num']}"), MAP.get(f"lab{L['num']}end")
     return f"slides {a} to {b - 1}" if a and b else ""
+
+def challenge_html(L):
+    """The own-prompt challenge: frame to fill in, what it must have, what to capture and what to upload."""
+    c = L["own_prompt"]
+    return (f"<h2>Challenge: write your own prompt</h2><div class='step chal'><h3>{e(c['title'])}</h3><p>{e(c['task'])}</p><p class='k'>Fill in this frame. The words are yours.</p><pre class='frame'>{e(c['frame'])}</pre>"
+            "<p><b>Your prompt must have:</b></p><ul>" + "".join(f"<li>☐ {e(m)}</li>" for m in c["must"]) + "</ul>"
+            f"<p class='shot'>📸 Capture: {e(c['capture'])}</p><p class='shot'>⬆ Upload: {e(c['upload'])}</p></div>")
 
 def lab_html(L):
     F = M.FILES[L["code"]]
@@ -77,6 +84,7 @@ def lab_html(L):
         if st.get("expect"): p.append(f"<p class='exp'>✓ You should see: {e(st['expect'])}</p>")
         if st.get("shot"): p.append(f"<p class='shot'>📸 Take the screenshot for {e(L['shot'])} when this step is done. You will paste it into your Practical Exam paper.</p>")
         p.append("</div>")
+    p.append(challenge_html(L))
     p += ["<h2>Test it</h2><ul>" + "".join(f"<li>☐ {e(v)}</li>" for v in L["verify"]) + "</ul>"]
     if L.get("check_cmd"): p.append(f"<p class='k'>Optional check</p><pre class='cmd'>{e(L['check_cmd'])}</pre>")
     p += [f"<div class='card'><b>Checkpoint:</b> {e(L['check'])}</div>",
@@ -88,6 +96,7 @@ def to_pdf(txt, out):
     with tempfile.TemporaryDirectory() as td:
         src = os.path.join(td, "page.html"); open(src, "w", encoding="utf-8").write(txt)
         subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={out}", "file://" + src], check=True, capture_output=True)
+        subprocess.run(["python3", str(__import__("pathlib").Path.home() / ".claude/skills/wsq-courseware/scripts/pdf_compat.py"), "--fix", str(out)], check=True, capture_output=True)   # Chrome prints PDF 1.4, unlinearised; learners get linearised 1.5 (TGS-2024042309 QA, 1 Dec 2026)
 
 def prompts_page():
     nav = "<a href='#skills'>Skills</a>" + "".join(f"<a href='#lab-{L['code']}'>{L['label']}</a>" for L in LABS)
@@ -117,7 +126,7 @@ def prompts_page():
         secs.append(f"<section class='lab' id='lab-{L['code']}'><p class='k'>{L['label']} · Topic {L['topic']} · Day {L['day']} · {L['minutes']} min · {L['lo']}"
                     + (f" · {e(L['shot'])}" if L.get("shot") else "") + f"</p><h2>{e(L['title'])}</h2><p class='hook'>{e(L['hook'])}</p>"
                     f"<p class='files'><a href='{rel}/LAB-{L['code']}-Instructions.pdf'>Instructions PDF</a> · <a href='{rel}/data/'>Data</a> · <a href='{rel}/scripts/'>Checkers</a></p>" + "".join(blocks) +
-                    f"<p class='check'><b>Checkpoint:</b> {e(L['check'])}</p><p><a href='#top'>Back to the top</a></p></section>")
+                    challenge_html(L) + f"<p class='check'><b>Checkpoint:</b> {e(L['check'])}</p><p><a href='#top'>Back to the top</a></p></section>")
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab Prompts | {e(C.TITLE)}</title><style>{CSS}
 .wrap{{max-width:900px;padding:24px 16px 70px}}nav{{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule);display:flex;gap:6px;flex-wrap:wrap}}
@@ -135,7 +144,7 @@ nav a{{padding:7px 14px;border:1.5px solid var(--rule);border-radius:22px;text-d
 This page also works offline: open <code>prompts/index.html</code> from the downloaded course folder.</p>
 <div class="intro"><b>Get the lab folders first.</b> Download the course folder from the LMS, or <a href="{C.REPO_URL}/archive/refs/heads/main.zip">download the course ZIP</a>, and unzip it.
 Each folder under <code>labs/</code> holds the instructions as a PDF, the data, optional checkers and an empty <code>outputs/</code> folder for your work.<br>
-<b>Four screenshots feed the Practical Exam.</b> Look for 📸 in Labs 2, 3, 4 and 5 and keep each screenshot: Lab 2 for Task 1, Lab 3 for Task 2, Lab 4 for Task 3, Lab 5 for Task 4.</div>
+<b>Four screenshots and two videos feed the Practical Exam.</b> Look for 📸 in Labs 2, 3, 4 and 5: Lab 2 for Task 1, Lab 3 for Task 2, Lab 4 for Task 3 (with your clip), Lab 5 for Task 4 (with your episode).<br><b>Every lab ends with a challenge.</b> The trainer shows a prompt, then you write your own, capture the result and keep it.</div>
 <nav aria-label="Labs">{nav}</nav>{skills_html}{''.join(secs)}
 <p class="foot">{e(SYNTH)}<br>{e(FOOT)}</p></main><div id="status" role="status" aria-live="polite"></div>
 <script>

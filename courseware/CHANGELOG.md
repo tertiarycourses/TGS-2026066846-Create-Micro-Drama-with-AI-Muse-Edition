@@ -1,5 +1,13 @@
 # Changelog: Create Micro Drama with AI · Muse Edition (TGS-2026066846)
 
+## Muse Edition v2.0 · 24 December 2026
+- The path is now LahLah Drama (plan) → Meta Muse (film) → LahLah Video (edit) → MP4, YouTube, TikTok or Instagram. Screenshots of both apps in Topics 1 to 6; the clips move between the apps with one button.
+- New teaching: what viewers stream, twelve genres (what each promises, opens on, ends on and should avoid), one opening told in four genres, what each genre asks you to film; choosing a main genre and a spice; what each of six episodes is for; nine episode habits and six episode problems; the five levels from series to prompt; good practice for scenes, storyboards, shots and prompts; five shot patterns; eyelines.
+- Every lab: a prompt demonstration on The Last Cup (the finished sample in LahLah Drama), then a challenge in which the learner writes their own prompt for The Kueh Heiress, captures the result and keeps the video.
+- Assessment v2.0 (course owner's request): Practical Exam Task 3 asks for the candidate's own prompt with its Prompt Log and clip; Task 4 for the timeline with their own cutaway. Both videos are uploaded. The seven Written Exam questions are unchanged. FG and AP v2.
+- CapCut and Muse's own ffmpeg stay as second choices for the edit.
+- Papers, page 2: house instructions, with the allowed open-book materials named on each paper and the rule that no AI assistant may be used. The WA answer key shows the working behind the Question 7 evidence.
+
 ## Muse Edition v1.0 · 28 November 2026
 Built from the main edition v2.0 (`../courseware/`). Same Course Proposal, learning outcomes, topics, timings, labs and assessment papers (v1.1, word for word). Meta Muse replaces Claude and Higgsfield.
 - Tools: Meta Muse for writing (Labs 1 to 3, 6), Muse Image for the sheets, Muse Video for the clips, Muse voices for every line (dubbed in the edit), ffmpeg on Muse's computer as the third editing route; CapCut stays the assessed timeline.

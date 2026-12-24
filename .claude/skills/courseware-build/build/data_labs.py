@@ -83,7 +83,7 @@ dict(num=2, goal="Build a series bible: a logline, three characters and a six-ep
  paradigm="Pitch, choose, stress-test",
  deliverables=["outputs/series-bible.csv: logline, three character rows and six arc rows",
                "A 25-word logline you can say aloud",
-               "Practical Exam Task 1 screenshot: your six-episode arc table"],
+               "Practical Exam Task 1 screenshot: your series bible: logline, three characters (want, obstacle, flaw) and six-episode arc (hook, turn, cliffhanger, stakes)"],
  prereq=["Lab 1 done: outputs/format-sheet.csv exists (or use data/reference-format-sheet.csv).",
          "Read data/series-brief.txt again: the shop, the product, the brand rules."],
  flow=[("chat", "Pitch premises", "The assistant pitches five premises from the brief.", "ai"),
@@ -146,7 +146,7 @@ dict(num=2, goal="Build a series bible: a logline, three characters and a six-ep
          "Each character has a want, an obstacle and a flaw a camera can show.",
          "All six rows have a hook, a turn and a cliffhanger; stakes never fall; episode 6 pays off the series question.",
          "You rewrote at least one cliffhanger yourself."],
- check="arc_check.py prints RESULT: ARC OK. Take the Practical Exam Task 1 screenshot of your six-episode arc table now.",
+ check="arc_check.py prints RESULT: ARC OK. Take the Practical Exam Task 1 screenshot now: the logline, three characters (want, obstacle, flaw) and the six-episode arc (hook, turn, cliffhanger, stakes).",
  trouble=[("Every premise is about saving the shop", "Ask: 'Give me five more where the lead wants something personal and the shop is in the way.'"),
           ("Cliffhangers all end with someone arriving", "Tell the assistant which three types you have used and ask for a different type: a revelation, a choice or a reversal."),
           ("Stakes rise too fast", "Episode 2 at stakes 5 leaves nowhere to go. Start at 1 or 2 and rise one step at a time."),
@@ -156,7 +156,7 @@ dict(num=2, goal="Build a series bible: a logline, three characters and a six-ep
 # ============================================================================================ LAB 3
 dict(num=3, goal="Write Episode 1 as a timed beat sheet, a script of 90 words or fewer and a vertical shot list with a coverage decision for every shot.", code="03", slug="lab-03-script-and-shot-list", skills=["micro_drama_story", "muse_storyboard"], label="Lab 3", topic=3, day=1, minutes=35, lo="LO3", icon="pen",
  title="Episode 1: Script and Shot List the Tools Can Shoot", short="Script and shot list", shot="Practical Exam Task 2",
- hook="Sixty seconds, six shots, one question left open.",
+ hook="Sixty seconds, six to eight shots, one question left open.",
  scenario="Episode 1 of The Kueh Heiress must hook in 3 seconds, turn by the half-way mark and cut on a cliffhanger. You will develop the timed beat sheet, "
           "the dialogue and a vertical shot list, and mark every shot as generate, imply or build in the editor, so that tomorrow's generation goes right the first time.",
  tools=AI + " (it can load the micro_drama_story and muse_storyboard skills) · a spreadsheet",
@@ -227,13 +227,13 @@ dict(num=3, goal="Write Episode 1 as a timed beat sheet, a script of 90 words or
  check="shot_check.py prints RESULT: SHOT LIST OK. Take the Practical Exam Task 2 screenshot of your shot list now.",
  trouble=[("The script runs 80 seconds when read aloud", "Cut whole lines, not words. Start with any line that describes what we can see."),
           ("The assistant writes a two-shot argument", "Ask for two singles: 'Split the conversation into alternating close-ups, one character per shot.'"),
-          ("A shot needs a readable sale notice", "Set coverage to editor: generate the hand holding a blank sheet, and type the words in CapCut."),
+          ("A shot needs a readable sale notice", "Set coverage to editor: generate the hand holding a blank sheet, and type the words in LahLah Video."),
           ("Total length is over 65 seconds", "Merge two setup shots, or imply one with a sound effect over the next shot.")],
  challenge="Sketch a six-frame storyboard on paper: one 9:16 box per shot, stick figures allowed. Mark where the caption sits in each frame.",
 ),
 # ============================================================================================ LAB 4
 dict(num=4, goal="Generate the Episode 1 assets from five-part prompts, keep one character consistent across shots and log each refinement.", code="04", slug="lab-04-generate-assets", skills=["muse_reference_sheets", "muse_video", "muse_voice"], label="Lab 4", topic=4, day=2, minutes=35, lo="LO4", icon="wand",
- title="Generate the Assets: One Face, Six Shots, Three Voices", short="Generate the assets", shot="Practical Exam Task 3",
+ title="Generate the Assets: One Face, Every Shot, Three Voices", short="Generate the assets", shot="Practical Exam Task 3",
  hook="The first result is never the shot. The third prompt usually is.",
  scenario="Your shot list is locked. Now create the prompts that generate Episode 1: a character sheet that keeps Mei Lin's face the same in every shot, "
           "a backplate of the shop, the video shots and the voice lines. You log every prompt and what you changed, until each asset matches the script.",
@@ -301,8 +301,8 @@ dict(num=4, goal="Generate the Episode 1 assets from five-part prompts, keep one
        expect="Two or three logged versions of Shot 1, each with one change and its effect. The accepted version is marked 'yes' in the log.",
        shot=True),
   dict(title="Generate the character shots with the reference image",
-       where=MU + " · Muse Video (first line: attach ShopNight, MeiLinSheet v2 and TinSheet from this chat as Images 1, 2 and 3)",
-       prompt="Attach ShopNight, MeiLinSheet v2 and TinSheet from this chat as Images 1, 2 and 3, then generate this clip:\n"
+       where=MU + " · Muse Video (first line: attach ShopNight, MeiLinSheet and TinSheet from this chat as Images 1, 2 and 3)",
+       prompt="Attach ShopNight, MeiLinSheet and TinSheet from this chat as Images 1, 2 and 3, then generate this clip:\n"
               "REFERENCES: Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin.\n"
               "SHOT TYPE: close-up, slow push-in, vertical 9:16, face in the upper third of the frame.\n"
               "SUBJECT: the same woman as Image 2: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.\n"
@@ -328,8 +328,8 @@ dict(num=4, goal="Generate the Episode 1 assets from five-part prompts, keep one
          "The disclosure row says which assets are AI-generated and which label you will switch on."],
  check="prompt_log_check.py prints RESULT: PROMPT LOG OK. Take the Practical Exam Task 3 screenshot now: your Prompt Log beside one generated shot.",
  check_cmd="python3 scripts/prompt_log_check.py outputs/prompt-log.csv",
- trouble=[("Her face changes between shots", "Attach the character sheet to every shot and repeat the same four identity words (ponytail, blue shirt, rolled sleeves, silver watch). Check the sheet has only ONE face: the front panel must have no head."),
-          ("The clip shows garbled writing", "Do not ask for writing. Add 'no readable text' and build the words in CapCut."),
+ trouble=[("Her face changes between shots", "Attach the sheet to every shot and repeat the same four look words. The sheet must show only ONE face."),
+          ("The clip shows garbled writing", "Do not ask for writing. Add 'no readable text' and build the words in LahLah Video."),
           ("Two actions blur into one", "One action per shot. Split 'opens the tin and gasps' into two shots."),
           ("A generation is queued for minutes", "Queue the next shot while you wait, and write the log entry for the last one."),
           ("Muse says you have reached your usage limit", "Tell your trainer. Use the trainer's test assets (labs/trainer-reference/muse-test/) and data/reference-assets-list.txt, and continue the Prompt Log with your prompts and judgements."),
@@ -339,7 +339,7 @@ dict(num=4, goal="Generate the Episode 1 assets from five-part prompts, keep one
 # ============================================================================================ LAB 5
 dict(num=5, goal="Assemble, tighten, match, mix, caption and export Episode 1 as a 60-second vertical episode.", code="05", slug="lab-05-edit-episode-1", skills=["micro_drama_edit"], label="Lab 5", topic=5, day=2, minutes=35, lo="LO5", icon="film",
  title="Edit Episode 1: Cut for the Thumb", short="Edit Episode 1", shot="Practical Exam Task 4",
- hook="Six separate clips become one episode when the cuts, the sound and the look agree.",
+ hook="Separate clips become one episode when the cuts, the sound and the look agree.",
  scenario="You have the clips, the stills and the voices. Assemble them into a vertical episode that holds a viewer to the last frame: "
           "cut to the beat sheet, hide the joins between separately generated shots, mix dialogue over music, add captions inside the safe zone and export.",
  tools=CC + " (9:16 project), or LahLah Video, or Muse with the micro_drama_edit skill (ffmpeg on Muse's own computer) · headphones",
@@ -466,7 +466,7 @@ dict(num=6, goal="Write the publishing pack for Episode 1, read three retention 
               "Rules: show the loudest moment of Episode 1 (a face mid-reaction, the tin, the flame), not a group photo; the title 'THE KUEH HEIRESS' lettered large, high contrast, readable at thumbnail size; "
               "say which character sheets to attach; fictional people only, no real brands, no logos.\n\n"
               "EPISODE 1 BEAT SHEET:\n[paste outputs/beat-sheet.csv]",
-       expect="Four prompts. Save them in outputs/cover-prompts.txt. Then ask Muse Image for the 9:16 cover with MeiLinSheet v2 and TinSheet attached, and check every letter of the title: in the course test it spelled the title right but drew the wrong tin when TinSheet was not attached."),
+       expect="Four prompts. Save them in outputs/cover-prompts.txt. Then ask Muse Image for the 9:16 cover with MeiLinSheet and TinSheet attached, and check every letter of the title: in the course test it spelled the title right but drew the wrong tin when TinSheet was not attached."),
   dict(title="Write the trailer script and the money plan",
        where=AI + " (or the micro_drama_cover_trailer and micro_drama_publish skills)",
        prompt="Write a one-minute trailer script for The Kueh Heiress as a table: line_no, narrator_line (10 short lines that tell the story up to the twist, never the ending), "
@@ -487,6 +487,10 @@ dict(num=6, goal="Write the publishing pack for Episode 1, read three retention 
  challenge="Episode 3 lost more viewers at the start than Episode 2. Rewrite the first 3 seconds of Episode 4 as one image and one line of 6 words or fewer.",
 ),
 ]
+
+# Version 3 (24 Dec 2026): LahLah Drama and LahLah Video steps, and the own-prompt challenge in every lab
+import labs_v3
+labs_v3.extend(LABS)
 
 # Practical Exam evidence map: task -> lab (used by the deck, LG, FG and AP so they never drift)
 PP_EVIDENCE = {1: 2, 2: 3, 3: 4, 4: 5}

@@ -109,8 +109,8 @@ doc.add_paragraph("Minutes per method and per day, as approved in the Course Pro
 mt = doc.add_table(rows=0, cols=4); mt.style = "Table Grid"
 head_row(mt, ["Instructional method", "Day 1", "Day 2", "How it is used in this course"])
 USE = {"IP": "Concept slides with questions to the class; guided viewing of episodes.",
-       "DM": "The trainer works each stage on screen for the course series: bible, shot list, prompts, edit, analytics.",
-       "DP": "Labs 1 to 6: learners write, generate, edit and analyse their own episode, then repeat until it matches the plan.",
+       "DM": "The trainer works each stage on screen in LahLah Drama, the video tool and LahLah Video, with one prompt demonstration in every topic.",
+       "DP": "Labs 1 to 6: learners work the step, then write a prompt of their own, capture the result and keep the video for the Practical Exam.",
        "DI": "Paired and whole-class judgement calls, and peer critique after every lab."}
 for k, name in C.METHODS.items():
     c = mt.add_row().cells; d = {day: sum(r[2] for r in C.SCHEDULE[day] if r[6] == k) for day in (1, 2)}
@@ -120,7 +120,7 @@ c = mt.add_row().cells; set_cell(c[0], "Total instructional", bold=True); set_ce
 prodoc.set_widths(mt, [1.9, 0.7, 0.7, 3.8])
 
 H("Assessment")
-for a in [C.ASSESSMENT["written"], C.ASSESSMENT["practical"] + " Evidence: one screenshot of the candidate's own work from each of Labs 2, 3, 4 and 5, and the exported episode file.",
+for a in [C.ASSESSMENT["written"], C.ASSESSMENT["practical"] + " Evidence: one screenshot of the candidate's own work from each of Labs 2, 3, 4 and 5, one clip made from the candidate's own prompt (Lab 4) and the exported episode (Lab 5).",
           "Both papers are individual and summative, conducted on Day 2 from 5:00 PM, with " + C.ASSESSMENT["ratio"] + ".",
           "Candidates write their answers in the papers provided and upload them to the LMS. The Written Exam is marked against a model answer key and marking rubric. The Practical Exam is submitted as the completed work product and observation record, marked against a performance checklist.",
           "Recovery: assessors may conduct a 1:1 oral clarification of up to 10 minutes, excluded from assessment duration.",
@@ -184,4 +184,4 @@ for r in C.LEARNER_KIT: doc.add_paragraph(style="List Bullet").add_run(r).font.s
 
 prodoc.add_page_numbers(doc); prodoc.enable_update_fields(doc)
 OUT = os.path.join(REPO, "courseware", f"LP-{C.SHORT_TITLE}.docx")
-doc.save(OUT); print("Saved", OUT)
+doc.core_properties.author = C.ORG; doc.core_properties.last_modified_by = C.ORG; __import__('prodoc').keep_tables_readable(doc); doc.save(OUT); print("Saved", OUT)

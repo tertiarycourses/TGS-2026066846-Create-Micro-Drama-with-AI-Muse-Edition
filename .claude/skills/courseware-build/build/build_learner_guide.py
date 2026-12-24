@@ -29,7 +29,7 @@ REPO = _find_repo(HERE); ASSETS = os.path.join(os.path.dirname(HERE), "assets")
 MAP = json.load(open(os.path.join(HERE, "slide_map.json")))
 SPEC_SLIDE = json.load(open(os.path.join(HERE, "spec_slides.json")))
 RENDER = os.path.join(HERE, "_render")
-FIG_KINDS = ("phone", "beats", "chart", "storyboard", "timeline", "bignum", "charsheet", "angles", "covers", "chain", "ladder", "shot")
+FIG_KINDS = ("phone", "beats", "chart", "storyboard", "timeline", "bignum", "charsheet", "angles", "covers", "chain", "ladder", "shot", "frames")
 GREY = RGBColor(0x55, 0x5B, 0x66); WHITE = RGBColor(0xFF, 0xFF, 0xFF)
 
 doc = Document(); MD = []
@@ -134,6 +134,7 @@ def spec_out(sp, level=3, prefix=""):
     elif k == "angles": TBL(["Frame", "What it does"], [(lab, d) for _, lab, d in sp["items"]], [1.9, 4.9])
     elif k in ("covers", "ladder"): BUL([(t, d) for _, t, d in sp.get("points") or sp.get("steps")])
     elif k == "chain": TBL(["Episode", "Opens on", "Stops one moment too early"], sp["eps"], [1.7, 2.55, 2.55])
+    elif k == "frames": BUL([(a, b) for _, a, b in sp["items"]], numbered=True)
     elif k == "shot": BUL(sp["steps"])
     elif k == "prompt":
         CODE(sp["text"])
@@ -177,9 +178,24 @@ H("Tools and Set-up", 2)
 BUL([("Meta Muse (muse.ai or the Muse app)", "Your writers' room in Labs 1 to 3 and 6, and your studio in Lab 4: Muse Image for the sheets, Muse Video for the shots and Muse voices for the lines. "
       "Free with a weekly usage limit; in Singapore since 28 October 2026; 18 and over (check the sign-up screen). No Muse voice has a Singapore accent (course test). Keep one side chat per show."),
      ("The nine Muse skills (optional)", "Folders in labs/skills/, in Muse's own custom-skill format. Attach a zip in Muse and ask it to install the skill as a custom skill."),
-     ("CapCut desktop (capcut.com)", "The vertical edit, sound mix, captions and export in Lab 5."),
+     ("LahLah Drama (free, Mac and Windows)", "Plans the series: story and characters, episodes, scenes, shots, storyboard and prompts, with a check on every page. It needs no AI account when Writer is set to Practice (no AI). Labs 1 to 5."),
+     ("LahLah Video (free, Mac and Windows)", "The vertical edit in Lab 5 and the export in Lab 6. LahLah Drama opens your episode in it with one button."),
+     ("CapCut desktop (capcut.com)", "A second choice for the edit if LahLah Video will not install."),
      ("A spreadsheet", "Excel, Numbers or Google Sheets, to fill in the CSV templates in every lab."),
      ("Python 3 (optional)", "Each lab has a checker script. If Python is not installed, paste the lab's check prompt into Muse instead, or attach the CSV and ask Muse to run the script on its own computer.")])
+H("Install the Two Course Apps", 2)
+P("Install both before Day 1 and open each one once. On a Mac: Apple menu, About This Mac; 'Apple M…' means Apple silicon.")
+TBL(["Your computer", "LahLah Drama (plan)", "LahLah Video (edit)"], [
+    ("Mac, Apple silicon", C.GET_DRAMA + "LahLahDrama_aarch64.dmg", C.GET_VIDEO + "LahLahVideo_aarch64.dmg"),
+    ("Mac, Intel", C.GET_DRAMA + "LahLahDrama_x64.dmg", C.GET_VIDEO + "LahLahVideo_x64.dmg"),
+    ("Windows 10 or 11", C.GET_DRAMA + "LahLahDrama_x64-setup.exe", C.GET_VIDEO + "LahLahVideo_x64-setup.exe")], [1.3, 2.75, 2.75])
+BUL([("First time on a Mac", "Drag the app into Applications and open it. If LahLah Drama is blocked: System Settings, Privacy & Security, scroll down, Open Anyway."),
+     ("First time on Windows", "If a blue box appears: More info, then Run anyway."),
+     ("Join the two apps", "In LahLah Video open Settings, then API, and switch on Allow API control. Do this once."),
+     ("Check it works", "In LahLah Drama choose The Last Cup at the top left and open Storyboard. You should see the pictures of Episode 1.")])
+H("Demo, Challenge, Capture, Upload", 2)
+P("Every topic follows the same pattern. Your trainer demonstrates a prompt on The Last Cup, the finished sample series. In the lab you follow the steps, then write a prompt of your own for The Kueh Heiress. "
+  "You capture the result as a screenshot. In Labs 4 and 5 you also keep the video, because you upload it with your Practical Exam.")
 H("How the Labs Fit Together", 2)
 ev = {lab: task for task, lab in PP_EVIDENCE.items()}
 TBL(["Lab", "You produce", "Minutes", "Feeds"],
@@ -219,6 +235,10 @@ for tp in C.TOPICS:
         if st.get("cmd"): LEAD("Optional check (terminal, from the lab folder):", st["cmd"])
         if st.get("expect"): LEAD("You should see:", st["expect"])
         if st.get("shot"): LEAD("Screenshot:", f"Take the screenshot for {L['shot']} when this step is done. You will paste it into your Practical Exam paper.")
+    c = L["own_prompt"]; H(f"{L['label']} Challenge: {c['title']}", 3)
+    P(c["task"]); LEAD("Fill in this frame.", "The words are yours."); CODE(c["frame"])
+    P("Your prompt must have", bold=True); BUL(c["must"])
+    LEAD("Capture:", c["capture"]); LEAD("Upload:", c["upload"])
     H(f"{L['label']}: Test It (self-check)", 3)
     BUL(L["verify"])
     if L.get("check_cmd"): LEAD("Optional check:", L["check_cmd"])
@@ -237,10 +257,11 @@ P("The assessment is on Day 2 from 5:00 PM. Take the Assessment digital attendan
 TBL(["Paper", "What it assesses", "Time", "What to bring"],
     [("Written Exam: Written Assessment, Short Answer Questions (WA-SAQ)", "LO1 and LO6: the micro drama format, viewing behaviour and platform conventions; reading episode performance data and deciding what to change",
       "60 minutes, open book", "Slides, this guide and your own lab notes"),
-     ("Practical Exam: Practical Performance Assessment (PP)", "LO2 to LO5: your series bible (Lab 2), shot list (Lab 3), Prompt Log with a generated shot (Lab 4) and edited episode (Lab 5)",
-      "60 minutes", "Your own lab outputs and your exported episode file")], [2.0, 2.6, 1.0, 1.2])
+     ("Practical Exam: Practical Performance Assessment (PP)", "LO2 to LO5: your series bible (Lab 2), shot list (Lab 3), your own prompt, its Prompt Log and the clip it made (Lab 4), and your edited episode (Lab 5)",
+      "60 minutes", "Your own lab outputs, one clip made from your own prompt and your exported episode (MP4)")], [2.0, 2.6, 1.0, 1.2])
 BUL(["Answer each Written Exam question in one to three sentences, in your own words.",
      "For each Practical Exam task, paste one screenshot of your own work from the lab named in the task.",
+     "For Tasks 3 and 4, also upload the video: the clip from your own prompt and the finished episode. If a file is too big, upload it to your own Google Drive or to YouTube as Unlisted and paste the link into the paper.",
      "Work individually. No discussion and no help from an AI assistant during either paper.",
      "Upload your completed papers on the LMS at https://lms-tms.tertiaryinfotech.com/ and sign the Assessment Summary Record.",
      "You are assessed as Competent or Not Yet Competent. An assessor may ask you a short oral question to clarify an answer.",
@@ -249,6 +270,8 @@ BUL(["Answer each Written Exam question in one to three sentences, in your own w
 H("Glossary")
 TBL(["Term", "Meaning"], [
     ("Micro drama", "A scripted series told in vertical episodes of about one to three minutes, each ending on a reason to watch the next."),
+    ("Genre", "The kind of story, and the feeling it promises: romance, revenge, family secret, hidden identity and so on."),
+    ("Scene", "One place and one stretch of time. A new place or time starts a new scene."),
     ("Hook", "The first image or line, inside the first three seconds, that makes a viewer stay."),
     ("Turn", "New information, near the middle of an episode, that changes what the lead wants."),
     ("Cliffhanger", "The last image or line of an episode: an open question that the episode does not answer."),
@@ -257,6 +280,8 @@ TBL(["Term", "Meaning"], [
     ("Logline", "The premise in one sentence: event, flawed lead, goal, deadline and what is lost."),
     ("Beat sheet", "The episode on one page: five beats with start and end times."),
     ("Shot list", "One row per shot: timing, framing, subject, action, location, sound and coverage."),
+    ("Eyeline", "The direction a person looks. Two people in separate clips must look towards each other."),
+    ("Cutaway", "A short shot of an object or a detail, used to hide a join between two shots."),
     ("Coverage", "How a moment reaches the screen: generate it, imply it or build it in the editor."),
     ("Character sheet", "One generated reference image of a character, attached to every shot to keep the face consistent."),
     ("Backplate", "A generated still of an empty location, reused so the place does not change."),
@@ -270,12 +295,12 @@ TBL(["Term", "Meaning"], [
     ("Change Plan", "Three decisions for the next episode, one structural, one scripting and one editing, each tied to a number.")], [1.9, 4.9])
 
 H("Sources")
-P("Facts and platform rules quoted in this guide were checked on 20 November 2026. Platforms and tools change; check the page before you rely on a rule.")
+P("Facts and platform rules quoted in this guide were checked between 20 November and 24 December 2026. Platforms and tools change; check the page before you rely on a rule.")
 BUL([f"{name}: {url}" for name, url in C.SOURCES.values()])
 P(M.NOTE, italic=True, color=GREY)
 
 prodoc.add_page_numbers(doc); prodoc.enable_update_fields(doc)
 OUT = os.path.join(REPO, "courseware", f"LG-{C.SHORT_TITLE}.docx")
-doc.save(OUT)
+doc.core_properties.author = C.ORG; doc.core_properties.last_modified_by = C.ORG; __import__('prodoc').keep_tables_readable(doc); doc.save(OUT)
 open(os.path.join(REPO, f"LG-{C.SHORT_TITLE}.md"), "w", encoding="utf-8").write("\n".join(MD).replace("\n\n\n", "\n\n") + "\n")
 print(f"Saved {OUT}  ({FIG[0]} figures) and the Markdown mirror")

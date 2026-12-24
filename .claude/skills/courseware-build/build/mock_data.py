@@ -38,7 +38,7 @@ BRAND RULES
 
 PRODUCTION LIMITS
 Three speaking characters. Two locations: the shop interior and the five-foot way outside.
-Tools: Meta Muse for writing, images (Muse Image), video (Muse Video) and voice, CapCut or Muse's ffmpeg for the edit.
+Tools: Meta Muse for writing, images (Muse Image), video (Muse Video) and voice, LahLah Drama for the plan and LahLah Video for the edit (CapCut is a second choice).
 """
 
 # ------------------------------------------------------------------ Lab 1
@@ -173,7 +173,7 @@ PLAN AROUND THESE WEAK SPOTS
 THREE COVERAGE DECISIONS (one per shot)
 generate = the video model makes the shot.
 imply    = sound, a reaction or a cutaway tells it; nothing new is generated.
-editor   = built in CapCut: typed text, title cards, phone screens, the end card.
+editor   = built in LahLah Video: typed text, title cards, phone screens, the end card.
 """
 BEAT_HEAD = ["beat", "start_sec", "end_sec", "what_happens", "purpose"]
 BEATS1 = [("hook", 0, 3, "Hands open a dented biscuit tin: recipe cards with one gap", "an image that asks a question"),
@@ -282,7 +282,7 @@ LOG_REF = _csv([LOG_HEAD,
  ["TinSheet", "2", "Muse Image", "Same prompt, with views 3 and 4 changed: 'five blank cream recipe cards standing in a row with ONE obvious empty slot where a sixth card is missing'; 'close-up of that single empty slot'.", "one clear empty slot in view 3 and its close-up in view 4; the slot is wider than one card", "VIEWS 3 AND 4: five blank cards and ONE obvious empty slot", "yes"],
  ["ShopNight", "1", "Muse Image", "Empty interior of a small heritage kueh shop in a Singapore shophouse at night, vertical 9:16, three-quarter view from the doorway: glass counter with bamboo steamers, green-and-white mosaic floor, shelves with glass jars, one warm tungsten bulb, blue streetlight through the shutter slats; no people; no readable signs.", "matches; the back shelves are sharper than 'shallow depth of field' and one small label on a far shelf", "", "yes"],
  ["1", "1", "Muse Video", _P1, "10 s, 720x1280; a red tin, not the TinSheet tin; older hands with red nails; handwriting on the cards", "", "no"],
- ["1", "2", "Muse Video", _P2, "right tin, young hands, blank cards, one slot; but the word 'TinSheet' is printed on the tin and the camera pushes in from a wide view", "REFERENCES, SUBJECT and ACTION all changed: breaks the one-change rule, so each effect cannot be told apart", "no"],
+ ["1", "2", "Muse Video", _P2, "right tin, young hands, blank cards, one slot; but the word 'TinSheet' is printed on the tin and the camera pushes in from a wide view", "REFERENCES, SHOT TYPE, SUBJECT, ACTION and AVOID all changed: breaks the one-change rule, so each effect cannot be told apart", "no"],
  ["1", "3", "Muse Video", _P3, "lettering gone; tin, hands, blank cards and slot right; camera still pushes in from wide, not top-down; accepted and trimmed to the 3 s where the slot shows", "REFERENCES: describe the images by content, not by name", "yes"],
  ["6", "1", "Muse Video", _PM, "5 s; face, ponytail, shirt, watch, tin and shop match the sheets; the push-in overshoots to a profile close-up; her line was quiet and late, so it is dubbed from a voice file", "", "yes"],
  ["4", "1", "Muse Video", _PD, "10 s; action, lanyard, folder and blank paper match; but he does not read as a Joo Chiat local because the prompt gave no ethnicity, and he looks towards the lens; next version adds 'Singaporean Chinese'", "", "yes"],
@@ -463,12 +463,12 @@ PUB_T = _csv([["field", "value"]] + [[k, ""] for k in ("title", "caption", "hash
 PLAN_HEAD = ["kind", "finding", "evidence", "cause", "change_for_episode_4", "how_we_will_know"]
 PLAN_T = _csv([PLAN_HEAD, ["STRUCTURE", "", "", "", "", ""], ["SCRIPT", "", "", "", "", ""], ["EDIT", "", "", "", "", ""]])
 PLAN_REF = _csv([PLAN_HEAD,
- ["STRUCTURE", "Episode 2 lost 11 points in 6 seconds and finished at 33% completion", "Ep 2, seconds 28 to 34", "the turn arrives at second 40; 37 seconds of setup with no new information",
-  "Land the turn of Episode 4 by second 25: open on Darren tasting, and reveal the buyer's name at second 22", "Episode 4 completion rate 38% or higher"],
+ ["STRUCTURE", "Episode 2 lost 11 points in 6 seconds and finished at 33% completion; Episode 3 kept only 52% at second 4", "Ep 2, seconds 28 to 34; Ep 3, seconds 0 to 4", "the turn arrives at second 40 after 37 seconds with no new information; a recap card delays the hook of Episode 3",
+  "Land the turn of Episode 4 by second 25: open on Darren tasting with no recap card, and reveal the buyer's name at second 22", "Episode 4 completion rate 38% or higher; viewed vs swiped away 65% or higher at second 3"],
  ["SCRIPT", "Episode 1 lost 11 points in 6 seconds", "Ep 1, seconds 13 to 19", "the voice-over explains what the 1978 photograph already shows",
   "Cut every line that describes the picture; give the photograph 4 seconds with one line of 6 words or fewer", "no 6-second window in Episode 4 loses more than 6 points"],
- ["EDIT", "Episode 3 kept only 52% at second 4 and lost 9 points at seconds 43 to 49", "Ep 3, seconds 0 to 4 and 43 to 49", "a recap card delays the hook; music drowns the dialogue and captions are missing",
-  "Remove the recap card so the hook is the first frame; keep music 15 dB under dialogue and caption every line", "viewed vs swiped away 65% or higher at second 3"],
+ ["EDIT", "Episode 3 lost 9 points in 6 seconds", "Ep 3, seconds 43 to 49", "music drowns the dialogue and captions are missing",
+  "Keep music 15 dB under dialogue and caption every line", "no spoken line in Episode 4 loses more than 4 points"],
 ])
 RETENTION_REPORT = '''#!/usr/bin/env python3
 """Usage: python3 scripts/retention_report.py data/analytics-ep1-3.csv

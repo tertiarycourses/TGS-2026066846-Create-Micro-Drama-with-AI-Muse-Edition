@@ -15,8 +15,8 @@ SHORT_TITLE  = "Create Micro Drama with AI - Muse Edition"   # used in output fi
 EDITION      = "Muse Edition"                         # Meta Muse replaces Claude + Higgsfield; TITLE, LOs and timings unchanged
 COURSE_CODE  = "TGS-2026066846"
 COURSE_TYPE  = "CASL"                                 # TGS- code: built to the WSQ house standard, no SoA, LO-mapped
-VERSION      = "v1.0"                                 # Muse Edition numbering, built from the main course v2.0
-VERSION_DATE = "28 November 2026"
+VERSION      = "v2.0"                                 # Muse Edition numbering, kept in step with the main course v3.0
+VERSION_DATE = "24 December 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
 TRAINER      = "Dr. Alfred Ang"
@@ -25,6 +25,11 @@ REPO_NAME    = "TGS-2026066846-Create-Micro-Drama-with-AI-Muse-Edition"
 REPO_URL     = "https://github.com/tertiarycourses/" + REPO_NAME
 PROMPTS_URL  = "https://tertiarycourses.github.io/" + REPO_NAME + "/prompts/"
 COURSE_URL   = "https://www.tertiarycourses.com.sg/"
+# The two free course apps (public GitHub releases; the links always serve the newest version)
+GET_DRAMA_PAGE = "https://github.com/alfredang/LahLahDrama"
+GET_VIDEO_PAGE = "https://github.com/alfredang/LahLahVideo"
+GET_DRAMA = GET_DRAMA_PAGE + "/releases/latest/download/"
+GET_VIDEO = GET_VIDEO_PAGE + "/releases/latest/download/"
 UNIQUE_SKILLS = ["Narrative Design", "Immersive Video Editing"]
 SCENARIO     = ("The Kueh Heiress: a six-episode vertical micro drama for Ondeh Days, a fictional heritage kueh "
                 "shop in Joo Chiat. You are the showrunner; you write, generate and edit Episode 1")
@@ -61,7 +66,7 @@ TOPICS = [
              "Conflict, stakes and escalation across episodes",
              "Constructing the hook, the turn and the cliffhanger"]),
  dict(num=3, day=1, lo="LO3", title="Scripting and Shot Planning", short="Script and shots", icon="pen",
-      pitch="Pictures cost cents, video costs dollars. Plan every angle and close-up on paper first.",
+      pitch="A picture takes seconds, a clip takes minutes. Plan every angle and close-up on paper first.",
       items=["Writing dialogue that carries story at speed",
              "Episode beat sheets and scene breakdowns",
              "Shot lists and storyboards for vertical framing",
@@ -75,7 +80,7 @@ TOPICS = [
              "Refining prompts until an asset matches the script",
              "Rights, likeness and disclosure considerations for AI-generated content"]),
  dict(num=5, day=2, lo="LO5", title="Immersive Editing for Vertical Episodes", short="Immersive editing", icon="film",
-      pitch="Six clips become one episode when the cuts, the sound and the look agree.",
+      pitch="Separate clips become one episode when the cuts, the sound and the look agree.",
       items=["Assembly editing: building the episode from generated assets",
              "Pace, rhythm and cutting to sustain retention",
              "Continuity across shots generated separately",
@@ -113,47 +118,47 @@ _SPLIT = {  # topic: (seg1 IP, DI, DM), (seg2 IP, DM, DP, DI)
 }
 # What each row covers (topic -> seven row texts, in order)
 _ROWS = {
- 1: ["Course introduction and learning outcomes. What micro drama is and how it differs from short-form content and traditional drama; episode length, series structure and release cadence",
+ 1: ["Course introduction and learning outcomes. What micro drama is and how it differs from short-form content and traditional drama; episode length, series structure and release cadence; the twelve genres and what each one promises",
      "Which episodes would you keep watching? Class compares two series openers and names the moment attention is won or lost",
-     "Guided viewing: the trainer pauses a micro drama episode at the hook, the turn and the cliffhanger and maps them on the Format Sheet",
+     "Guided viewing: the trainer pauses a micro drama episode at the hook, the turn and the cliffhanger and maps them on the Format Sheet; then a first look at The Last Cup in LahLah Drama",
      "Vertical framing and how it changes composition; the first three seconds, retention and drop-off; platform conventions, subtitling norms and discovery mechanics",
-     "The trainer fills in a Format Sheet for The Kueh Heiress: episode length, count, cadence, safe zones and caption rules",
-     "Lab 1: Format teardown. Tear down one episode and complete the Format Sheet for The Kueh Heiress",
+     "The trainer fills in a Format Sheet for The Kueh Heiress: episode length, count, cadence, safe zones and caption rules; prompt demonstration: one opening told in two genres",
+     "Lab 1: Format teardown. Tear down one episode, complete the Format Sheet for The Kueh Heiress, then write your own prompt for one opening in two genres",
      "Lab 1 debrief: which convention surprised you, and which will you break on purpose?"],
- 2: ["Conceptualising a premise that sustains a series: winning tropes and the four-part logline; story arc across a series and within a single episode; the four-part spine: hook, build-up, escalation, cliffhanger",
+ 2: ["Conceptualising a premise that sustains a series: genre, winning tropes and the four-part logline; story arc across a series and within a single episode; the four-part spine: hook, build-up, escalation, cliffhanger",
      "Would this premise survive six episodes? Class stress-tests three loglines",
-     "The trainer turns the Ondeh Days brief into a logline, a character sheet (want, obstacle, flaw) and a six-episode arc with an AI writing partner",
-     "Conflict, stakes and escalation across episodes; constructing the hook, the turn and the cliffhanger; the five story rules; every cliffhanger is the next hook; character signature details and voice cards",
-     "The trainer rewrites one weak cliffhanger three ways and checks the arc with arc_check.py",
-     "Lab 2: Series bible. Build the logline, characters and six-episode arc for The Kueh Heiress (PP Task 1 evidence)",
+     "The trainer turns the Ondeh Days brief into a logline, a character sheet (want, obstacle, flaw) and a six-episode arc with an AI writing partner, then brings the bible into LahLah Drama",
+     "Conflict, stakes and escalation across episodes; constructing the hook, the turn and the cliffhanger; the five story rules; good practice for episodes; every cliffhanger is the next hook; character signature details and voice cards",
+     "The trainer rewrites one weak cliffhanger three ways and checks the arc with arc_check.py; prompt demonstration: three honest endings",
+     "Lab 2: Series bible. Build the logline, characters and six-episode arc for The Kueh Heiress in LahLah Drama, then write your own prompt for a stronger ending (PP Task 1 evidence: the series bible)",
      "Lab 2 debrief: peer critique of two series bibles. Where does the cliffhanger frustrate instead of pull?"],
- 3: ["Writing dialogue that carries story at speed; episode beat sheets and scene breakdowns",
+ 3: ["Series, episode, scene, shot and prompt: what each level decides; writing dialogue that carries story at speed; episode beat sheets and scene breakdowns",
      "Read-aloud test: which line can go? Class cuts an 85-word scene to 45 words",
-     "The trainer turns the Episode 1 arc row into a timed beat sheet and a vertical shot list, marking each shot generate or imply",
-     "Shot lists and storyboards for vertical framing: shot sizes, close-ups on the face for tension, camera angles and moves; planning coverage; writing to what AI tools can and cannot produce",
-     "The trainer rewrites two shots the tools cannot produce into shots they can, then runs shot_check.py",
-     "Lab 3: Script and shot list. Write the Episode 1 script and shot list (PP Task 2 evidence)",
+     "The trainer turns the Episode 1 arc row into a timed beat sheet and a vertical shot list, marking each shot generate or imply, on the Scripts and Shots pages of LahLah Drama",
+     "Shot lists and storyboards for vertical framing: shot sizes, close-ups on the face for tension, camera angles and moves; good practice for scenes, storyboards and shots; planning coverage; writing to what AI tools can and cannot produce",
+     "The trainer rewrites two shots the tools cannot produce into shots they can, then runs shot_check.py and builds the storyboard in LahLah Drama; prompt demonstration: one flat row into a filmable shot",
+     "Lab 3: Script and shot list. Write the Episode 1 script and shot list, see the storyboard, then write your own prompt to rescue one shot (PP Task 2 evidence: the shot list)",
      "Lab 3 debrief and Day 1 recap: swap shot lists and mark any shot your partner cannot generate"],
  4: ["Review of Day 1. Prompting for video: shot type, subject, action, lighting and style; character, prop and location reference sheets (front without the head, back, face close-up) for consistency across shots",
      "Where does AI video break the illusion? Class ranks four flaws by what a viewer will forgive",
-     "The trainer generates the Mei Lin character sheet and Shot 1 in Muse: the first unusable result, then the refinements logged in the Prompt Log",
+     "The trainer takes the prompts from LahLah Drama into Muse, generates a character sheet and Shot 1, and logs each refinement in the Prompt Log",
      "Generating voice, dialogue and sound; cinematic prompting and the Muse workflow (Muse Image, Muse Video, Muse voices); refining prompts until an asset matches the script; rights, likeness and disclosure",
-     "The trainer generates one voice line and a room tone, and fills in the disclosure row for the episode",
-     "Lab 4: Generate the assets. Character sheet, backplate, video shots and voice for Episode 1, with a Prompt Log (PP Task 3 evidence)",
+     "The trainer generates one voice line and a room tone, fills in the disclosure row, and puts the finished clips back into LahLah Drama",
+     "Lab 4: Generate the assets. Character sheet, backplate and voice for Episode 1, then one shot from a prompt you write yourself, with a Prompt Log (PP Task 3 evidence)",
      "Lab 4 debrief: show your worst first result and the change that fixed it"],
  5: ["Assembly editing: building the episode from generated assets; pace, rhythm and cutting to sustain retention",
      "Same shots, two cuts: which one holds you? Class compares a slow cut and a tight cut",
-     "The trainer assembles Episode 1 in CapCut on a 9:16 timeline: rough cut, trim to the beat sheet, fix one continuity break",
-     "Continuity across shots generated separately; sound design, music and dialogue mixing; colour, cinematic effects (freeze-frame cliffhanger, flashback flash, name cards) and titling; editing in CapCut, LahLah Video or entirely in Muse",
-     "The trainer adds captions inside the safe zone, balances dialogue against music and exports the episode",
-     "Lab 5: Edit Episode 1. Assemble, pace, fix continuity, mix sound, caption and export a vertical episode (PP Task 4 evidence)",
+     "The trainer sends Episode 1 from LahLah Drama to LahLah Video with one button: rough cut, trim to the beat sheet, fix one continuity break",
+     "Continuity across shots generated separately; sound design, music and dialogue mixing; colour, cinematic effects (freeze-frame cliffhanger, flashback flash, name cards) and titling; editing in LahLah Video, CapCut or entirely in Muse",
+     "The trainer adds captions inside the safe zone, balances dialogue against music and exports the episode; prompt demonstration: a cutaway that hides a join",
+     "Lab 5: Edit Episode 1. Assemble, pace, fix continuity, add a cutaway from your own prompt, mix sound, caption and export a vertical episode (PP Task 4 evidence)",
      "Lab 5 debrief: screening and peer critique of two rough cuts"],
- 6: ["Export settings and platform delivery requirements; titles, covers and trailers, captions and hooks; free-teaser and paid-episode monetisation; retention curves, completion rate and engagement metrics",
+ 6: ["Export from LahLah Video to YouTube, TikTok, Instagram or an MP4; platform delivery requirements; titles, covers and trailers, captions and hooks; free-teaser and paid-episode monetisation; retention curves, completion rate and engagement metrics",
      "What does this retention curve say about structure? Class reads two curves",
      "The trainer reads the Episode 1 to 3 analytics pack with retention_report.py and marks each drop on the beat sheet",
      "Reading where an audience dropped off and why; determining what to change in the next episode or series",
-     "The trainer turns three findings into a Change Plan: one structural, one scripting and one editing change",
-     "Lab 6: Publish and analyse. Write the publishing pack, read the analytics and decide the changes for Episode 4",
+     "The trainer turns three findings into a Change Plan: one structural, one scripting and one editing change; prompt demonstration: a cover that wins the tap",
+     "Lab 6: Publish and analyse. Write the publishing pack, make a cover from your own prompt, read the analytics and decide the changes for Episode 4",
      "Lab 6 debrief and course recap: one change each learner will make to the next episode"],
 }
 _METHOD_ORDER = [("IP", "DI", "DM"), ("IP", "DM", "DP", "DI")]
@@ -225,11 +230,17 @@ VENUE = "12 Woodlands Square, #07-85/86/87 Woods Square Tower 1, Singapore 73771
 RESOURCES = ["Trainer's computer", "LCD projector", "Screen", "Whiteboard", "Coloured markers for each table",
              "Classroom seating arranged to allow paired and small-group practice"]
 LEARNER_KIT = ["Your own laptop (Windows or macOS) with Chrome or Edge", "Headphones for the sound mix",
-               "A Meta Muse account (muse.ai, the Muse app or WhatsApp; 18 and over, check the sign-up screen; free plan with a weekly usage limit) for writing, image, video and voice generation",
-               "CapCut desktop (capcut.com) for the vertical edit"]
+               "A Meta Muse account (muse.ai, the app or WhatsApp; 18 and over; free plan with a weekly limit) for writing, pictures, video and voices",
+               "LahLah Drama and LahLah Video, both free, installed before Day 1 (links in the Learner Guide)"]
 
-# ------------------------------------------------------------------ sources cited in the deck and Learner Guide (checked 20 Nov 2026)
+# ------------------------------------------------------------------ sources cited in the deck and Learner Guide (checked 20 Nov to 24 Dec 2026)
 SOURCES = {
+ "digitali": ("Digital i, 'Romance, betrayal, revenge: who's watching microdramas on YouTube?', 9 Dec 2026",
+              "https://www.digital-i.com/insight-articles/romance-betrayal-revenge-whos-watching-microdramas-on-youtube"),
+ "forrester": ("Forrester, 'Microdramas: three surprisingly wrong stereotypes', 3 Sep 2026",
+               "https://www.forrester.com/blogs/microdramas-three-surprisingly-wrong-stereotypes/"),
+ "lldrama": ("LahLah Drama, the free course planning app (Tertiary Infotech Academy)", GET_DRAMA_PAGE),
+ "llvideo": ("LahLah Video, the free course editor (Tertiary Infotech Academy)", GET_VIDEO_PAGE),
  "omdia": ("Omdia at Content Americas, reported by Variety, 20 Jan 2026",
            "https://variety.com/2026/tv/global/microdramas-online-video-growth-global-media-omdia-1236635447/"),
  "imda": ("IMDA-TikTok Microdrama Programme, IMDA press release, 1 Oct 2026",
@@ -242,8 +253,8 @@ SOURCES = {
  "dataeye": ("DataEye data reported by 36Kr, 2026", "https://eu.36kr.com/en/p/4033847265548165"),
  "vpland": ("VP Land, 'Plot Party's Sophia Xing breaks down the AI workflows reshaping the $20B microdrama industry', 4 Aug 2026",
             "https://www.vp-land.com/stories/plot-partys-sophia-xing-breaks-down-the-ai-workflows-reshaping-the-20b-microdrama-industry"),
- "crocs": ("The Wall Street Journal, citing Crocs; Forbes, 24 Nov 2026", "https://www.forbes.com/"),
- "tiktok_series": ("TikTok Series announcement and coverage (Mashable, Search Engine Journal), 2023; check current terms", "https://newsroom.tiktok.com/"),
+ "crocs": ("The Wall Street Journal, citing Crocs, 18 Mar 2026 (Dow Jones Newswires copy)", "https://www.itiger.com/hans/news/2620231125"),
+ "tiktok_series": ("TikTok Newsroom, TikTok Series, 26 Jun 2023; check current terms", "https://newsroom.tiktok.com/series?lang=en-ZA"),
  "yt_ypp": ("YouTube Help: YouTube Partner Program overview and eligibility", "https://support.google.com/youtube/answer/72851"),
  "muse": ("Meta, Muse product page and FAQ, checked 28 Nov 2026", "https://ai.meta.com/muse/"),
  "muse_media": ("Meta Superintelligence Labs, 'Introducing Muse Image and Muse Video', 7 Jul 2026", "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"),

@@ -61,7 +61,7 @@ REFERENCES: image 1 is the woman, image 2 is the tin (open, one card missing), i
 
 ### In Meta Muse
 
-1. Send up to four frame prompts per message (Muse makes at most four pictures per message), 9:16, and say "attach MeiLinSheet v2, TinSheet and ShopNight from this chat" for every frame.
+1. Send up to four frame prompts per message (Muse makes at most four pictures per message), 9:16, and say "attach MeiLinSheet, TinSheet and ShopNight from this chat" for every frame.
 2. Ask Muse to report, per frame, whether the face matches the sheet and what it would change.
 3. Ask Muse to lay the approved frames out as a board Artifact (one row per shot: picture | camera move | action | line) and to export `storyboard.csv` and `shot-list.csv` as files.
 

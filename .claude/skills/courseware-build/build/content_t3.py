@@ -9,18 +9,18 @@ A = [
  dict(k="compare", t="Dialogue at Speed: Say Less Than the Picture", s="At 60 seconds you can afford about 90 spoken words. Every one must move the story or reveal a person.",
       left=("Too slow (41 words)", "pause", ["'This tin belonged to my grandmother, who started this shop in 1978.'", "'She kept all her recipes in it, and now that she has passed away it belongs to me.'",
                                            "'But it looks like one of the recipe cards is missing.'"]),
-      right=("At speed (15 words)", "bolt", ["PICTURE: hands open the tin; one gap in the cards", "'Ah Ma left me forty-one recipes.'", "'The one that paid for this shop is gone.'"]),
+      right=("At speed (15 words)", "bolt", ["PICTURE: the lid lifts; one gap in the cards", "'Ah Ma left me forty-one recipes.'", "'The one that paid for this shop is gone.'"]),
       tip="The picture carries who, where and what. The line carries what the picture cannot: why it matters.",
       x="Dialogue in micro drama has no time to explain. A 60-second episode holds about 90 spoken words. Let the picture show who, where and what, and use the line for what a "
         "picture cannot show: why it matters. The slow version tells us three things we can already see. The fast version says only what is new."),
- dict(k="cards", t="Five Rules for Lines That Carry Story", s="Read every line aloud against a stopwatch. Then apply these in order.", cols=3,
+ dict(k="cards", t="Six Rules for Lines That Carry Story", s="Read every line aloud against a stopwatch. Then apply these in order.", cols=3,
       items=[("Twelve words or fewer", "A longer line outlasts its shot and is hard to lip-sync.", "hash"),
              ("Never describe the picture", "If we can see it, do not say it. Cut the line or change it.", "eye"),
              ("Each line does one job", "Move the plot, or reveal the speaker. Not both, not neither.", "target"),
              ("Enter late, leave early", "Start the scene after the greeting. End it before the goodbye.", "clock"),
              ("End on the unfinished", "The last line of an episode is cut off or asks. 'Don't trust Vivian...'", "bolt"),
              ("Sound like someone", "Singapore English is welcome. One 'lah' in the right mouth says more than a paragraph.", "chat")],
-      x="Five rules make lines carry story at speed. Keep each line to twelve words or fewer. Never say what the picture shows. Give each line one job: plot or character. "
+      x="Six rules make lines carry story at speed. Keep each line to twelve words or fewer. Never say what the picture shows. Give each line one job: plot or character. "
         "Enter the scene late and leave early. End the episode on a line that is cut off or asks a question. And let people sound like themselves."),
  dict(k="table", t="The Beat Sheet: Your Episode on One Page", s="Five rows, timed to the second. If it does not fit this table, it does not fit the episode.",
       head=["Beat", "Seconds", "What happens", "Purpose"],
@@ -75,7 +75,7 @@ B = [
  dict(k="cards", t="Coverage: Generate It, Imply It or Build It in the Editor", s="You do not need to generate everything the script mentions. Choose the cheapest way to make the viewer believe it.", cols=3,
       items=[("Generate", "The video model makes the shot. Use it for faces, hands, objects and mood: what must be seen.", "wand"),
              ("Imply", "A sound, a reaction or a cutaway tells it. A door slam over a close-up is a person leaving. Nothing new is generated.", "eyecheck"),
-             ("Editor", "Typed in CapCut: notices, phone screens, signs, title cards, the end card. Text is always exact.", "edit")],
+             ("Editor", "Typed in LahLah Video: notices, phone screens, signs, title cards, the end card. Text is always exact.", "edit")],
       tip="Episode 1: four shots generated, one implied, three built in the editor. Fewer generated shots means fewer consistency problems.",
       x="Coverage planning decides how each moment reaches the screen. Generate what must be seen. Imply what sound, a reaction or a cutaway can tell. Build readable text in the editor. "
         "The fewer shots you generate, the fewer chances there are for a face or a room to change between shots."),
@@ -136,7 +136,7 @@ _after(B, "The Shot List Is the Contract with Tomorrow",
         "A low angle makes a character powerful, a high angle makes them small, and a top-down shot turns hands and objects into a clue."),
  dict(k="rows", t="Cut Closer as the Stakes Rise, and Hold on the Face",
       s="Tension is built by moving the camera in, shot by shot, until only the face is left.",
-      items=[("eye", "Start wider, end tighter", "Episode 1 runs MS → CU → ECU. The last shot is Mei Lin's eyes as the voice note cuts off."),
+      items=[("eye", "Start wider, end tighter", "From the sale notice on, Episode 1 moves from MS to CU. The last shot holds on Mei Lin's eyes as the voice note cuts off."),
              ("user", "Cut to the listener, not the speaker", "The reaction carries the drama. Darren reads the notice; we watch Mei Lin's face take it in."),
              ("pause", "Hold one beat longer than is comfortable", "A face that keeps reacting after the line ends is where the viewer feels it."),
              ("search", "Insert the object that matters", "A top-down insert of the gap in the cards says 'missing' with no words at all.")],
@@ -165,9 +165,9 @@ _after(DEMO1, "Episode 1 as Eight Vertical Shots",
               ("Clip list shown first", "Muse lists every clip and voice line and waits for a yes.")],
       tip="Spend the most effort on Episode 1: it has to hook. Keep the same sheets and film look in every later episode.",
       src="Andy Lo, 'Micro Dramas Made $11B. Make One a Day With Claude (Full Workflow)', YouTube, 31 Oct 2026",
-      x="A daily workflow in Muse starts by setting up the show once: a show brief, a five-episode outline and a show-notes file that records who knows what and who holds which prop. "
+      x="A daily workflow in Muse starts by setting up the show once: a show brief, an outline of the coming episodes and a show-notes file that records who knows what and who holds which prop. "
         "Each day Muse writes the episode, checks it against five story rules, turns it into a shot list, draws every shot as a storyboard picture, checks every face against the "
-        "reference sheets, and lists the clips for your approval before any video is made. The micro_drama_showrunner skill in labs/skills/ follows this loop; the method comes from a tutorial made with Claude, and the course runs the same loop in Muse."),
+        "reference sheets, and lists the clips for your approval before any video is made. The micro_drama_showrunner skill in labs/skills/ follows this loop; the method comes from a public tutorial, and the course runs the same loop in Muse."),
  dict(k="table", t="Five Production Rules That Go into Every Shot", s="Each rule fixes a failure seen in real AI video tests.",
       head=["Rule", "Why", "Write it like this"],
       body=[("One action per shot", "Four story moments in one 10-second clip and the model chooses its own cuts", "ACTION: she lifts the lid. (Nothing else.)"),
@@ -194,3 +194,7 @@ QUIZ = [
 
 # v2.0 recap poll (house rule, v59 reference deck): a live survey question replaces the clickable MCQ; QUIZ stays as the trainer's recap notes and the LG self-check
 RECAP = ('Which Shot Will Be Hardest to Get from the AI Tools?', ['The extreme close-up on the eyes', 'The over-the-shoulder confrontation', 'The top-down insert of the tin', 'A slow push-in that ends on a face'])
+
+# ====================================================================== v3.0 (24 Dec 2026): genres, good practice, app demonstrations, prompt demos
+import content_v3
+content_v3.extend(3, globals())

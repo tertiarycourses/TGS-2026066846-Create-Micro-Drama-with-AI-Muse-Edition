@@ -28,7 +28,7 @@ A = [
       tip="A title that promises what the episode does not deliver wins the tap and loses the next six episodes.",
       x="A publishing pack surrounds the video: a title that states the hook and the episode number, a cover frame chosen from the episode, a caption whose first line ends on a question, "
         "a check that the first three seconds work without sound, and a pinned comment that points to the next episode. Never promise in the title what the episode does not deliver."),
- dict(k="table", t="Three Numbers Tell You What Happened", s="Platforms name them differently. The definitions below are the ones this course uses.",
+ dict(k="table", t="Three Numbers Tell You What Happened", s="Three numbers, and the curve behind them. Platforms name them differently; these are the definitions this course uses.",
       head=["Metric", "Definition", "What it judges", "Episode 1"],
       body=[("Viewed vs swiped away", "Share of viewers still watching at second 3", "The hook, the cover frame and the title", _pct(1, 3)),
             ("Completion rate", "Share still watching at the last second", "The whole structure, and whether the cliffhanger was reached", _pct(1, 60)),
@@ -91,13 +91,13 @@ B = [
         "that does not earn its time, fixed by cutting. An editing cause is pace, sound, captions or a visible join, fixed on the timeline. 'It was boring' is not a cause."),
  dict(k="table", t="From Finding to Change: Decide What Episode 4 Does Differently", s="A change is ready when an editor could carry it out without asking you a question.",
       head=["Kind", "Evidence", "Change for Episode 4", "How we will know"],
-      body=[("STRUCTURE", "EP 2, 28 to 34 s: minus 11 points", "Land the turn by second 25: reveal the buyer's name at second 22", "Completion 38% or higher"),
+      body=[("STRUCTURE", "EP 2, 28 to 34 s: minus 11 points; EP 3, 0 to 4 s: a recap card", "Land the turn by second 25: reveal the buyer's name at second 22. Open on the hook, with no recap card", "Completion 38% or higher; 65% or more still watching at second 3"),
             ("SCRIPT", "EP 1, 13 to 19 s: minus 11 points", "Cut every line that describes the picture; one line of 6 words over any still", "No 6-second window loses more than 6 points"),
-            ("EDIT", "EP 3, 0 to 4 s and 43 to 49 s", "No recap card; music 15 dB under dialogue; every line captioned", "65% or more still watching at second 3")],
+            ("EDIT", "EP 3, 43 to 49 s: minus 9 points", "Music 15 dB under dialogue; every line captioned", "No spoken line loses more than 4 points")],
       colw=[1.6, 3.2, 4.6, 2.7],
       tip="One change of each kind, each tied to a number and a target. Then publish Episode 4 and read the curve again.",
-      x="Turn each finding into a change that is specific enough for an editor to carry out, and give it a target. For structure: land the turn of Episode 4 by second 25. "
-        "For script: cut every line that describes the picture. For the edit: remove the recap card, keep music fifteen decibels under dialogue and caption every line. "
+      x="Turn each finding into a change that is specific enough for an editor to carry out, and give it a target. For structure: land the turn of Episode 4 by second 25 and open on the hook with no recap card. "
+        "For script: cut every line that describes the picture. For the edit: keep music fifteen decibels under dialogue and caption every line. "
         "Each change names the metric that will show whether it worked."),
 ]
 
@@ -140,7 +140,7 @@ _after(A, "The Publishing Pack: Five Things Around the Video",
         "read at thumbnail size. Make a title-only and a no-title version as well, because the trailer ends on them."),
  dict(k="beats", t="A Trailer That Sells the Series in One Minute",
       s="A narrator line, then a real line from the episode, then the next narrator line. It ends on the poster.",
-      segs=[("VO", 0, 7), ("LINE", 7, 12), ("VO", 12, 22), ("LINE", 22, 27), ("VO", 27, 39), ("LINE", 39, 45), ("VO", 45, 53), ("POSTER", 53, 60)], total=60,
+      segs=[("VO", 0, 7), ("LINE", 7, 12), ("VO", 12, 22), ("LINE", 22, 27), ("VO", 27, 39), ("LINE", 39, 45), ("VO", 45, 55), ("POSTER", 55, 60)], total=60,
       cards_=[("One narrator line per shot", "About ten short lines that tell the story up to the twist, never the ending."),
               ("Real lines between", "The narrator stops and a line from the episode plays: 'Don't trust Vivian…'"),
               ("Best moments only", "The hook, the turn and the cliffhanger of the first episodes, under the voice-over."),
@@ -156,7 +156,7 @@ _after(A, "The Publishing Pack: Five Things Around the Video",
              ("lock", "Paywall at the cliffhanger", "TikTok Series: creators with 10,000+ followers sell collections of up to 80 videos at a price they set. Drama apps free 5 to 10 episodes, then charge coins or VIP."),
              ("users", "Memberships", "YouTube channel memberships (members-only Shorts must be original), or a creator subscription."),
              ("briefcase", "Brand series and licensing", "Crocs' series on ReelShort drew 7.8M views in three weeks. Sell or license a season to a drama app.")],
-      src="YouTube Help: YouTube Partner Program; TikTok Series announcement and coverage; drama-app listings; WSJ and Forbes on Crocs. Terms checked 28 Nov 2026",
+      src="YouTube Help: YouTube Partner Program; TikTok Newsroom, Series (2023); drama-app listings; WSJ on Crocs, 18 Mar 2026. Terms checked 24 Dec 2026",
       x="A series earns in stages. First, grow the audience for free with teaser episodes posted as a numbered playlist on TikTok, YouTube Shorts and Reels, each pointing to the next. "
         "Platform payouts come next: today YouTube's Partner Program opens Shorts revenue sharing at 1,000 subscribers and 10 million Shorts views in 90 days, with higher thresholds "
         "announced from 1 February 2027. Then put a paywall at the cliffhanger: TikTok Series lets creators with 10,000 or more followers sell collections of up to 80 videos at a "
@@ -189,3 +189,7 @@ QUIZ = [
 
 # v2.0 recap poll (house rule, v59 reference deck): a live survey question replaces the clickable MCQ; QUIZ stays as the trainer's recap notes and the LG self-check
 RECAP = ('Where Will You Put the Paywall for Your Series?', ['After episode 3', 'After episode 5', 'After episode 10', 'No paywall: a brand pays'])
+
+# ====================================================================== v3.0 (24 Dec 2026): genres, good practice, app demonstrations, prompt demos
+import content_v3
+content_v3.extend(6, globals())

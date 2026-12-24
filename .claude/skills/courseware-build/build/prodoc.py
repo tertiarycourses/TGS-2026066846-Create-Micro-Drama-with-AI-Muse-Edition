@@ -141,3 +141,20 @@ def enable_update_fields(doc):
     """Tell Word to refresh all fields (TOC, PAGE) when the document opens."""
     settings = doc.settings.element
     uf = OxmlElement("w:updateFields"); uf.set(qn("w:val"), "true"); settings.append(uf)
+
+def keep_tables_readable(doc):
+    """Repeat a table's header row on every page and never split a row across two pages."""
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    for t in doc.tables:
+        if len(t.columns) < 2 or len(t.rows) < 2:
+            continue
+        for r in t.rows:
+            pr = r._tr.get_or_add_trPr()
+            if pr.find(qn("w:cantSplit")) is None:
+                pr.append(OxmlElement("w:cantSplit"))
+        colours = {c.get(qn("w:val"), "").upper() for c in t.rows[0]._tr.iter(qn("w:color"))}
+        if "FFFFFF" in colours:
+            pr = t.rows[0]._tr.get_or_add_trPr()
+            if pr.find(qn("w:tblHeader")) is None:
+                pr.append(OxmlElement("w:tblHeader"))

@@ -189,7 +189,7 @@ def shot(D, kicker, title, path, steps, sub=None, label=None, tipt=None, src=Non
     """Screenshot of a tool on the left, numbered steps on the right."""
     s = D.new(); header(D, s, kicker, title, sub)
     top = 2.4 if sub else 2.0; bot = 6.2 if tipt else 6.7
-    picture(s, path, 0.6, top, maxw=7.4, maxh=bot - top - (0.32 if label else 0))
+    picture(s, path, 0.6, top, maxw=7.4, maxh=bot - top - (0.42 if label else 0))
     if label: text(s, 0.6, bot - 0.28, 7.4, 0.28, label, 10.5, TEAL, bold=True, align="c", autofit=False)
     for i, (t_, d) in enumerate(steps):
         y = top + i * (bot - top) / len(steps)
@@ -387,4 +387,40 @@ def ladder(D, kicker, title, steps, sub=None, tipt=None, src=None):
         text(s, x + 0.2, y + 0.95, w - 0.38, hh - 1.05, d, 11.5, SOFT if i == n - 1 else MUTED, minpt=8.5)
     if tipt: tip(D, s, tipt, y=6.4)
     if src: K.source(D, s, src)
+    return s
+
+# ------------------------------------------------------------------ v3.0 components (24 Dec 2026): real frames and the learner's own-prompt challenge
+def frames(D, kicker, title, items, sub=None, tipt=None, src=None):
+    """A row of real vertical pictures with a caption under each. items: (absolute path, label, description)."""
+    s = D.new(); header(D, s, kicker, title, sub)
+    top = 2.35 if sub else 1.95; bot = 6.2 if tipt else 6.65; n = len(items); cw = 12.1 / n
+    ch = 0.95; ph = bot - top - ch; pw = min(ph * 9 / 16, cw - 0.25); ph = pw * 16 / 9
+    for i, (path, lab, d) in enumerate(items):
+        x = 0.6 + i * cw; px = x + (cw - pw) / 2
+        picture(s, path, px, top, w=pw, h=ph)
+        circle(s, px - 0.12, top - 0.12, 0.42, ACC)
+        text(s, px - 0.12, top - 0.12, 0.42, 0.42, str(i + 1), 13, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+        text(s, x + 0.05, top + ph + 0.1, cw - 0.1, 0.32, lab, 13, INK, bold=True, font=SERIF, align="c", minpt=9.5)
+        text(s, x + 0.05, top + ph + 0.42, cw - 0.1, ch - 0.44, d, 11, MUTED, align="c", minpt=8.5, lh=1.05)
+    if tipt: tip(D, s, tipt, y=6.4)
+    if src: K.source(D, s, src)
+    return s
+
+def challenge(D, kicker, lab):
+    """The lab's challenge: the learner writes their own prompt, captures the result and uploads it."""
+    c = lab["own_prompt"]
+    s = D.new(dark=True); header(D, s, kicker + " · Your challenge", f"Challenge: {c['title']}", c["task"])
+    top = 2.55
+    card(s, 0.6, top, 6.5, 4.1, fill="141311", shadow=False)
+    text(s, 0.85, top + 0.12, 6.0, 0.3, "START FROM THIS FRAME. THE WORDS ARE YOURS.", 10.5, ACC, bold=True, autofit=False)
+    text(s, 0.85, top + 0.45, 6.0, 3.55, c["frame"], 12.5, LIGHT, font=MONO, minpt=8.5, lh=1.12)
+    card(s, 7.3, top, 5.4, 1.95, fill=PANEL, shadow=False)
+    text(s, 7.55, top + 0.1, 4.9, 0.3, "YOUR PROMPT MUST HAVE", 10.5, ACC, bold=True, autofit=False)
+    text(s, 7.55, top + 0.42, 4.95, 1.48, "\n".join("✓  " + m for m in c["must"]), 12.5, WHITE, minpt=9, lh=1.1)
+    for i, (ic, hd, tx) in enumerate([("camera", "Capture", c["capture"]), ("send", "Upload", c["upload"])]):
+        y = top + 2.1 + i * 1.04
+        card(s, 7.3, y, 5.4, 0.96, fill=ACC_D if i else PANEL, shadow=False)
+        icon(s, ic, 7.48, y + 0.23, 0.5, fill=ACC if not i else TEAL)
+        text(s, 8.15, y + 0.06, 4.4, 0.3, hd, 13.5, WHITE, bold=True, font=SERIF, autofit=False)
+        text(s, 8.15, y + 0.36, 4.45, 0.58, tx, 11.5, LIGHT, minpt=8.5, lh=1.04)
     return s

@@ -12,7 +12,7 @@
 
 - STYLE. yes (course). The look.md sentence, lens, grain.
 
-- REFERENCES. when attaching. "Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin". Name the sheets (ShopNight, MeiLinSheet v2, TinSheet) only in your message, never inside the prompt: Muse Video can print a name on screen.
+- REFERENCES. when attaching. "Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin". Name the sheets (ShopNight, MeiLinSheet, TinSheet) only in your message, never inside the prompt: Muse Video can print a name on screen.
 
 - CAST. when people appear. Every person in the clip, then "and nobody else".
 

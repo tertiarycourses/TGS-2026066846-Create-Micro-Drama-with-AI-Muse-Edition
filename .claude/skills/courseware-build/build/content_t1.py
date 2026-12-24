@@ -43,7 +43,7 @@ A = [
       segs=[("HOOK", 0, 3), ("SETUP", 3, 20), ("TURN", 20, 34), ("ESCALATION", 34, 52), ("CLIFFHANGER", 52, 60)], total=60,
       cards_=[("Hook", "One image that asks a question. No greeting, no title card, no recap."),
               ("Setup", "Who wants what, shown fast. Seventeen seconds is generous."),
-              ("Turn", "New information changes what the lead wants. It lands near the middle."),
+              ("Turn", "New information changes what the lead wants. It lands before the half-way mark."),
               ("Escalation", "The cost of failing rises and becomes personal."),
               ("Cliffhanger", "Cut on an open question. Never answer it in this episode.")],
       x="Almost every micro drama episode has the same five beats. The hook is an image in the first three seconds. The setup shows who wants what. The turn brings new "
@@ -54,7 +54,7 @@ A = [
       items=[("How long is an episode?", "One to three minutes is the working range. Shorter suits a brand series and a first project: The Kueh Heiress runs 60 to 75 seconds.", "clock"),
              ("How many episodes?", "The IMDA-TikTok programme plans 50 to 100 episodes per project; a brand series can be far shorter. Fewer episodes need a tighter premise, not a thinner one.", "layers"),
              ("How often do they drop?", "Daily at a fixed time builds a habit. All at once invites a binge and loses the wait. Choose one and print it on every end card.", "calendar")],
-      tip="The Kueh Heiress: six episodes of 60 to 75 seconds, daily at 8.00 pm. You will write these numbers into your Format Sheet in Lab 1.",
+      tip="The Kueh Heiress: six episodes of 60 to 75 seconds, daily at 8.00 pm. Episode 1 is planned at 60 seconds, and a finished cut of 55 to 65 passes the checker.",
       x="Before writing, fix three numbers. Episode length: one to three minutes is the working range. Episode count: the IMDA-TikTok programme plans 50 to 100 episodes per "
         "project, and a brand series can be far shorter. Release cadence: a daily drop at a fixed time builds a habit, while releasing everything at once removes the wait that a cliffhanger depends on."),
 ]
@@ -191,3 +191,7 @@ QUIZ = [
 
 # v2.0 recap poll (house rule, v59 reference deck): a live survey question replaces the clickable MCQ; QUIZ stays as the trainer's recap notes and the LG self-check
 RECAP = ('Which Format Rule Will Be Hardest to Keep in Your Series?', ['A hook in the first 3 seconds', 'Faces high, captions in the safe zone', '60 to 75 seconds, no longer', 'One episode a day at a fixed time'])
+
+# ====================================================================== v3.0 (24 Dec 2026): genres, good practice, app demonstrations, prompt demos
+import content_v3
+content_v3.extend(1, globals())

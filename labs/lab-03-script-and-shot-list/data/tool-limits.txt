@@ -18,4 +18,4 @@ PLAN AROUND THESE WEAK SPOTS
 THREE COVERAGE DECISIONS (one per shot)
 generate = the video model makes the shot.
 imply    = sound, a reaction or a cutaway tells it; nothing new is generated.
-editor   = built in CapCut: typed text, title cards, phone screens, the end card.
+editor   = built in LahLah Video: typed text, title cards, phone screens, the end card.

@@ -176,6 +176,8 @@ def text(s, x, y, w, h, t, size=14, color=INK, bold=False, font=SANS, align="l",
         p.alignment = {"l": PP_ALIGN.LEFT, "c": PP_ALIGN.CENTER, "r": PP_ALIGN.RIGHT}[align]
         p.line_spacing = lh
         _runs(p, para, font, size, bold, italic, color)
+        if not para:   # an empty paragraph defaults to 18 pt and pushes the text out of its box: give it half a line
+            p._p.get_or_add_endParaRPr().set("sz", str(int(size * 60)))
     return tb
 
 def rich(s, x, y, w, h, runs_paras, size=14, align="l", anchor="t", lh=1.15, space=4):

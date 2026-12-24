@@ -22,7 +22,7 @@ A = [
       body=[("The question test", "What single question keeps a viewer until the last episode?", "Will Mei Lin recover the recipe before the shop is sold?"),
             ("The obstacle test", "Can you name five different things that go wrong?", "Missing card, rival's offer, failed batch, betrayal, the flame"),
             ("The opponent test", "Does someone want the opposite, and believe they are right?", "Vivian believes the recipe was promised to her"),
-            ("The clock test", "What makes waiting impossible?", "The shophouse sells in 30 days, then in 3"),
+            ("The clock test", "What makes waiting impossible?", "The shophouse sells in 30 days, then in 3 days"),
             ("The production test", "Can it be told with three characters and two locations?", "Mei Lin, Vivian, Darren; the shop and the five-foot way")],
       colw=[2.3, 4.9, 4.9],
       x="Stress-test a premise with five questions. What one question holds the viewer to the end? Can you list five different setbacks? Is there an opponent who believes they are right? "
@@ -133,7 +133,7 @@ QUOTE = ("Show the viewer the danger the character cannot see. A surprise lasts 
 
 _after(A, "Two Arcs Run at Once: the Series and the Episode",
  dict(k="beats", t="Every Episode Runs on Four Moves: Hook, Build-up, Escalation, Cliffhanger",
-      s="A 75-second episode of The Kueh Heiress. The four moves repeat in every episode of the season.",
+      s="A 75-second episode, the longest The Kueh Heiress allows. The four moves repeat in every episode of the season.",
       segs=[("HOOK", 0, 5), ("BUILD-UP", 5, 35), ("ESCALATION", 35, 64), ("CLIFF", 64, 75)], total=75,
       cards_=[("Hook: open on the loudest moment", "Show the peak first, without the reason. A dented tin, a gap where one card should be."),
               ("Build-up: swing the emotion", "Every 20 to 30 seconds: a start, then hope, then a hit, then a chance."),
@@ -222,3 +222,7 @@ QUIZ = [
 
 # v2.0 recap poll (house rule, v59 reference deck): a live survey question replaces the clickable MCQ; QUIZ stays as the trainer's recap notes and the LG self-check
 RECAP = ('Which of the Four Moves Is Weakest in Your Episode 1?', ['The hook', 'The build-up', 'The escalation', 'The cliffhanger'])
+
+# ====================================================================== v3.0 (24 Dec 2026): genres, good practice, app demonstrations, prompt demos
+import content_v3
+content_v3.extend(2, globals())

@@ -14,9 +14,9 @@ A = [
         "Today each planned shot becomes a generated asset, each asset is judged against the script, and the assets are edited into an episode."),
  dict(k="table", t="A Video Prompt Has Five Parts. Write All Five, Every Time.", s="A vague prompt lets the model choose. Five named parts make the choices yours.",
       head=["Part", "It answers", "Shot 1 of The Kueh Heiress"],
-      body=[("SHOT TYPE", "How close, what angle, does the camera move?", "Extreme close-up from directly above, static camera, vertical 9:16"),
+      body=[("SHOT TYPE", "How close, what angle, does the camera move?", "Extreme close-up, static camera, vertical 9:16"),
             ("SUBJECT", "Who or what, with the details that identify them", "A woman's hands with a thin silver watch; a dented vintage biscuit tin"),
-            ("ACTION", "ONE thing that happens", "The hands spread the recipe cards apart to show one empty gap"),
+            ("ACTION", "ONE thing that happens", "The lid lifts to show the recipe cards with one empty gap"),
             ("LIGHTING", "Where the light comes from and its colour", "One warm tungsten bulb from above, deep teal shadows"),
             ("STYLE", "The look, lens and mood", "Photorealistic drama, shallow depth of field, 35mm film grain, slow and tense")],
       colw=[1.8, 4.4, 5.9],
@@ -27,12 +27,12 @@ A = [
  dict(k="compare", t="Same Shot, Two Prompts", s="Both ask for the opening shot. Only one tells the model what the script needs.",
       left=("Vague", "question", ["'A woman opens an old tin of recipes in a shop, cinematic.'", "The model picks the framing: usually a wide shot", "The model picks the light: usually daylight",
                                   "She may smile; the tin may be new; a second person may appear"]),
-      right=("Five-part", "check", ["Extreme close-up from above: we see only hands and tin", "The watch identifies her without a face", "One action: the cards part, the gap shows",
+      right=("Five-part", "check", ["Extreme close-up: we see only hands and tin", "The watch identifies her without a face", "One action: the lid lifts, the gap shows",
                                     "One bulb, teal shadows: the mood of the whole series"]),
       tip="A good prompt reads like a row of your shot list, because it is one.",
       x="Compare two prompts for the same shot. The vague prompt leaves framing, light, expression and even the number of people to the model. The five-part prompt fixes each of them, "
         "and it reads like a row of the shot list. That is the point of yesterday's planning: the shot list is the prompt, written early."),
- dict(k="flow", t="One Face Across Six Shots: the Character Sheet Method", s="Most AI micro dramas break here. Five habits hold a character together.",
+ dict(k="flow", t="One Face Across Every Shot: the Character Sheet Method", s="Most AI micro dramas break here. Five habits hold a character together.",
       steps=[("user", "Generate one sheet", "Front without the head, back and a face close-up, one outfit, plain grey."),
              ("image", "Attach it every time", "Use it as the reference or start image for every shot of that character."),
              ("hash", "Repeat four identity words", "Low ponytail, blue shirt, rolled sleeves, silver watch. Never reword them."),
@@ -70,12 +70,12 @@ DEMO1 = [
  dict(k="table", t="Three Versions of Shot 1, From the Course Test", s="The log is what you are assessed on. It shows that you refined on purpose, not by luck.",
       head=["Version", "Result against the script", "The change", "Accepted"],
       body=[("1", "A red tin, older hands with red nails, handwriting on the cards", "none: first attempt, nothing attached", "no"),
-            ("2", "Right tin, young hands, blank cards, one slot. 'TinSheet' printed on the tin", "three lines at once: tin attached, hands, blank cards", "no"),
-            ("3", "Lettering gone; tin, hands and slot right; camera still pushes in", "REFERENCES described by content, not by name", "yes")],
+            ("2", "Right tin, young hands, blank cards, one slot. 'TinSheet' printed on the tin", "five parts at once: references, camera, hands, cards, AVOID", "no"),
+            ("3", "Lettering gone; tin, hands and slot right; the camera ignored 'from directly above'", "REFERENCES described by content, not by name", "yes")],
       colw=[1.1, 5.4, 4.4, 1.2],
-      tip="Version 2 changed three lines, so we cannot tell which one fixed the tin. Change one line per attempt.",
+      tip="Version 2 changed five parts, so we cannot tell which one fixed the tin. Change one line per attempt.",
       x="Demonstration, continued, with the real Prompt Log from the course test in Meta Muse on 28 November 2026. Version 1 had no references and drew the wrong tin and older hands. "
-        "Version 2 attached the tin sheet and changed the hands and the cards at the same time: the shot improved, but we cannot say which change did what, and the reference name "
+        "Version 2 attached the tin sheet and changed the camera, the hands, the cards and the AVOID line at the same time: the shot improved, but we cannot say which change did what, and the reference name "
         "was printed on the tin. Version 3 changed one line, describing the references by content, and the lettering disappeared. The camera still ignored 'static, from directly "
         "above', so it was accepted and trimmed in the edit."),
 ]
@@ -139,7 +139,7 @@ POLL = ("Mei Lin's Face Changes Between Shot 2 and Shot 3. What Do Viewers Do?",
         ["Nothing. Nobody notices", "They notice, but keep watching", "They stop believing and swipe", "They comment 'AI' and keep watching"],
         "Faces changing between scenes is one of the biggest problems in AI micro drama. Today's first fix is the character sheet.")
 
-_after(A, "One Face Across Six Shots: the Character Sheet Method",
+_after(A, "One Face Across Every Shot: the Character Sheet Method",
  dict(k="charsheet", t="The Character Sheet: Front Without the Head, Back, Face Close-Up",
       s="One image per character, on plain grey. The video model takes the outfit from the body and the face from one place only.",
       notes_=[("Leave the head off the front", "If two panels show a face, the model may use one in one shot and the other in the next. One face reference, one face."),
@@ -154,7 +154,7 @@ _after(A, "One Face Across Six Shots: the Character Sheet Method",
       items=[("Props: every angle, every state", "TinSheet shows the tin closed, open, with the gap in the cards, and the torn half card.", "box"),
              ("Small details: their own close-up", "Mei Lin's silver watch or Vivian's jade bangle, attached with the sheet.", "search"),
              ("Places: empty, three-quarter view", "ShopNight: counter, mosaic floor, one bulb. No people; they come from their own sheets.", "store"),
-             ("Name each reference once", "MeiLinFace, MeiLinSheet, TinSheet, ShopNight. The same name in every prompt.", "file"),
+             ("Name each reference once", "MeiLinFace, MeiLinSheet, TinSheet, ShopNight. Use the name when you attach it. In the prompt, say what it shows.", "file"),
              ("Attach in a fixed order", "Location, then people, then props, and the prompt numbers them in that order.", "list"),
              ("Log every sheet", "Each sheet is a row in the Prompt Log, with its prompt and the version you accepted.", "check")],
       tip="A straight-on room looks good once. A three-quarter view shows more of the layout, so the model guesses less when the camera angle changes.",
@@ -226,3 +226,7 @@ QUIZ = [
 
 # v2.0 recap poll (house rule, v59 reference deck): a live survey question replaces the clickable MCQ; QUIZ stays as the trainer's recap notes and the LG self-check
 RECAP = ('What Broke First When You Generated Your Shots?', ['The face changed between shots', 'The prop changed state', 'The voice did not fit the character', 'A stranger walked into the frame'])
+
+# ====================================================================== v3.0 (24 Dec 2026): genres, good practice, app demonstrations, prompt demos
+import content_v3
+content_v3.extend(4, globals())

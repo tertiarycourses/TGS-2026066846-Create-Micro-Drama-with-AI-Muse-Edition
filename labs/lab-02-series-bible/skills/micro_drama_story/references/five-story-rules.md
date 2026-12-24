@@ -4,7 +4,7 @@ Run this check on every episode, beat by beat. Show the table. Fix only what fai
 
 ## 1. Question first
 Open on a moment that makes the viewer ask "why?" and hold back the answer. Not knowing feels like hunger: people stay to fill the gap.
-- Pass: the first frame is an image with a question in it (a tin with one card missing. A slap in a dining room).
+- Pass: the first frame is an image with a question in it (a tin with one card missing. A phone that lights up in the dark).
 - Fail: a logo, a recap card, a narrator explaining the set-up.
 
 ## 2. Make us care

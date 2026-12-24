@@ -46,7 +46,7 @@ The trailer tells the whole story up to the big reveal, then stops. It switches 
 
 Trailer prompt for Muse:
 ```text
-Write a 75-second trailer voice-over for The Kueh Heiress, using episodes 1 to 3.
+Write a 60-second trailer voice-over for The Kueh Heiress, using episodes 1 to 3.
 Return a table: line_no, narrator_line (12 words or fewer), real_line_after (an exact line from the scripts, or blank), shot_under_it (episode and shot number).
 Rules: 10 narrator lines; tell the story up to the biggest reveal and stop before its answer; at least 5 real lines from the episodes; the last line is a call to watch the series; no spoilers past episode 3.
 SCRIPTS: [paste]   SHOT LISTS: [paste]
@@ -54,7 +54,7 @@ SCRIPTS: [paste]   SHOT LISTS: [paste]
 
 ## In Meta Muse
 
-1. **Covers**: ask Muse Image for the covers in one message (up to four pictures), attaching the character sheets by name ("use MeiLinSheet v2 for her face"). Muse Image renders short titles cleanly, but check every letter. If one is wrong, ask for the no-title cover and type the title in the editor.
+1. **Covers**: ask Muse Image for the covers in one message (up to four pictures), attaching the character sheets by name ("use MeiLinSheet for her face"). Muse Image renders short titles cleanly, but check every letter. If one is wrong, ask for the no-title cover and type the title in the editor.
 2. **Narration**: one Muse voice for the narrator ("use one voice ID for every line and tell me which"), all lines in one job, MP3.
 3. **Motion poster**: one Muse Video clip, vertical 9:16, ending on the no-title cover ("the last frame matches the attached cover"). Muse picks 5 or 10 seconds.
 4. **Edit**: hand the narration, the shots and the motion poster to micro_drama_edit (Route C runs it on Muse's computer).

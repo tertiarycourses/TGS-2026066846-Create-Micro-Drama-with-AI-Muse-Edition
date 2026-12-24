@@ -3,7 +3,7 @@ from ccdeck import SOFT, WHITE, INK
 CLEAR = "E9C9BD"; FACE = "DCEBEA"; CAP = "21201C"
 
 A = [
- dict(k="statement", big="Immersive means the viewer forgets\nthere were six separate clips.", t="Immersive means the viewer forgets there were six separate clips.",
+ dict(k="statement", big="Immersive means the viewer forgets\nthere were separate clips.", t="Immersive means the viewer forgets there were separate clips.",
       small="Immersive video editing is the craft of making footage, sound and effects feel like one continuous world on a screen held in one hand. "
             "On a phone, that comes from four things: pace, continuity, sound and a consistent look.",
       x="Immersive video editing makes separate pieces of footage, sound and effects feel like one continuous world. On a vertical phone screen, immersion depends on four things: "
@@ -18,7 +18,7 @@ A = [
  dict(k="beats", t="Pace: Shot Lengths Are a Rhythm, Not an Average", s="Episode 1 of The Kueh Heiress. Short, long, short: the pattern keeps the eye working.",
       segs=[("1", 0, 3), ("2", 3, 11), ("3", 11, 20), ("4", 20, 27), ("5", 27, 34), ("6", 34, 44), ("7", 44, 53), ("8", 53, 60)], total=60,
       cards_=[("Open fast", "A 3-second hook, then an 8-second shot to let the viewer land."),
-              ("Vary the length", "No two neighbours the same. A run of equal shots feels like a slideshow."),
+              ("Vary the length", "Mix 3-second hits with 9 and 10-second holds. A run of equal shots feels like a slideshow."),
               ("Slow for meaning", "The longest shots carry the photograph and the voice note."),
               ("Close fast", "The final shot is short and cuts on a half-finished word.")],
       tip="Working limits for a 60-second episode: no shot over 10 seconds, average under 8.",
@@ -48,8 +48,8 @@ DEMO1 = [
             ("6", "34–44 s", "The phone buzz starts 10 frames before the cut", "Same warm colour adjustment pasted on shots 2 and 6"),
             ("8", "53–60 s", "Cut to black on the half-finished word", "")],
       colw=[0.9, 1.4, 5.6, 4.2],
-      tip="CapCut: New project → Ratio 9:16. Trim with the clip edges; split with the split tool; copy and paste an adjustment from one clip to another.",
-      x="Demonstration. The trainer assembles Episode 1 on a 9:16 timeline in CapCut, trims each shot to the beat sheet and records every cut in an edit decision list with its reason. "
+      tip="LahLah Video: drag a clip's edge to trim, press S to split, and paste only the look from one clip onto another.",
+      x="Demonstration. The trainer assembles Episode 1 on a 9:16 timeline in LahLah Video, trims each shot to the beat sheet and records every cut in an edit decision list with its reason. "
         "Two continuity fixes are logged: a shot is flipped so the eyelines meet, and one colour adjustment is pasted on two shots so they match."),
 ]
 
@@ -77,22 +77,22 @@ B = [
       phones=[dict(cap="Episode frame", bands=[(0, 0.10, "", CLEAR, INK), (0.10, 1, "", "EFEBE2", INK), (0.62, 0.76, "Thirty days, Mei Lin.", CAP, WHITE), (0.80, 1.0, "", CLEAR, INK)], dots=[(0.5, 0.33, 0.6, SOFT)]),
               dict(cap="End card", bands=[(0, 1, "", CAP, WHITE), (0.36, 0.48, "THE KUEH HEIRESS", CAP, WHITE), (0.50, 0.60, "EP 2 · TOMORROW 8PM", "D97757", WHITE)])],
       points=[("image", "One grade for the series", "Warm highlights, teal shadows, slightly lowered saturation. Save it and paste it on every episode."),
-              ("chat", "Captions you corrected yourself", "Auto captions first, then fix every name and Singlish word. Two lines, large, inside the safe zone."),
+              ("chat", "Captions you corrected yourself", "They arrive from your script. Check the timing and every name. Two lines, large, inside the safe zone."),
               ("edit", "Typed text is exact", "The sale notice, the phone screen and the end card are typed in the editor, in one typeface."),
               ("wand", "Effects serve the story", "A slow push on a still, a cut to black. No transitions that announce themselves.")],
-      x="Give the series one look. Apply the same colour grade to every shot and every episode. Run auto captions, then correct names and local words by hand, and keep captions to two large lines inside the safe zone. "
+      x="Give the series one look. Apply the same colour grade to every shot and every episode. Check the timing of the captions that came from your script, correct names and local words by hand, and keep captions to two large lines inside the safe zone. "
         "Type readable text in the editor in one typeface. Use effects only where they serve the story: a slow push on a still, a cut to black."),
 ]
 
 DEMO2 = [
  dict(k="flow", t="Caption, Balance, Export: the Last Ten Minutes", s="Your trainer finishes Episode 1 and exports it. Follow the same five steps in Lab 5.",
-      steps=[("chat", "Auto captions", "Text → Auto captions. Then correct 'Mei Lin', 'ondeh' and 'Ah Ma' by hand."),
+      steps=[("chat", "Check the captions", "They came from the script. Fix the timing, then 'ondeh' and 'Ah Ma' if you changed them."),
              ("list", "Place them", "Two lines, large, between the faces and the bottom 20%."),
              ("megaphone", "Balance", "Dialogue near -6 dB; music 15 dB below; room tone throughout."),
              ("edit", "End card", "'EP 2 · TOMORROW 8PM', typed, on black."),
              ("download", "Export", "1080 x 1920, 30 fps, MP4 (H.264). Play it on a phone.")],
       tip="python3 scripts/edit_check.py outputs/edit-decision-list.csv → shots: 8   total: 60s   average shot: 7.5s   RESULT: EDIT OK",
-      x="Demonstration. The trainer runs auto captions and corrects the names, places the captions inside the safe zone, balances dialogue against music, types the end card and exports at 1080 by 1920, "
+      x="Demonstration. The trainer checks the captions that came from the script, places them inside the safe zone, balances dialogue against music, types the end card and exports at 1080 by 1920, "
         "30 frames per second, MP4. The edit check then confirms the length, pace, continuity fix, caption, sound and export settings."),
 ]
 
@@ -124,14 +124,14 @@ _after(B, "Colour, Captions and Titles: One Look from First Frame to End Card",
         "Use a white flash in and out of a flashback, with a soft dreamy look between, so the viewer knows it is the past. Put each character's name on screen the first time we meet them. "
         "Push in on a held shot in the edit, drop the music a beat before a reveal, and slow the picture as the turn lands."),
  dict(k="video", t="A Full Episode Assembled: Hook, Flashback, Captions, Music", url="https://youtu.be/HpSCjCTPKqQ",
-      s="A six-clip episode built around a slap, a flashback and a will reading, finished in CapCut.",
+      s="A published example, not our series: six clips around a slap, a flashback and a will.",
       points=[("Hook first, reason later", "The slap opens the episode; the flashback explains it."),
               ("A dreamy flashback", "A soft look and a white flash in and out mark the jump back in time."),
               ("Clips that continue", "Each clip starts from the last frame of the one before, so the room never jumps."),
-              ("Captions, name cards, music", "Added last in CapCut, with sound effects on the actions.")],
+              ("Captions, name cards, music", "Added last in the editor, with sound effects on the actions.")],
       tip="Finish in this order: picture, flashback look, captions, name cards, music, sound effects. Each pass is checked before the next.",
       src="Roboverse, 'How to Start Making AI Micro Dramas Before 2027 (Full Guide)', YouTube, 15 Nov 2026 (sponsored by OpenArt)",
-      x="A six-clip episode shows the finishing order. It opens on the slap, cuts back to a narrated flashback, then plays the will reading and its twists as one continuous scene "
+      x="This published six-clip episode, from another series, shows the finishing order. It opens on the slap, cuts back to a narrated flashback, then plays the will reading and its twists as one continuous scene "
         "by starting each clip from the last frame of the one before. The edit adds a dreamy look and white flashes around the flashback, then captions, name cards, music and "
         "sound effects. The method works in any editor."))
 
@@ -180,3 +180,7 @@ QUIZ = [
 
 # v2.0 recap poll (house rule, v59 reference deck): a live survey question replaces the clickable MCQ; QUIZ stays as the trainer's recap notes and the LG self-check
 RECAP = ('Which Finishing Touch Did Your Episode 1 Use?', ['Freeze-frame in black and white', 'White flash into a flashback', 'Name cards at first sight', 'Silence before the reveal'])
+
+# ====================================================================== v3.0 (24 Dec 2026): genres, good practice, app demonstrations, prompt demos
+import content_v3
+content_v3.extend(5, globals())

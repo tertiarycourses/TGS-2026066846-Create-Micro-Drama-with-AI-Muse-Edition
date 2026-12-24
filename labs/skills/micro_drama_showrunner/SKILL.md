@@ -43,7 +43,7 @@ When the user types "make episode N":
 5. **Count** (muse_video): list every clip with its shot and length, and the voice lines. Say how many Muse Video clips the episode needs (about 6).
 6. **STOP 2, clips.** Ask: "Make these N clips now?" Generate nothing until the user says yes in this conversation. A changed plan needs a new yes. If Muse reports its usage limit, stop and tell the user.
 7. **Video and voice** (muse_video): one shot per clip, sheets attached, no speech in the clip. Every spoken line as a separate Muse voice file with a fixed voice ID per character. Log every version in `prompt-log.csv`.
-8. **Edit** (micro_drama_edit, Route C on Muse's computer or Route A in CapCut): assemble, dub the lines, finish and export `kueh-heiress-ep1.mp4` (1080x1920). Write `lahlah-edit.json` and `edit-decision-list.csv`.
+8. **Edit** (micro_drama_edit, Route A in LahLah Video or Route C on Muse's computer): assemble, dub the lines, finish and export `kueh-heiress-ep1.mp4` (1080x1920). Write `lahlah-edit.json` and `edit-decision-list.csv`.
 9. **Update `show-notes.md`**: what happened, who knows what, who holds which prop, open questions. List the few sounds the user still adds by hand.
 10. **Publish** (micro_drama_publish) when the user approves the cut. Muse can draft the Instagram or Facebook Reel with its cover and caption and holds it for the user's approval. It posts nothing without a yes to that exact post. Covers and the trailer (micro_drama_cover_trailer) come once the first episodes exist.
 
@@ -129,6 +129,6 @@ A failing check is fixed before the next step starts.
 
 - Release, money, analytics. micro_drama_publish.
 
-- The whole pipeline in one local app. lahlah-drama.
+- The plan on your own computer, with checks: the LahLah Drama app. It keeps the story, shots and prompts, and sends the clips to LahLah Video.
 
 Muse can also take a whole episode in one message, but the two stops are what keep the show yours: keep them, and keep this folder and the show notes.

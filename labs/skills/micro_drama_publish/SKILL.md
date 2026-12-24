@@ -23,7 +23,7 @@ Write `publish/release-plan.md`:
 `publishing-pack.csv`, two columns, these seven rows:
 ```
 field,value
-title,The Kueh Heiress · EP 1 · One Card Is Missing
+title,The Kueh Heiress EP 1: One Card Missing
 caption,Her grandmother left 41 recipes. Why is one gone?
 hashtags,#microdrama #kueh #joochiat #aidrama
 cover_frame,second 1: the open tin with one gap - it asks the series question

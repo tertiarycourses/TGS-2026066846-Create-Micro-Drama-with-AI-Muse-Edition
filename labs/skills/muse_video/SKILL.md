@@ -57,7 +57,7 @@ Paste in one message, for one scene at a time:
 
 ```text
 Generate these clips with Muse Video, one per prompt, vertical 9:16.
-Attach ShopNight as Image 1, MeiLinSheet v2 as Image 2 and TinSheet as Image 3, from this chat, to every clip. Inside each prompt, describe them by what they show, never by name.
+Attach ShopNight as Image 1, MeiLinSheet as Image 2 and TinSheet as Image 3, from this chat, to every clip. Inside each prompt, describe them by what they show, never by name.
 [clip prompts]
 For each clip report: length, resolution, whether the face, outfit and props match the sheets, and what you would change. Do not post or send anything.
 ```

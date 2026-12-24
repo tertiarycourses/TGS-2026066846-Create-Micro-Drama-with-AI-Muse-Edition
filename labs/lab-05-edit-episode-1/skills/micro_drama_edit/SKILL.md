@@ -1,12 +1,12 @@
 # Micro drama edit
 
-Six separate clips become one episode when the cuts, the sound and the look agree. Choose a route, then apply the same finishing recipe.
+Separate clips become one episode when the cuts, the sound and the look agree. Choose a route, then apply the same finishing recipe.
 
 ## Choose the route
 
-- A. CapCut by hand. you. learning the craft. The assessed timeline. Task 4 asks for a screenshot of YOUR editing timeline with the episode in the preview: use A or B.
+- A. LahLah Video (the course route). You edit. LahLah Drama sends the clips, captions and end card to the timeline in one press. Task 4 asks for a screenshot of YOUR editing timeline with the episode in the preview: use A or B.
 
-- B. LahLah Video. you. a CapCut-style timeline that opens the hand-off file in one step. the LahLah Video timeline counts as your editing timeline.
+- B. CapCut by hand. You edit. A good second choice if you know CapCut or cannot install LahLah Video.
 
 - C. All in Muse. Muse, from your edit decision list. a fast rough cut on Muse's computer with ffmpeg. Dubbing the voice files. finish or screenshot it in A or B for the exam.
 
@@ -24,7 +24,15 @@ Details, timings and settings are in `references/cinematic-finishing.md`.
 8. **The cliffhanger ending**: freeze the last frame on the reaction face, pull the colour out (black and white), hold 1.5 to 2 s, then the end card typed in the editor: "EP 2 · TOMORROW 8PM".
 9. **Export** 1080x1920, 30 fps, MP4 (H.264, AAC). Watch it on a phone held upright before anyone else sees it.
 
-## Route A: CapCut by hand
+## Route A: LahLah Video
+
+1. Open LahLah Video and switch on Settings, API, Allow API control (once). In LahLah Drama press Export, add your clips in step 3, then press **Open episode 1 in LahLah Video**. Every shot lands on the timeline in order, with the captions from the script and the end card.
+2. No LahLah Drama? `muse_video` writes `lahlah-edit.json` (schema `lahlah-edit/1`) next to the clips. In LahLah Video use File > Open edit... and choose it.
+3. Muse cannot reach an app on your own computer, so you edit yourself. Drag a clip's edge to trim, press S to split, right-click a clip for a freeze frame, and give the last shot the Noir look. The command bar also takes plain words ("split here", "add text 'MEI LIN' at 3 seconds").
+4. Check the frame at the hook (t = 1), each name card and the last frame. Export, Download MP4, 1080p, 30 fps. Screenshot the timeline with the episode in the preview (Practical Exam Task 4).
+5. Prefer CapCut? LahLah Video has a button that hands the trimmed clips and a captions file to CapCut.
+
+## Route B: CapCut by hand
 
 1. New project, ratio 9:16. Import `clips/`, `audio/` and the stills. Drop shots in shot-list order.
 2. Trim to the beat sheet. Cut on action. Log every cut in `edit-decision-list.csv` as you go.
@@ -34,14 +42,6 @@ Details, timings and settings are in `references/cinematic-finishing.md`.
 6. Last shot: freeze frame on the face, Adjust > Saturation all the way down, 2 s, then the typed end card.
 7. Audio: voices, room tone, SFX, music under the voices.
 8. Export 1080p, 30 fps, MP4. Screenshot the timeline with the episode in the preview (Practical Exam Task 4).
-
-## Route B: LahLah Video from the hand-off
-
-1. `muse_video` writes `lahlah-edit.json` (schema `lahlah-edit/1`) next to the clips.
-2. Open it: File > Open edit..., or drag it onto the window. Every shot lands on the timeline in order with its trims, transitions, captions and music.
-3. Muse cannot reach an app on your own computer, so you drive LahLah Video yourself: use the command bar ("go to 52 seconds", "split here", "make it black and white", "add text 'MEI LIN' at 3 seconds". Type `help` for the list). The freeze frame is a timeline action: right-click the clip.
-4. Check the frame at the hook (t = 1), each name card and the last frame, then export with the TikTok preset at 1080p.
-5. "Prefer CapCut?" LahLah Video has a button that hands the trimmed clips and a captions file to CapCut.
 
 ## Route C: entirely in Muse
 
@@ -63,7 +63,7 @@ Report the duration, resolution, loudness and the exact ffmpeg commands, and giv
 3. **Fix in plain words, one change at a time**: "Move the line 0.4 s later so it starts when her lips move." Muse re-renders only what changed.
 4. Exact commands for the freeze-frame ending, white flashes, name cards, captions and music ducking are in `references/ffmpeg-recipes.md`. Paste a recipe into the chat when you want a specific effect. `scripts/burn_text.py` is the fallback when an ffmpeg build lacks `drawtext` and libass (Muse's build has libass).
 
-For the Practical Exam, open Muse's export (or the clips) in CapCut or LahLah Video and screenshot that timeline (Task 4 asks for YOUR editing timeline).
+For the Practical Exam, open Muse's export (or the clips) in LahLah Video or CapCut and screenshot that timeline (Task 4 asks for YOUR editing timeline).
 
 ## The edit decision list (course format)
 
@@ -82,7 +82,7 @@ Every cut has a reason. At least one continuity fix is logged. Total 55 to 65 s.
 
 ## Stops
 
-Regenerating a clip uses Muse's usage limit: fix in the edit first (trim, flip, re-time, cover with sound) and regenerate only when the shot itself is wrong. CapCut, LahLah Video and Muse's ffmpeg renders cost nothing extra.
+Regenerating a clip uses Muse's usage limit: fix in the edit first (trim, flip, re-time, cover with sound) and regenerate only when the shot itself is wrong. LahLah Video, CapCut and Muse's ffmpeg renders cost nothing extra.
 
 ## Checks
 

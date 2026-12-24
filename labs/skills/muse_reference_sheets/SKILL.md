@@ -80,7 +80,7 @@ A one-off space (a dressing room seen once) needs no plate: attach the main loca
 Muse makes pictures with Muse Image. Tested on 28 Nov 2026: three sheets came back in under a minute, each with Muse's own check against the brief.
 
 1. **One message, up to four pictures.** A multi-panel sheet counts as ONE picture when you ask for it as one sheet. Send the face, outfit, prop and location prompts together. Send the sheet after you have picked the face.
-2. **Name each picture in the message** ("IMAGE 1 (MeiLinSheet): ..."). Muse keeps the name, and you refer to it later: "attach MeiLinSheet v2".
+2. **Name each picture in the message** ("IMAGE 1 (MeiLinSheet): ..."). Muse keeps the name, and you refer to it later: "attach MeiLinSheet".
 3. **Ask Muse to check its own work**: "For each one, tell me whether it matches the brief and what you would change." In the course test it caught the watch swapping wrists and the empty gap missing from the tin. Check by eye as well.
 4. **Refine by editing, one change at a time**: "Regenerate MeiLinSheet with ONE change only: the thin silver watch is on her LEFT wrist in every panel. Keep everything else identical. Call it MeiLinSheet v2."
 5. **Download**: "Give me download links for all files made in this chat." Save each with its sheet name.

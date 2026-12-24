@@ -11,6 +11,7 @@ import course_data as C
 from data_labs import LABS, PP_EVIDENCE
 import ccdeck as K
 import slides_v2 as V
+import admin_v3 as AV
 from ccdeck import (cover, section, cards, rows, timeline, loop, compare, table, image, statement, prompt, lab_intro,
                     lab_flow, hub, trainer, flow, tip, header, card, text, rich, icon, line, circle, box, picture,
                     bignum, phone, beats, chart, storyboard, notes, source, trainer_named,
@@ -68,6 +69,7 @@ def render(spec, kick):
     elif k == "covers": V.covers(D, kick, t, spec["points"], sub=sub, tipt=tp)
     elif k == "chain": V.chain(D, kick, t, spec["eps"], sub=sub, tipt=tp)
     elif k == "ladder": V.ladder(D, kick, t, spec["steps"], sub=sub, tipt=tp)
+    elif k == "frames": V.frames(D, kick, t, [(asset(p_), a_, b_) for p_, a_, b_ in spec["items"]], sub=sub, tipt=tp)
     elif k == "shot": V.shot(D, kick, t, asset(spec["path"]), spec["steps"], sub=sub, label=spec.get("label"), tipt=tp)
     else: raise SystemExit(f"unknown slide kind {k!r} in {t!r}")
     s = last()
@@ -79,7 +81,7 @@ def render(spec, kick):
 # ====================================================================== ADMIN
 mark("admin")
 cover(D, f"WSQ Course Code: {C.COURSE_CODE}", "Create Micro Drama\nwith AI",
-      f"{C.EDITION}  ·  Version {VER}  ·  {C.VERSION_DATE}", f"{C.ORG}\n{C.UEN}",
+      (f"{C.EDITION}  ·  " if C.EDITION else "") + f"Version {VER}  ·  {C.VERSION_DATE}", f"{C.ORG}\n{C.UEN}",
       "www.tertiarycourses.com.sg   |   enquiry@tertiaryinfotech.com   |   +65 6100 0613",
       logo=os.path.join(SKILL_ASSETS, "tertiary-infotech-logo.png"), badge=("MICRO DRAMA", "NARRATIVE DESIGN · VIDEO EDITING"))
 notes(last(), "Welcome learners. Confirm the course title and code on the cover, then take AM digital attendance.")
@@ -166,7 +168,8 @@ for i, L in enumerate(LABS):
     text(s, x + 0.85, y + 0.5, 2.9, 0.54, L["short"], 15, WHITE if dk else INK, bold=True, font=SERIF, minpt=11, anchor="m")
     text(s, x + 0.2, y + 1.15, 3.5, 0.72, L["deliverables"][0].split(": ", 1)[-1], 11, SOFT if dk else MUTED, minpt=8.5, lh=1.08)
 tip(D, s, "Practical Exam evidence comes from your own lab work: Task 1 = Lab 2 · Task 2 = Lab 3 · Task 3 = Lab 4 · Task 4 = Lab 5.", y=6.55)
-notes(s, "Show how each lab feeds the next. Labs 2 to 5 each end with a screenshot the Practical Exam asks for.")
+notes(s, "Show how each lab feeds the next. Labs 2 to 5 each end with a screenshot the Practical Exam asks for; Labs 4 and 5 also give a video to upload.")
+AV.pattern(D)
 
 s = D.new(dark=True); header(D, s, "Your project", "Meet Ondeh Days and The Kueh Heiress",
                              "You are the showrunner. The client is a fictional heritage kueh shop in Joo Chiat. Every name and number is invented for this course.")
@@ -181,17 +184,8 @@ for i, (ic, t, d) in enumerate([
     text(s, x + 1.08, y + 0.74, 4.65, 1.0, d, 12.5, SOFT, minpt=10)
 notes(s, "Introduce the course scenario. The brief is in every lab folder as data/series-brief.txt. Everything in it is fictional.")
 
-loop(D, "Your toolkit", "One Agent Carries the Whole Pipeline: Meta Muse", [
-    ("chat", "Write: Muse", "Your writers' room: premises, character sheets, beat sheets, shot lists, as files you download. You choose; it drafts."),
-    ("wand", "Generate: Muse", "Muse Image, Muse Video and Muse voices in one chat. In the course test the attached sheets held her face from shot to shot."),
-    ("film", "Edit: CapCut or Muse", "A 9:16 timeline by hand, or ffmpeg on Muse's cloud computer for the rough cut."),
-    ("chart", "Read: a spreadsheet", "Retention, completion and engagement figures, read against your own beat sheet.")],
-    sub="Muse is free with a weekly usage limit (muse.ai, the Muse app or WhatsApp; in Singapore since 28 Oct 2026; 18 and over, check the sign-up screen).",
-    foot="Tools change monthly. The method does not: write to the format, prompt in five parts, cut for the thumb, read the curve.")
-notes(last(), "Name the tools and the spreadsheet. Check before Day 1 that every learner can sign in to Muse (18 and over; launched in Singapore on 28 October 2026, "
-              "MarketScreener, company release) and has CapCut installed. Muse's free plan has a weekly usage limit and Meta publishes no per-clip cost: in the course "
-              "test on 28 Nov 2026, the trainer's account read 23% of the weekly limit after the full Lab 4 and Lab 5 test plus a week of other use. Keep the trainer's "
-              "test assets (labs/trainer-reference/muse-test/) ready for anyone who reaches the limit.")
+AV.path(D)
+AV.install(D)
 cards(D, "Your toolkit", "Nine Muse Skills Do the Heavy Lifting", [
     ("micro_drama_showrunner", "Runs the whole show: brief, show notes, episode by episode, with two stops before any video is made. All labs.", "kanban"),
     ("micro_drama_story", "Premise, tropes, the four moves and the five story rules; writes the series bible and script. Labs 2 and 3.", "book"),
@@ -199,7 +193,7 @@ cards(D, "Your toolkit", "Nine Muse Skills Do the Heavy Lifting", [
     ("muse_reference_sheets", "Character sheets (front without the head, back, face), props and places, with Muse Image. Lab 4.", "user"),
     ("muse_video", "Five-part prompts, one shot per clip, sheets attached, no speech in the clip; the Prompt Log. Lab 4.", "video"),
     ("muse_voice", "One fixed voice per character; every line as its own file, dubbed in the edit. Lab 4.", "megaphone"),
-    ("micro_drama_edit", "CapCut, LahLah Video or all in Muse: freeze-frames, flashbacks, captions, the mix. Lab 5.", "film"),
+    ("micro_drama_edit", "LahLah Video, CapCut or all in Muse: freeze-frames, flashbacks, captions, the mix. Lab 5.", "film"),
     ("micro_drama_cover_trailer", "Portrait app covers (about 3:4; check the app's spec) and 9:16 covers, and a one-minute trailer script. Lab 6.", "image"),
     ("micro_drama_publish", "Release plan, free-to-paid money plan, Reels drafted for your approval, the analytics loop. Lab 6.", "chart")],
     sub="Each skill is a folder in labs/skills/. In Muse, attach its zip and type: Install this as a custom skill in ~/workspace/custom-skills/.",
@@ -241,26 +235,28 @@ mark("briefing")
 cards(D, "Assessment", "Briefing for Assessment", [
     ("Clear your space", "Phones and other materials under the table or on the floor, unless the task needs them.", "inbox"),
     ("No recording", "No photos or recording of the assessment papers.", "camera"),
-    ("Written Exam: open book", "Slides, Learner Guide and your own lab notes are allowed.", "book"),
+    ("What you may open", "Written Exam: slides, Learner Guide and your own lab notes. Practical Exam: your own lab outputs only.", "book"),
     ("Work individually", "No discussion and no help from an AI assistant during either paper.", "user"),
     ("Manage your time", "Written Exam 60 minutes, then Practical Exam 60 minutes.", "clock"),
     ("Appeals", "An appeal process is available if you disagree with the outcome.", "scale")], cols=3, bottom=5.9)
-notes(last(), "Brief the rules before the papers are issued. The Written Exam is open book as stated in the Course Proposal.")
+notes(last(), "Brief the rules before the papers are issued. The Written Exam is open book as stated in the Course Proposal. For the Practical Exam, candidates open only their own lab outputs.")
 
 s = D.new(); header(D, s, "Assessment", "Assessment & Funding")
 card(s, 0.6, 1.95, 6.0, 4.6); icon(s, "clipboard", 0.9, 2.25, 0.6)
 text(s, 1.65, 2.3, 4.7, 0.5, "Final Assessment", 19, INK, bold=True, font=SERIF)
 text(s, 0.95, 3.1, 5.4, 3.3, "•  Written Exam (WA-SAQ): 60 minutes, open book. LO1 and LO6.\n•  Practical Exam (PP): 60 minutes. LO2, LO3, LO4 and LO5, "
-     "evidenced by your own work from Labs 2 to 5.\n•  Day 2, from 5:00 PM\n•  One assessor to at most 20 candidates\n•  Appeal process available", 13.5, MUTED, lh=1.25)
+     "evidenced by your own prompts, clips and edit from Labs 2 to 5.\n•  Day 2, from 5:00 PM\n•  One assessor to at most 20 candidates\n•  Appeal process available", 13.5, MUTED, lh=1.25)
 card(s, 6.85, 1.95, 5.85, 4.6, fill=CHAR); icon(s, "coins", 7.15, 2.25, 0.6)
 text(s, 7.9, 2.3, 4.6, 0.5, "Criteria for Funding", 19, WHITE, bold=True, font=SERIF)
 text(s, 7.2, 3.1, 5.3, 3.3, "Minimum 75% attendance\nBased on SSG digital attendance records.\n\nAssessed as 'Competent'\nComplete and pass both assessment components: the Written Exam and the Practical Exam.", 14, SOFT, lh=1.25)
 notes(s, "Explain the two papers and the funding criteria: 75% attendance and Competent in both components.")
 
+AV.uploads(D)
+
 ASSESS_FLOW = [("clipboard", "TRAQOM", "Scan the TRAQOM QR code on the LMS and complete the survey."),
                ("phone", "Attendance", "Take the Assessment digital attendance (SSG QR)."),
                ("pen", "Assessment", "Sit the Written Exam (WA-SAQ), then the Practical Exam (PP)."),
-               ("send", "Submit", "Upload your answers on the LMS."),
+               ("send", "Submit", "Upload your answers on the LMS, with your clip and your episode (MP4)."),
                ("check", "Sign the record", "Sign the Assessment Summary Record.")]
 flow(D, "Assessment", "Assessment Flow", ASSESS_FLOW, sub="On assessment day, follow these five steps in order.")
 notes(last(), "The five assessment steps, in order. They are repeated at the end of the deck.")
@@ -270,7 +266,7 @@ WHO = ("YOU", "AI")
 def lab_block(L):
     kick = f"Topic {L['topic']} · {L['label']} · {L['lo']}"
     mark(f"lab{L['num']}")
-    lab_intro(D, dict(L, hook=L["hook"]), kick, labels=("Tools", "Your call"), keys=("tools", "human"))
+    lab_intro(D, dict(L, tools=L.get("tools_short", L["tools"])), kick, labels=("Tools", "Your call"), keys=("tools", "human"))
     s_ = last(); notes(s_, f"{L['label']} ({L['minutes']} minutes, Drill and Practice). Learners open labs/{L['slug']}/ and the Lab Prompts page. " + L["scenario"])
     lab_flow(D, dict(L, check=L["check"]), kick, who=WHO, sub="You decide at every step; the AI drafts, counts and generates.")
     notes(last(), "Walk the five steps before learners start. The terracotta cards are human decisions.")
@@ -281,6 +277,9 @@ def lab_block(L):
                side=[("chat", "Paste into", st.get("where", "your AI assistant")), ("check", "Expect", st.get("expect", "")), ("hand", "Your call", L["human"])],
                label=f"PROMPT  ·  copy it from the Lab Prompts page  ·  prompts/index.html#lab-{L['code']}")
         notes(last(), "Learners copy this prompt from the Lab Prompts page, not from the slide. " + st.get("expect", ""))
+    if L.get("own_prompt"):
+        c = L["own_prompt"]; V.challenge(D, kick, L)
+        notes(last(), f"{L['label']} challenge. Learners write their own prompt; do not show them the trainer's version. {c['task']} They capture: {c['capture']} They upload: {c['upload']}")
     # verify slide with a troubleshooting band
     s = D.new(); header(D, s, kick, f"{L['label']} — Check Your Work, Then Fix What Fails", L["check"])
     card(s, 0.6, 2.45, 6.3, 4.3, fill=WHITE); icon(s, "list", 0.85, 2.65, 0.5, fill=TEAL)
@@ -348,12 +347,12 @@ cards(D, "Wrap-up", "What You Built in Two Days",
           "You timed a real episode and set the format rules for your own series.",
           "You built a logline, three characters and a six-episode arc that pulls viewers forward.",
           "You wrote a 60-second script and a shot list the tools can shoot.",
-          "You generated a consistent character, the shots and the voices, and logged every refinement.",
-          "You cut, matched, mixed and captioned a vertical episode and exported it.",
+          "You wrote your own five-part prompt, kept one face across the shots and logged every change.",
+          "You cut, matched, mixed and captioned a vertical episode in LahLah Video and exported it.",
           "You read retention to the second and turned three findings into changes for Episode 4."])], cols=3, bottom=6.6, desc_pt=13)
 notes(last(), "Recap one line per topic. Ask each learner for the one change they will make to their next episode.")
 rows(D, "Wrap-up", "Keep the Series Going After Class", [
-    ("layers", "Finish the season", "Episodes 2 to 6 are already in your series bible. Produce one a week with the same five-part prompt and Prompt Log."),
+    ("layers", "Finish the season", "Episodes 2 to 6 are already in your bible and in LahLah Drama. Produce one a week with the same five-part prompt and Prompt Log."),
     ("chart", "Publish, then read the curve", "Post Episode 1 with the AI label on. After 48 hours, find the steepest drop and change one thing in Episode 2."),
     ("shield", "Stay on the right side of rights", "Fictional people only, licensed music only, written consent for any real face or voice."),
     ("grad", "Take it to work", "The IMDA-TikTok Microdrama Programme supports Singapore media professionals. Bring your bible and your Episode 1 to that conversation.")], dark=True)
@@ -362,7 +361,7 @@ notes(last(), "Four next steps. The IMDA-TikTok programme was announced on 1 Oct
 s = D.new(); header(D, s, "Learning Management System", "Courseware and Assessment on the LMS",
                     "Everything from this course stays available to you on the LMS, and your assessment answers are submitted there.")
 for i, (ic, t, d) in enumerate([("download", "Download the courseware", "Slides PDF, Learner Guide and the lab folder for this course."),
-                                ("pen", "Complete the assessment", "Write your answers in the papers provided, then upload both to the LMS."),
+                                ("pen", "Complete the assessment", "Write your answers in the papers provided, then upload both to the LMS with your two videos."),
                                 ("clipboard", "TRAQOM and attendance", "The TRAQOM QR code and the Assessment digital attendance are taken before you start.")]):
     x = 0.6 + i * 4.1; card(s, x, 2.6, 3.9, 2.6); icon(s, ic, x + 0.28, 2.85, 0.6)
     text(s, x + 0.28, 3.6, 3.4, 0.5, t, 17, INK, bold=True, font=SERIF, minpt=12)
@@ -375,7 +374,7 @@ mark("assess")
 s = D.new(); header(D, s, "Assessment", "Final Assessment")
 for i, (ic, t, d, dk) in enumerate([
         ("pen", "Written Exam (WA-SAQ)", "Short-answer questions on the micro drama format (LO1) and on analysing episode performance data (LO6). 60 minutes, open book, individual.", False),
-        ("tool", "Practical Exam (PP)", "Four tasks on your own series work: the six-episode arc (Lab 2), the shot list (Lab 3), the Prompt Log with a generated shot (Lab 4) "
+        ("tool", "Practical Exam (PP)", "Four tasks on your own series work: your series bible (Lab 2), the shot list (Lab 3), your own prompt and the clip it made (Lab 4) "
                                         "and the edited episode (Lab 5). 60 minutes, individual.", True)]):
     x = 0.6 + i * 6.15; card(s, x, 1.95, 5.95, 3.4, fill=CHAR if dk else WHITE)
     icon(s, ic, x + 0.3, 2.25, 0.6)
