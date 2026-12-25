@@ -2,14 +2,15 @@
 """Generate the slide deck for "Create Micro Drama with AI" (TGS-2026066846) in the Tertiary WSQ house
 design (ccdeck: ivory and charcoal canvases, terracotta and teal, Cambria headings, icon cards).
 
-Content: course_data.py (admin, schedule) + content_t1..t6.py (concept slides) + data_labs.py (six labs).
+Content: course_data.py (admin, schedule) + content_t1..t6.py (concept slides, regrouped into three topics by content_v4.py) + data_labs.py (six labs).
 Order inside every topic follows the Lesson Plan rows: presentation, discussion, demonstration,
 presentation, demonstration, the lab, debrief. Writes slide_map.json for the LP, LG, FG and AP."""
-import importlib, json, os, sys, zipfile
+import json, os, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import course_data as C
 from data_labs import LABS, PP_EVIDENCE
 import ccdeck as K
+import content_v4
 import slides_v2 as V
 import admin_v3 as AV
 from ccdeck import (cover, section, cards, rows, timeline, loop, compare, table, image, statement, prompt, lab_intro,
@@ -80,7 +81,7 @@ def render(spec, kick):
 
 # ====================================================================== ADMIN
 mark("admin")
-cover(D, f"WSQ Course Code: {C.COURSE_CODE}", "Create Micro Drama\nwith AI",
+cover(D, f"CASL Course Code: {C.COURSE_CODE}", "Create Micro Drama\nwith AI",
       (f"{C.EDITION}  ·  " if C.EDITION else "") + f"Version {VER}  ·  {C.VERSION_DATE}", f"{C.ORG}\n{C.UEN}",
       "www.tertiarycourses.com.sg   |   enquiry@tertiaryinfotech.com   |   +65 6100 0613",
       logo=os.path.join(SKILL_ASSETS, "tertiary-infotech-logo.png"), badge=("MICRO DRAMA", "NARRATIVE DESIGN · VIDEO EDITING"))
@@ -127,14 +128,14 @@ cards(D, "Housekeeping", "Ground Rules", [
     ("Phones on silent", "Step out quietly for calls. Phones are welcome as viewing screens in the labs.", "phone"),
     ("Participate actively", "Pitch, critique and ask. No premise is too odd to test.", "chat"),
     ("Mutual respect", "Critique the cut, not the person. One conversation at a time.", "handshake"),
-    ("Be punctual", "Return from breaks on time: every segment is 70 minutes.", "clock"),
+    ("Be punctual", "Return from breaks on time: the next lab starts without you.", "clock"),
     ("75% attendance", "Required for assessment and funding eligibility.", "check"),
     ("Generate responsibly", "No real people, no real brands, no cloned voices without consent.", "shield")], cols=3, bottom=5.9)
 notes(last(), "Stress the last rule: learners generate only fictional people and brands in this course.")
 
 V.course_map(D, C, LABS)
-notes(last(), "Walk the six topics. Each topic is 140 minutes and ends with its own lab on the same series. Every card is a link: "
-              "click one in Slide Show to jump to that topic; each topic opener has a Course map button back here.")
+notes(last(), "Say the three words first: Pre-Production, Production, Post-Production. Topic 1 fills Day 1 and has three parts, 1A, 1B and 1C. Topic 2 is the first half of Day 2. Topic 3 has two parts, 3A and 3B. Every part ends with its own lab on the same series. "
+              "Every card is a link: click one in Slide Show to jump there; each opener has a Course map button back here.")
 
 cards(D, "What you'll achieve", "Learning Outcomes",
       [(f"{lo.split(':')[0]} · {C.LO_SHORT[i]}", lo.split(": ", 1)[1], C.LO_ICON[i]) for i, lo in enumerate(C.LEARNING_OUTCOMES)],
@@ -146,8 +147,8 @@ for day in (1, 2):
     for g in C.segments(day):
         if g["kind"] == "topic":
             tp = C.TOPICS[g["tn"] - 1]
-            first = not any(r[1].startswith(f"Topic {tp['num']}:") for r in rows_)
-            rows_.append((f"{g['start']} – {g['end']}", f"Topic {tp['num']}: {tp['title']}" + (" · concepts, discussion and demonstration" if first
+            nm = C.unit_name(tp['num']); first = not any(r[1].startswith(nm) for r in rows_)
+            rows_.append((f"{g['start']} – {g['end']}", nm + (" · concepts, discussion and demonstration" if first
                           else f" (cont'd) · demonstration, Lab {tp['num']} ({LABS[tp['num'] - 1]['short']}) and debrief"), tp["lo"]))
         elif g["kind"] == "assess":
             rows_.append((f"{g['start']} – {g['end']}", g["text"].split(". Evidences")[0] + ".", "Assess"))
@@ -155,7 +156,7 @@ for day in (1, 2):
             rows_.append((f"{g['start']} – {g['end']}", g["text"], "—"))
     table(D, "Roadmap", f"Lesson Plan — Day {day} ({C.DAY_HOURS[day][0]} – {C.DAY_HOURS[day][1]})", ["Time", "Session", "LO"], rows_,
           colw=[2.4, 8.7, 1.0], size=12.5)
-    notes(last(), f"Day {day} runs {C.DAY_HOURS[day][0]} to {C.DAY_HOURS[day][1]}: three topics of 140 minutes, two 15-minute breaks and a 30-minute lunch"
+    notes(last(), f"Day {day} runs {C.DAY_HOURS[day][0]} to {C.DAY_HOURS[day][1]} and holds 420 minutes of teaching (" + ("all of Topic 1, Pre-Production" if day == 1 else "Topic 2, Production, then Topic 3, Post-Production") + "), two 15-minute breaks and a 30-minute lunch"
                   + ("; the Written Exam and Practical Exam follow from 5:00 PM." if day == 2 else "."))
 
 s = D.new(); header(D, s, "Roadmap · Hands-on", "Six Labs, One Series: The Kueh Heiress",
@@ -167,8 +168,8 @@ for i, L in enumerate(LABS):
     icon(s, L["icon"], x + 0.2, y + 0.52, 0.5, fill=ACC if dk else TEAL)
     text(s, x + 0.85, y + 0.5, 2.9, 0.54, L["short"], 15, WHITE if dk else INK, bold=True, font=SERIF, minpt=11, anchor="m")
     text(s, x + 0.2, y + 1.15, 3.5, 0.72, L["deliverables"][0].split(": ", 1)[-1], 11, SOFT if dk else MUTED, minpt=8.5, lh=1.08)
-tip(D, s, "Practical Exam evidence comes from your own lab work: Task 1 = Lab 2 · Task 2 = Lab 3 · Task 3 = Lab 4 · Task 4 = Lab 5.", y=6.55)
-notes(s, "Show how each lab feeds the next. Labs 2 to 5 each end with a screenshot the Practical Exam asks for; Labs 4 and 5 also give a video to upload.")
+tip(D, s, "Practical Exam evidence comes from your own lab work: Task 1, Pre-Production = Lab 3 · Task 2, Production = Lab 4 · Task 3, Post-Production = Lab 5.", y=6.55)
+notes(s, "Show how each lab feeds the next. Labs 3, 4 and 5 each end with one screenshot and one file the Practical Exam asks for: the Pre-Production Pack, a clip and the finished episode.")
 AV.pattern(D)
 
 s = D.new(dark=True); header(D, s, "Your project", "Meet Ondeh Days and The Kueh Heiress",
@@ -190,7 +191,7 @@ cards(D, "Your toolkit", "Nine Muse Skills Do the Heavy Lifting", [
     ("micro_drama_showrunner", "Runs the whole show: brief, show notes, episode by episode, with two stops before any video is made. All labs.", "kanban"),
     ("micro_drama_story", "Premise, tropes, the four moves and the five story rules; writes the series bible and script. Labs 2 and 3.", "book"),
     ("muse_storyboard", "Shot sizes, angles and moves; one Muse Image frame per shot, checked before any video. Lab 3.", "camera"),
-    ("muse_reference_sheets", "Character sheets (front without the head, back, face), props and places, with Muse Image. Lab 4.", "user"),
+    ("muse_reference_sheets", "Character sheets (front without the head, back, face), props and places, with Muse Image. Lab 3.", "user"),
     ("muse_video", "Five-part prompts, one shot per clip, sheets attached, no speech in the clip; the Prompt Log. Lab 4.", "video"),
     ("muse_voice", "One fixed voice per character; every line as its own file, dubbed in the edit. Lab 4.", "megaphone"),
     ("micro_drama_edit", "LahLah Video, CapCut or all in Muse: freeze-frames, flashbacks, captions, the mix. Lab 5.", "film"),
@@ -245,7 +246,7 @@ s = D.new(); header(D, s, "Assessment", "Assessment & Funding")
 card(s, 0.6, 1.95, 6.0, 4.6); icon(s, "clipboard", 0.9, 2.25, 0.6)
 text(s, 1.65, 2.3, 4.7, 0.5, "Final Assessment", 19, INK, bold=True, font=SERIF)
 text(s, 0.95, 3.1, 5.4, 3.3, "•  Written Exam (WA-SAQ): 60 minutes, open book. LO1 and LO6.\n•  Practical Exam (PP): 60 minutes. LO2, LO3, LO4 and LO5, "
-     "evidenced by your own prompts, clips and edit from Labs 2 to 5.\n•  Day 2, from 5:00 PM\n•  One assessor to at most 20 candidates\n•  Appeal process available", 13.5, MUTED, lh=1.25)
+     "one task for each topic, evidenced by your own work from Labs 3, 4 and 5.\n•  Day 2, from 5:00 PM\n•  One assessor to at most 20 candidates\n•  Appeal process available", 13.5, MUTED, lh=1.25)
 card(s, 6.85, 1.95, 5.85, 4.6, fill=CHAR); icon(s, "coins", 7.15, 2.25, 0.6)
 text(s, 7.9, 2.3, 4.6, 0.5, "Criteria for Funding", 19, WHITE, bold=True, font=SERIF)
 text(s, 7.2, 3.1, 5.3, 3.3, "Minimum 75% attendance\nBased on SSG digital attendance records.\n\nAssessed as 'Competent'\nComplete and pass both assessment components: the Written Exam and the Practical Exam.", 14, SOFT, lh=1.25)
@@ -256,7 +257,7 @@ AV.uploads(D)
 ASSESS_FLOW = [("clipboard", "TRAQOM", "Scan the TRAQOM QR code on the LMS and complete the survey."),
                ("phone", "Attendance", "Take the Assessment digital attendance (SSG QR)."),
                ("pen", "Assessment", "Sit the Written Exam (WA-SAQ), then the Practical Exam (PP)."),
-               ("send", "Submit", "Upload your answers on the LMS, with your clip and your episode (MP4)."),
+               ("send", "Submit", "Upload your answers on the LMS, with your pack (PDF), your clip and your episode (MP4)."),
                ("check", "Sign the record", "Sign the Assessment Summary Record.")]
 flow(D, "Assessment", "Assessment Flow", ASSESS_FLOW, sub="On assessment day, follow these five steps in order.")
 notes(last(), "The five assessment steps, in order. They are repeated at the end of the deck.")
@@ -264,7 +265,7 @@ notes(last(), "The five assessment steps, in order. They are repeated at the end
 # ====================================================================== LABS
 WHO = ("YOU", "AI")
 def lab_block(L):
-    kick = f"Topic {L['topic']} · {L['label']} · {L['lo']}"
+    kick = f"Topic {C.UNIT_LABEL[L['topic']]} · {L['label']} · {L['lo']}"
     mark(f"lab{L['num']}")
     lab_intro(D, dict(L, tools=L.get("tools_short", L["tools"])), kick, labels=("Tools", "Your call"), keys=("tools", "human"))
     s_ = last(); notes(s_, f"{L['label']} ({L['minutes']} minutes, Drill and Practice). Learners open labs/{L['slug']}/ and the Lab Prompts page. " + L["scenario"])
@@ -302,24 +303,25 @@ def scenario_extra(tn):
 N_CONCEPT = {}
 for tp in C.TOPICS:
     n = tp["num"]
-    try: T = importlib.import_module(f"content_t{n}")
-    except ModuleNotFoundError:
-        print(f"  (content_t{n}.py not written yet: topic {n} skipped)"); continue
-    kick = f"Topic {n} · {tp['lo']}"
+    T = content_v4.load(n); kick = C.kicker(n); st_ = C.stage_of(n)
     L = LABS[n - 1]
     if n == 4: mark("day2")
+    if n == st_["units"][0]:
+        mark(st_["key"]); V.stage_open(D, C, st_, LABS)
+        notes(last(), f"Topic {st_['num']} of 3: {st_['title']}, {st_['minutes']} minutes, {st_['los']}. Software: {st_['software']}. {st_['pitch']} Learners leave with: {st_['outcome']}. "
+              + (f"It has {len(st_['units'])} parts; every part ends with a lab." if len(st_['units']) > 1 else "It has one lab."))
     mark(f"t{n}")
     V.topic_open(D, C, tp, L)
-    notes(last(), f"Topic {n} ({tp['lo']}, 140 minutes): {C.LEARNING_OUTCOMES[n - 1].split(': ', 1)[1]} Assessed in the {C.LO_ASSESSED[n - 1]}.")
+    notes(last(), f"{C.unit_name(n)} ({tp['lo']}, {tp['minutes']} minutes): {C.LEARNING_OUTCOMES[n - 1].split(': ', 1)[1]} Assessed in the {C.LO_ASSESSED[n - 1]}.")
     before = D.n
     if getattr(T, "POLL", None):
         q, opts, nt = T.POLL; V.poll(D, kick, q, opts, how="Scan the QR on the next slide to vote, or raise 1, 2, 3 or 4 fingers.")
         notes(last(), "Room poll. " + nt)
-        V.live_poll(D, n, kick, q, C.LIVE_POLLS[n], C.LIVEPOLL_URL, notes="If the app is down, run the poll by show of hands from the previous slide. " + nt)
+        V.live_poll(D, f"Topic {tp['label']}", kick, q, C.LIVE_POLLS[n], C.LIVEPOLL_URL, notes="If the app is down, run the poll by show of hands from the previous slide. " + nt)
     mark(f"t{n}a")
     for sp in T.A: render(sp, kick)
     if getattr(T, "QUOTE", None):
-        q, who, qs = T.QUOTE; V.quote(D, q, who, kicker=f"Topic {n} · One line to remember", src=qs)
+        q, who, qs = T.QUOTE; V.quote(D, q, who, kicker=f"Topic {tp['label']} · One line to remember", src=qs)
         notes(last(), "Read the line aloud and ask what it means for The Kueh Heiress. " + (qs or ""))
     mark(f"t{n}disc"); render(T.DISCUSS, kick + " · Discussion")
     mark(f"t{n}demo1")
@@ -332,10 +334,12 @@ for tp in C.TOPICS:
     lab_block(L)
     if getattr(T, "RECAP", None):   # v59 house rule: a live recap poll, not a clickable MCQ; the QUIZ items become the trainer's recap points
         mark(f"t{n}quiz"); rq, ro = T.RECAP
-        V.live_poll(D, n, kick, rq, C.LIVE_RECAP[n], C.LIVEPOLL_URL, label="Recap poll",
+        V.live_poll(D, f"Topic {tp['label']}", kick, rq, C.LIVE_RECAP[n], C.LIVEPOLL_URL, label="Recap poll",
                     notes="Show the tally, then ask the biggest group why. Recap the topic with these questions: "
                           + " ".join(f"({i}) {q} Answer: {o[ok]}. {why}" for i, (q, o, ok, why) in enumerate(getattr(T, "QUIZ", []), 1)))
     mark(f"t{n}debrief"); render(T.DEBRIEF, kick + " · Discussion")
+    if n in content_v4.QUIZ_AT:
+        z = content_v4.QUIZ_AT[n]; mark(f"s{z}quiz"); render(content_v4.lms_quiz(z), f"Topic {z} · {st_['title']} · End-of-topic quiz")
     mark(f"t{n}end")
 
 # ====================================================================== WRAP-UP
@@ -343,14 +347,14 @@ mark("wrap")
 section(D, "Wrap-up", "From Blank Page to Published Episode", ["What you can now do", "Keep going", "Assessment", "Digital attendance"])
 notes(last(), "Close the teaching content before the assessment briefing.")
 cards(D, "Wrap-up", "What You Built in Two Days",
-      [(f"Topic {tp['num']} · {tp['short'][0].upper() + tp['short'][1:]}", d, tp["icon"]) for tp, d in zip(C.TOPICS, [
+      [(f"{tp['label']} · {tp['short'][0].upper() + tp['short'][1:]}", d, tp["icon"]) for tp, d in zip(C.TOPICS, [
           "You timed a real episode and set the format rules for your own series.",
           "You built a logline, three characters and a six-episode arc that pulls viewers forward.",
-          "You wrote a 60-second script and a shot list the tools can shoot.",
-          "You wrote your own five-part prompt, kept one face across the shots and logged every change.",
-          "You cut, matched, mixed and captioned a vertical episode in LahLah Video and exported it.",
-          "You read retention to the second and turned three findings into changes for Episode 4."])], cols=3, bottom=6.6, desc_pt=13)
-notes(last(), "Recap one line per topic. Ask each learner for the one change they will make to their next episode.")
+          "You wrote a 60-second script and a shot list, then made the character set, the location set and a prompt for every shot.",
+          "You turned the pack into clips, kept one face across the shots and logged every change.",
+          "You stitched, cut, mixed and captioned a vertical episode in LahLah Video, and it passed the quality check.",
+          "You gave the series a cover and credits, read retention to the second and chose three changes for Episode 4."])], cols=3, bottom=6.6, desc_pt=13)
+notes(last(), "Recap the three topics: Pre-Production (1A to 1C), Production (2), Post-Production (3A and 3B). Ask each learner for the one change they will make to their next episode.")
 rows(D, "Wrap-up", "Keep the Series Going After Class", [
     ("layers", "Finish the season", "Episodes 2 to 6 are already in your bible and in LahLah Drama. Produce one a week with the same five-part prompt and Prompt Log."),
     ("chart", "Publish, then read the curve", "Post Episode 1 with the AI label on. After 48 hours, find the steepest drop and change one thing in Episode 2."),
@@ -361,7 +365,7 @@ notes(last(), "Four next steps. The IMDA-TikTok programme was announced on 1 Oct
 s = D.new(); header(D, s, "Learning Management System", "Courseware and Assessment on the LMS",
                     "Everything from this course stays available to you on the LMS, and your assessment answers are submitted there.")
 for i, (ic, t, d) in enumerate([("download", "Download the courseware", "Slides PDF, Learner Guide and the lab folder for this course."),
-                                ("pen", "Complete the assessment", "Write your answers in the papers provided, then upload both to the LMS with your two videos."),
+                                ("pen", "Complete the assessment", "Write your answers in the papers provided, then upload both to the LMS with your pack, your clip and your episode."),
                                 ("clipboard", "TRAQOM and attendance", "The TRAQOM QR code and the Assessment digital attendance are taken before you start.")]):
     x = 0.6 + i * 4.1; card(s, x, 2.6, 3.9, 2.6); icon(s, ic, x + 0.28, 2.85, 0.6)
     text(s, x + 0.28, 3.6, 3.4, 0.5, t, 17, INK, bold=True, font=SERIF, minpt=12)
@@ -374,8 +378,8 @@ mark("assess")
 s = D.new(); header(D, s, "Assessment", "Final Assessment")
 for i, (ic, t, d, dk) in enumerate([
         ("pen", "Written Exam (WA-SAQ)", "Short-answer questions on the micro drama format (LO1) and on analysing episode performance data (LO6). 60 minutes, open book, individual.", False),
-        ("tool", "Practical Exam (PP)", "Four tasks on your own series work: your series bible (Lab 2), the shot list (Lab 3), your own prompt and the clip it made (Lab 4) "
-                                        "and the edited episode (Lab 5). 60 minutes, individual.", True)]):
+        ("tool", "Practical Exam (PP)", "Three tasks, one for each topic: your Pre-Production Pack (Lab 3), your own prompt and the clip it made (Lab 4), "
+                                        "and the edited, quality-checked episode (Lab 5). 60 minutes, individual.", True)]):
     x = 0.6 + i * 6.15; card(s, x, 1.95, 5.95, 3.4, fill=CHAR if dk else WHITE)
     icon(s, ic, x + 0.3, 2.25, 0.6)
     text(s, x + 1.05, 2.3, 4.7, 0.5, t, 19, WHITE if dk else INK, bold=True, font=SERIF)

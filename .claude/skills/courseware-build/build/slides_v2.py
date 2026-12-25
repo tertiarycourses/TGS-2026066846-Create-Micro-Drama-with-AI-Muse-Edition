@@ -53,7 +53,7 @@ def topic_open(D, C, tp, lab):
     """Topic divider: big title, one-line pitch, the topic's LO in full, the CP topic items on the right."""
     s = D.new(dark=True)
     circle(s, -1.7, 5.2, 4.2, ACC)
-    text(s, 0.9, 0.9, 7.6, 0.45, f"TOPIC {tp['num']}  ·  DAY {tp['day']}  ·  {C.LO_SHORT[tp['num'] - 1].upper()}", 12.5, ACC, bold=True, autofit=False)
+    text(s, 0.9, 0.9, 7.6, 0.45, f"TOPIC {tp['label']}  ·  {tp['stage']['title'].upper()}  ·  {tp['minutes']} MINUTES", 12.5, ACC, bold=True, autofit=False)
     text(s, 0.85, 1.45, 7.9, 2.0, tp["title"], 36, WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
     text(s, 0.9, 3.5, 7.7, 1.0, tp["pitch"], 19, SOFT, font=SERIF, lh=1.1, minpt=13)
     card(s, 0.9, 4.75, 7.6, 1.85, fill=PANEL, shadow=False)
@@ -71,19 +71,50 @@ def topic_open(D, C, tp, lab):
     anchor(f"t{tp['num']}", s); map_button(D, s, y=0.3)
     return s
 
+def stage_open(D, C, st, LABS):
+    """Topic divider (three topics): the stage number and name, its software, what leaves the stage, and a button for every part."""
+    s = D.new(dark=True)
+    circle(s, 10.6, -1.9, 4.6, ACC)
+    text(s, 0.75, 0.42, 7.0, 0.4, f"TOPIC {st['num']} OF 3  ·  DAY {st['day']}  ·  {st['minutes']} MINUTES", 14, ACC, bold=True, autofit=False)
+    text(s, 0.7, 0.85, 9.6, 1.15, st["title"], 60, WHITE, bold=True, font=SERIF, autofit=False)
+    text(s, 0.75, 2.08, 9.4, 0.85, st["pitch"], 20, SOFT, font=SERIF, lh=1.1, minpt=14)
+    card(s, 0.75, 3.1, 5.85, 1.62, fill=PANEL, shadow=False); icon(s, st["icon"], 1.0, 3.36, 0.62)
+    text(s, 1.85, 3.28, 4.6, 0.3, "SOFTWARE", 11, ACC, bold=True, autofit=False)
+    text(s, 1.85, 3.58, 4.6, 0.95, st["software"], 22, WHITE, bold=True, font=SERIF, minpt=13, lh=1.05)
+    card(s, 6.8, 3.1, 5.9, 1.62, fill=PANEL, shadow=False); icon(s, "flag", 7.05, 3.36, 0.62, fill=TEAL)
+    text(s, 7.9, 3.28, 4.65, 0.3, "YOU LEAVE WITH", 11, ACC, bold=True, autofit=False)
+    text(s, 7.9, 3.58, 4.65, 1.05, st["outcome"], 16.5, WHITE, font=SERIF, minpt=11, lh=1.08)
+    k = len(st["units"]); gap = 0.2; w = (11.95 - gap * (k - 1)) / k
+    for i, u in enumerate(st["units"]):
+        tp, L = C.TOPICS[u - 1], LABS[u - 1]; x = 0.75 + i * (w + gap)
+        button(s, x, 4.98, w, 1.72, "", f"t{u}", fill="E8E5DE")
+        text(s, x + 0.2, 5.1, w - 0.4, 0.28, f"{'PART ' + tp['label'] if k > 1 else 'TOPIC 2'}  ·  {tp['lo']}  ·  {tp['minutes']} MIN", 11, K.ACC_D, bold=True, autofit=False)
+        text(s, x + 0.2, 5.4, w - 0.4, 0.62, tp["title"], 17, INK, bold=True, font=SERIF, minpt=11, lh=1.02)
+        text(s, x + 0.2, 6.1, w - 0.4, 0.48, f"▶  {L['label']}: {L['short']} · {L['minutes']} min", 12.5, TEAL, bold=True, minpt=9.5)
+    text(s, 6.4, 7.08, 6.4, 0.3, f"© Tertiary Infotech Academy Pte Ltd  ·  {D.code}", 9, K.FOOT, align="r", autofit=False)
+    anchor(st["key"], s); map_button(D, s, y=0.42)
+    return s
+
 def course_map(D, C, LABS):
-    """Clickable course map: six topic cards, each a link to its opener; every opener links back here."""
-    s = anchor("map", D.new()); header(D, s, "Course map · click a topic to jump to it", "Idea on Day 1, Episode on Day 2: Six Stops, One Series",
-                                       "Each topic ends with its lab on The Kueh Heiress. Every topic opener has a ◀ Course map button back to this slide.")
-    for i, tp in enumerate(C.TOPICS):
-        r, c = divmod(i, 3); x = 0.6 + c * 4.1; y = 2.45 + r * 2.15; dk = tp["day"] == 2; L = LABS[i]
-        sh = button(s, x, y, 3.9, 2.0, "", f"t{tp['num']}", fill=CHAR if dk else WHITE, line_=None if dk else K.RULE)
-        circle(s, x + 0.22, y + 0.2, 0.6, ACC)
-        text(s, x + 0.22, y + 0.2, 0.6, 0.6, str(tp["num"]), 20, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
-        text(s, x + 0.95, y + 0.17, 2.8, 0.28, f"DAY {tp['day']}  ·  {tp['lo']}  ·  {C.LO_ASSESSED[i].upper()}", 9.5, ACC, bold=True, autofit=False)
-        text(s, x + 0.95, y + 0.44, 2.85, 0.5, tp["title"], 15, WHITE if dk else INK, bold=True, font=SERIF, minpt=10.5)
-        text(s, x + 0.22, y + 1.02, 3.5, 0.5, tp["pitch"], 11.5, SOFT if dk else MUTED, minpt=9, lh=1.05)
-        text(s, x + 0.22, y + 1.58, 3.5, 0.3, f"▶  {L['label']} · {L['short']} · {L['minutes']} min", 11, TEAL if not dk else ACC, bold=True, autofit=False)
+    """Clickable course map: three topic columns; every part is a link to its opener, every opener links back here."""
+    s = anchor("map", D.new()); header(D, s, "Course map · click a topic or a part to jump to it", "Three Topics: Pre-Production, Production, Post-Production",
+                                       "Plan it, film it, finish it. One series, The Kueh Heiress, runs through all six labs.")
+    for i, st in enumerate(C.STAGES):
+        x = 0.6 + i * 4.1; dk = i == 1
+        sh = button(s, x, 2.4, 3.9, 1.72, "", st["key"], fill=CHAR)
+        circle(s, x + 0.2, 2.56, 0.66, ACC)
+        text(s, x + 0.2, 2.56, 0.66, 0.66, str(st["num"]), 24, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+        text(s, x + 1.0, 2.5, 2.8, 0.28, f"TOPIC {st['num']}  ·  DAY {st['day']}  ·  {st['minutes']} MIN", 10.5, ACC, bold=True, autofit=False)
+        text(s, x + 1.0, 2.76, 2.85, 0.5, st["title"], 22, WHITE, bold=True, font=SERIF, minpt=16)
+        text(s, x + 0.2, 3.36, 3.55, 0.66, st["software"], 13, SOFT, minpt=10, lh=1.05)
+        for j, u in enumerate(st["units"]):
+            tp, L = C.TOPICS[u - 1], LABS[u - 1]; y = 4.24 + j * 0.86
+            button(s, x, y, 3.9, 0.78, "", f"t{u}", fill=WHITE, line_=K.RULE)
+            text(s, x + 0.15, y + 0.07, 0.6, 0.62, tp["label"], 18, ACC, bold=True, font=SERIF, anchor="m", autofit=False)
+            text(s, x + 0.75, y + 0.06, 3.05, 0.38, tp["title"], 12.5, INK, bold=True, font=SERIF, minpt=9.5)
+            text(s, x + 0.75, y + 0.44, 3.05, 0.28, f"{tp['lo']} · {L['label']}: {L['short']}", 10, TEAL, bold=True, minpt=8.5)
+        if len(st["units"]) == 1:
+            text(s, x + 0.1, 5.16, 3.7, 1.5, "The prompts, the character set and the location set from Topic 1 go in. Clips named shot by shot come out.", 13, MUTED, font=SERIF, lh=1.12, minpt=10)
     return s
 
 # ------------------------------------------------------------------ attention and interaction
@@ -119,7 +150,7 @@ def live_poll(D, topic, kicker, question, code, base, label="Live poll", notes=N
     import io, qrcode
     join, results = f"{base}?join={code}", f"{base}?results={code}"
     s = D.new(dark=True)
-    text(s, 0.65, 0.46, 7.0, 0.36, f"Topic {topic} · {label}".upper(), 14, ACC, bold=True, autofit=False)
+    text(s, 0.65, 0.46, 7.0, 0.36, f"{topic} · {label}".upper(), 14, ACC, bold=True, autofit=False)
     text(s, 0.65, 1.26, 7.0, 1.9, question, 30, WHITE, bold=True, font=SERIF, anchor="m", minpt=20, cw=0.52, lh=1.05)
     text(s, 0.69, 3.35, 6.7, 0.55, "Scan to vote. Open results to see the live tally.", 20, "E8E5DE", autofit=False)
     button(s, 0.71, 4.18, 3.05, 0.71, "Open the Poll Result", url=results, fill="E8E5DE", color=INK, size=20)

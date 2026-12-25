@@ -31,11 +31,11 @@ Keep each clip to ONE shot and ONE action. Muse Video picks its own length, so d
 Always the five course parts in this order, then the extra lines. The Prompt Log checker looks for SHOT TYPE, SUBJECT, ACTION, LIGHTING, STYLE and "9:16" in every video prompt.
 
 ```text
-REFERENCES: Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin.
+REFERENCES: Image 1 is the woman, Image 2 is the empty shop, Image 3 is the tin.
 SHOT TYPE: close-up, slow push-in, vertical 9:16, face in the upper third of the frame.
-SUBJECT: the same woman as Image 2: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.
+SUBJECT: the same woman as Image 1: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.
 ACTION: she looks down at the tin from Image 3, then up towards the door, breathing out once.
-LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 1.
+LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 2.
 STYLE: [paste look.md]; photorealistic drama, shallow depth of field, 35mm film grain.
 CAST: Mei Lin, and nobody else.
 AUDIO: quiet room tone, a distant motorbike, no music, no speech.
@@ -45,7 +45,7 @@ AVOID: a second person, a change of outfit or hairstyle, lettering or labels on 
 Rules:
 - **Name a sheet only in your message, never inside the prompt.** In the course test the prompt said "Image 1 = TinSheet v2" and Muse Video printed the word TinSheet on the tin. Inside the prompt write "Image 1 is the tin".
 
-- **Attach the sheets and number them** in the prompt in the same order. Say "the same woman as Image 2" and repeat the four identity words (ponytail, blue shirt, rolled sleeves, silver watch).
+- **Attach the sheets and number them** in the prompt in the same order. Say "the same woman as Image 1" and repeat the four identity words (ponytail, blue shirt, rolled sleeves, silver watch).
 - **Name everyone in the clip, then "and nobody else."**
 - **No speech in the clip.** Write "no speech" in AUDIO. The line comes from muse_voice. If the shot needs her lips to move, ACTION says "she says a short line quietly" and you dub the voice file over it.
 - **Write the camera move.** One move per shot. "slow push-in" can overshoot, so add "keep her face in the upper third to the end".
@@ -57,7 +57,7 @@ Paste in one message, for one scene at a time:
 
 ```text
 Generate these clips with Muse Video, one per prompt, vertical 9:16.
-Attach ShopNight as Image 1, MeiLinSheet as Image 2 and TinSheet as Image 3, from this chat, to every clip. Inside each prompt, describe them by what they show, never by name.
+Attach MeiLinSheet as Image 1, ShopNight as Image 2 and TinSheet as Image 3, from this chat, to every clip. Inside each prompt, describe them by what they show, never by name.
 [clip prompts]
 For each clip report: length, resolution, whether the face, outfit and props match the sheets, and what you would change. Do not post or send anything.
 ```

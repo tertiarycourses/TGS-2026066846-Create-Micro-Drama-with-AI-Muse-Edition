@@ -91,7 +91,7 @@ B = [
         "that does not earn its time, fixed by cutting. An editing cause is pace, sound, captions or a visible join, fixed on the timeline. 'It was boring' is not a cause."),
  dict(k="table", t="From Finding to Change: Decide What Episode 4 Does Differently", s="A change is ready when an editor could carry it out without asking you a question.",
       head=["Kind", "Evidence", "Change for Episode 4", "How we will know"],
-      body=[("STRUCTURE", "EP 2, 28 to 34 s: minus 11 points; EP 3, 0 to 4 s: a recap card", "Land the turn by second 25: reveal the buyer's name at second 22. Open on the hook, with no recap card", "Completion 38% or higher; 65% or more still watching at second 3"),
+      body=[("STRUCTURE", "EP 2, 28 to 34 s: minus 11 points; EP 3, 0 to 4 s: a recap card", "Land the turn by second 25: reveal the buyer's name at second 22. Open on the hook, with no recap card", "Completion 41% or higher, the level of Episode 1; 65% or more still watching at second 3"),
             ("SCRIPT", "EP 1, 13 to 19 s: minus 11 points", "Cut every line that describes the picture; one line of 6 words over any still", "No 6-second window loses more than 6 points"),
             ("EDIT", "EP 3, 43 to 49 s: minus 9 points", "Music 15 dB under dialogue; every line captioned", "No spoken line loses more than 4 points")],
       colw=[1.6, 3.2, 4.6, 2.7],

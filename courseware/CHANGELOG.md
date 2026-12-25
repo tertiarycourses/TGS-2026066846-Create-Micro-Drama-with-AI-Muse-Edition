@@ -1,5 +1,13 @@
 # Changelog: Create Micro Drama with AI · Muse Edition (TGS-2026066846)
 
+## Muse Edition v3.0 · 25 December 2026
+Three topics in place of six, at the course owner's request: Pre-Production, Production and Post-Production. The teaching from the six topics stays, regrouped into parts 1A, 1B, 1C, 2, 3A and 3B. Learning outcomes and class hours are the same.
+- Topic 1, Pre-Production (LahLah Drama, 420 minutes, Day 1): ends with the Pre-Production Pack, which holds one prompt for every shot, the character set and the location set. The five-part prompt and the reference sheets move here from Production. Lab 3 is now 45 minutes; Labs 1 and 2 are 5 minutes shorter.
+- Topic 2, Production (Meta Muse, 140 minutes): attach the pictures, paste the prompt, judge the clip. A comparison of Muse, Higgsfield and ChatGPT. Muse is the course default.
+- Topic 3, Post-Production (LahLah Video, 280 minutes): stitch the shots, quality check, episodes as one video or a playlist, cover, end credits, export for YouTube, Instagram and TikTok.
+- New screens from LahLah Drama and LahLah Video, topic dividers, a three-column course map, and a ten-question quiz on the LMS after each topic.
+- Assessment v3.0 (course owner's request): the Practical Exam has three tasks, one for each topic. The seven Written Exam questions are unchanged.
+
 ## Muse Edition v2.1 · 25 December 2026
 - Topic 4, slide 141: the drawn character sheet is replaced by the LahLah Drama screen with two finished sheets, Rachel Seah and Marcus Thio (The Last Cup). The three panels are numbered to match the notes.
 - Topic 4, slide 142: the props and places cards are replaced by the LahLah Drama Locations screen (lobby, boardroom, coffee stall, pantry) with four rules beside it. The detail moves to the Learner Guide and the speaker notes.

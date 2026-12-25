@@ -60,7 +60,7 @@ DEMO1 = [
 ]
 
 B = [
- dict(k="table", t="The Shot List Is the Contract with Tomorrow", s="Nine columns. Fill them today and tomorrow's prompts almost write themselves.",
+ dict(k="table", t="The Shot List Is the Contract with Tomorrow", s="Nine columns. Fill them, and the prompts almost write themselves.",
       head=["Column", "What goes in it", "What it decides tomorrow"],
       body=[("shot, start, end", "Number and timing; no shot longer than 10 seconds", "Generated clips are short; long takes break"),
             ("framing", "ECU, CU, MCU, MS or insert", "Tall frames favour close framings"),

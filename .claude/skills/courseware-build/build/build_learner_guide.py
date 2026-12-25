@@ -12,6 +12,7 @@ from docx.enum.text import WD_BREAK
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import course_data as C
+import content_v4
 from data_labs import LABS, PP_EVIDENCE
 import mock_data as M
 import prodoc
@@ -55,7 +56,7 @@ def LEAD(label, t):
     p = doc.add_paragraph(); r = p.add_run(label + " "); r.bold = True; r.font.size = Pt(10.5)
     r2 = p.add_run(t); r2.font.size = Pt(10.5); p.paragraph_format.space_after = Pt(6)
     MD.extend([f"**{label}** {t}", ""])
-def BUL(items, numbered=False):
+def BUL(items, numbered=False, keep=False):   # keep=True: the whole list stays on one page (v4: a quiz answer left 80 characters alone on a page)
     for i, it in enumerate(items, 1):
         if numbered:   # typed numbers: Word's "List Number" style keeps counting across the whole document (QA: a list began at 21)
             p = doc.add_paragraph(); p.paragraph_format.left_indent = Inches(0.25); p.paragraph_format.first_line_indent = Inches(-0.25)
@@ -68,6 +69,7 @@ def BUL(items, numbered=False):
         else:
             p.add_run(it).font.size = Pt(10.5); MD.append((f"{i}. " if numbered else "- ") + it)
         p.paragraph_format.space_after = Pt(2)
+        if keep: p.paragraph_format.keep_together = True; p.paragraph_format.keep_with_next = i < len(items)
     MD.append("")
 def TBL(head, body, widths=None):
     t = doc.add_table(rows=0, cols=len(head)); t.style = "Table Grid"
@@ -96,11 +98,11 @@ def CODE(t):
     doc.add_paragraph().paragraph_format.space_after = Pt(2)
     MD.extend(["```", t, "```", ""])
 FIG = [0]
-def FIGURE(slide_no, caption):
+def FIGURE(slide_no, caption, width=6.2):
     path = os.path.join(RENDER, f"s-{slide_no:03d}.png")
     if not os.path.exists(path): return
     FIG[0] += 1
-    p = doc.add_paragraph(); p.alignment = 1; p.add_run().add_picture(path, width=Inches(6.2))
+    p = doc.add_paragraph(); p.alignment = 1; p.add_run().add_picture(path, width=Inches(width))
     cp = doc.add_paragraph(); cp.alignment = 1; r = cp.add_run(f"Figure {FIG[0]}: {caption} (slide {slide_no})"); r.italic = True; r.font.size = Pt(9); r.font.color.rgb = GREY
     MD.extend([f"*Figure {FIG[0]}: {caption} (deck slide {slide_no})*", ""])
 def BREAK():
@@ -146,8 +148,9 @@ def spec_out(sp, level=3, prefix=""):
 H("About This Guide")
 P(f"This Learner Guide accompanies the two-day course {C.TITLE} ({C.COURSE_CODE}). It follows the slide deck "
   f"({C.SHORT_TITLE}-{C.VERSION}, {MAP['end'] - 1} slides) topic by topic and prints every lab in full, so you can repeat the work after class.")
-P("Each topic has three parts, always in this order: the key concepts you need for the lab, the lab itself, and questions to reflect on. "
-  "Read the concepts first; the lab applies them on the course series.")
+P("The course has three topics, in the order a real production works: Pre-Production, Production and Post-Production. Topic 1 is taught in three parts (1A, 1B, 1C) and Topic 3 in two (3A, 3B). "
+  "Every part gives you the key concepts for its lab, then the lab itself, then questions to reflect on. A ten-question quiz on the LMS closes each topic.")
+TBL(["Topic", "Software", "You leave with", "Practical Exam"], [(f"{s['num']}. {s['title']}", s["software"], s["outcome"], f"Task {s['num']}") for s in C.STAGES], [1.4, 1.7, 2.7, 1.0])
 TBL(["Item", "Detail"], [("Course", f"{C.TITLE} · {C.COURSE_CODE}"), ("Training provider", f"{C.ORG} · {C.UEN}"),
      ("Skills", " and ".join(C.UNIQUE_SKILLS)),
      ("Duration", f"2 days. Day 1: {C.DAY_HOURS[1][0]} to {C.DAY_HOURS[1][1]}. Day 2: {C.DAY_HOURS[2][0]} to {C.DAY_HOURS[2][1]}, including 2 hours of assessment."),
@@ -158,7 +161,7 @@ TBL(["Item", "Detail"], [("Course", f"{C.TITLE} · {C.COURSE_CODE}"), ("Training
 H("Learning Outcomes")
 P("By the end of the course you will be able to:")
 TBL(["LO", "Learning outcome", "Topic", "Assessed in"],
-    [(lo.split(":")[0], lo.split(": ", 1)[1], f"Topic {i + 1}: {C.TOPICS[i]['title']}", C.LO_ASSESSED[i]) for i, lo in enumerate(C.LEARNING_OUTCOMES)], [0.6, 3.4, 1.7, 1.1])
+    [(lo.split(":")[0], lo.split(": ", 1)[1], C.unit_name(i + 1), C.LO_ASSESSED[i]) for i, lo in enumerate(C.LEARNING_OUTCOMES)], [0.6, 3.4, 1.7, 1.1])
 
 H("Course Schedule")
 for day in (1, 2):
@@ -166,7 +169,7 @@ for day in (1, 2):
     rows_ = []
     for g in C.segments(day):
         if g["kind"] == "topic":
-            tp = C.TOPICS[g["tn"] - 1]; rows_.append((f"{g['start']} – {g['end']}", f"Topic {tp['num']}: {tp['title']}", tp["lo"]))
+            tp = C.TOPICS[g["tn"] - 1]; rows_.append((f"{g['start']} – {g['end']}", C.unit_name(tp["num"]), tp["lo"]))
         else: rows_.append((f"{g['start']} – {g['end']}", g["text"].split(":")[0] if g["kind"] == "assess" else g["text"], "Assessment" if g["kind"] == "assess" else "—"))
     TBL(["Time", "Session", "LO"], rows_, [1.7, 4.2, 0.9])
 
@@ -175,16 +178,16 @@ P("Every lab works on one project. You are the showrunner of The Kueh Heiress, a
   "a heritage kueh shop in Joo Chiat. The shop, the people and every figure are fictional and were written for this course.")
 CODE(M.BRIEF.strip())
 H("Tools and Set-up", 2)
-BUL([("Meta Muse (muse.ai or the Muse app)", "Your writers' room in Labs 1 to 3 and 6, and your studio in Lab 4: Muse Image for the sheets, Muse Video for the shots and Muse voices for the lines. "
+BUL([("Meta Muse (muse.ai or the Muse app)", "The course's default video tool. Your writers' room in Labs 1 to 3 and 6, and your studio for Topic 2, Production: Muse Image for the sheets (Lab 3), Muse Video for the shots and Muse voices for the lines. "
       "Free with a weekly usage limit; in Singapore since 28 October 2026; 18 and over (check the sign-up screen). No Muse voice has a Singapore accent (course test). Keep one side chat per show."),
      ("The nine Muse skills (optional)", "Folders in labs/skills/, in Muse's own custom-skill format. Attach a zip in Muse and ask it to install the skill as a custom skill."),
-     ("LahLah Drama (free, Mac and Windows)", "Plans the series: story and characters, episodes, scenes, shots, storyboard and prompts, with a check on every page. It needs no AI account when Writer is set to Practice (no AI). Labs 1 to 5."),
-     ("LahLah Video (free, Mac and Windows)", "The vertical edit in Lab 5 and the export in Lab 6. LahLah Drama opens your episode in it with one button."),
+     ("LahLah Drama (free, Mac and Windows)", "Topic 1, Pre-Production. Story and characters, episodes, shots, the character set, the location set and a prompt for every shot, with a check on every page. It needs no AI account when Writer is set to Practice (no AI). Labs 1 to 5."),
+     ("LahLah Video (free, Mac and Windows)", "Topic 3, Post-Production. The edit and the quality check in Lab 5; the cover, credits, episodes and export in Lab 6. LahLah Drama opens your episode in it with one button."),
      ("CapCut desktop (capcut.com)", "A second choice for the edit if LahLah Video will not install."),
      ("A spreadsheet", "Excel, Numbers or Google Sheets, to fill in the CSV templates in every lab."),
      ("Python 3 (optional)", "Each lab has a checker script. If Python is not installed, paste the lab's check prompt into Muse instead, or attach the CSV and ask Muse to run the script on its own computer.")])
 H("Install the Two Course Apps", 2)
-P("Install both before Day 1 and open each one once. On a Mac: Apple menu, About This Mac; 'Apple M…' means Apple silicon.")
+P("Install both before Day 1 and open each one once. You need LahLah Drama 0.2.1 or later: an older copy has no picture prompts and no extra views, so download it again. On a Mac: Apple menu, About This Mac; 'Apple M…' means Apple silicon.")
 TBL(["Your computer", "LahLah Drama (plan)", "LahLah Video (edit)"], [
     ("Mac, Apple silicon", C.GET_DRAMA + "LahLahDrama_aarch64.dmg", C.GET_VIDEO + "LahLahVideo_aarch64.dmg"),
     ("Mac, Intel", C.GET_DRAMA + "LahLahDrama_x64.dmg", C.GET_VIDEO + "LahLahVideo_x64.dmg"),
@@ -194,8 +197,8 @@ BUL([("First time on a Mac", "Drag the app into Applications and open it. If Lah
      ("Join the two apps", "In LahLah Video open Settings, then API, and switch on Allow API control. Do this once."),
      ("Check it works", "In LahLah Drama choose The Last Cup at the top left and open Storyboard. You should see the pictures of Episode 1.")])
 H("Demo, Challenge, Capture, Upload", 2)
-P("Every topic follows the same pattern. Your trainer demonstrates a prompt on The Last Cup, the finished sample series. In the lab you follow the steps, then write a prompt of your own for The Kueh Heiress. "
-  "You capture the result as a screenshot. In Labs 4 and 5 you also keep the video, because you upload it with your Practical Exam.")
+P("Every part follows the same pattern. Your trainer demonstrates a prompt on The Last Cup, the finished sample series. In the lab you follow the steps, then write a prompt of your own for The Kueh Heiress. "
+  "You capture the result as a screenshot. In Labs 3, 4 and 5 you also keep the file (the Pre-Production Pack, the clip and the episode), because you upload it with your Practical Exam.")
 H("How the Labs Fit Together", 2)
 ev = {lab: task for task, lab in PP_EVIDENCE.items()}
 TBL(["Lab", "You produce", "Minutes", "Feeds"],
@@ -206,11 +209,18 @@ P("Lab folders: labs/lab-NN-…/ each hold LAB-NN-Instructions.pdf, data/, scrip
 
 # ================================================================ topics
 for tp in C.TOPICS:
-    n = tp["num"]; T = importlib.import_module(f"content_t{n}"); L = LABS[n - 1]
-    H(f"Topic {n}: {tp['title']}", new_page=True)
+    n = tp["num"]; T = content_v4.load(n); L = LABS[n - 1]; st_ = tp["stage"]; first_ = n == st_["units"][0]
+    if first_:
+        H(f"Topic {st_['num']}: {st_['title']}", new_page=True)
+        P(st_["pitch"], italic=True, color=GREY)
+        FIGURE(MAP[st_["key"]], f"Topic {st_['num']}, {st_['title']}: software, outcome and parts", 4.2)
+        LEAD("Software:", st_["software"] + "."); LEAD("You leave with:", st_["outcome"] + ".")
+        LEAD("Day and time:", f"Day {st_['day']}, {st_['minutes']} minutes. {st_['los']}.")
+        TBL(["Part", "What it covers", "Lab"], [(C.unit_name(u), "; ".join(C.TOPICS[u - 1]["items"]) + ".", f"{LABS[u - 1]['label']}: {LABS[u - 1]['short']} ({LABS[u - 1]['minutes']} min)") for u in st_["units"]], [2.0, 3.4, 1.4])
+    H(C.unit_name(n), new_page=True)
     LEAD("Learning outcome:", C.LEARNING_OUTCOMES[n - 1])
-    LEAD("Day and time:", f"Day {tp['day']}, 140 minutes. Slides {MAP[f't{n}']} to {MAP[f't{n}end'] - 1}. Assessed in the {C.LO_ASSESSED[n - 1]}.")
-    P("In this topic:"); BUL(tp["items"])
+    LEAD("Day and time:", f"Day {tp['day']}, {tp['minutes']} minutes. Slides {MAP[f't{n}']} to {MAP[f't{n}end'] - 1}. Assessed in the {C.LO_ASSESSED[n - 1]}.")
+    P("In this part:"); BUL(tp["items"])
     H(f"Key Concepts for Lab {n}", 2)
     for sp in T.A: spec_out(sp)
     spec_out(T.DISCUSS, prefix="Discuss: ")
@@ -245,11 +255,14 @@ for tp in C.TOPICS:
     LEAD("Checkpoint:", L["check"])
     P("If something goes wrong", bold=True); TBL(["What you see", "What to do"], L["trouble"], [2.6, 4.2])
     LEAD("Finished early?", L["challenge"])
-    H(f"Reflect on Topic {n}", 2)
+    H(f"Reflect on Topic {C.UNIT_LABEL[n]}", 2)
     P(T.DEBRIEF.get("s", "")); BUL([(a, b) for a, b, *_ in T.DEBRIEF["items"]])
     if getattr(T, "QUIZ", None):
-        P("Check yourself", bold=True)
-        BUL([(q, f"Answer: {o[ok]}. {why}") for q, o, ok, why in T.QUIZ])
+        P("Check yourself", bold=True); doc.paragraphs[-1].paragraph_format.keep_with_next = True
+        BUL([(q, f"Answer: {o[ok]}. {why}") for q, o, ok, why in T.QUIZ], keep=True)
+    if n in content_v4.QUIZ_AT:
+        z_ = content_v4.QUIZ_AT[n]; H(f"Topic {z_} Quiz: {st_['title']}", 2)
+        P(f"Topic {z_} ends with a ten-question quiz. Sign in at https://lms-tms.tertiaryinfotech.com/, open this course, choose Lesson and open Topic {z_}. The quiz is the last item. Every answer comes with a reason. It is practice and does not count towards your assessment.")
 
 # ================================================================ closing sections
 H("Assessment Guide", new_page=True)
@@ -257,11 +270,11 @@ P("The assessment is on Day 2 from 5:00 PM. Take the Assessment digital attendan
 TBL(["Paper", "What it assesses", "Time", "What to bring"],
     [("Written Exam: Written Assessment, Short Answer Questions (WA-SAQ)", "LO1 and LO6: the micro drama format, viewing behaviour and platform conventions; reading episode performance data and deciding what to change",
       "60 minutes, open book", "Slides, this guide and your own lab notes"),
-     ("Practical Exam: Practical Performance Assessment (PP)", "LO2 to LO5: your series bible (Lab 2), shot list (Lab 3), your own prompt, its Prompt Log and the clip it made (Lab 4), and your edited episode (Lab 5)",
-      "60 minutes", "Your own lab outputs, one clip made from your own prompt and your exported episode (MP4)")], [2.0, 2.6, 1.0, 1.2])
+     ("Practical Exam: Practical Performance Assessment (PP)", "LO2 to LO5, one task for each topic. Task 1: your Pre-Production Pack (Lab 3). Task 2: your own prompt, its Prompt Log and the clip it made (Lab 4). Task 3: your edited, quality-checked episode (Lab 5)",
+      "60 minutes", "Your own lab outputs: the pack (PDF), one clip from your own prompt and your exported episode (MP4)")], [2.0, 2.6, 1.0, 1.2])
 BUL(["Answer each Written Exam question in one to three sentences, in your own words.",
      "For each Practical Exam task, paste one screenshot of your own work from the lab named in the task.",
-     "For Tasks 3 and 4, also upload the video: the clip from your own prompt and the finished episode. If a file is too big, upload it to your own Google Drive or to YouTube as Unlisted and paste the link into the paper.",
+     "For each task, also upload the file: the Pre-Production Pack (PDF), the clip from your own prompt and the finished episode. If a file is too big, upload it to your own Google Drive or to YouTube as Unlisted and paste the link into the paper.",
      "Work individually. No discussion and no help from an AI assistant during either paper.",
      "Upload your completed papers on the LMS at https://lms-tms.tertiaryinfotech.com/ and sign the Assessment Summary Record.",
      "You are assessed as Competent or Not Yet Competent. An assessor may ask you a short oral question to clarify an answer.",
@@ -283,6 +296,13 @@ TBL(["Term", "Meaning"], [
     ("Eyeline", "The direction a person looks. Two people in separate clips must look towards each other."),
     ("Cutaway", "A short shot of an object or a detail, used to hide a join between two shots."),
     ("Coverage", "How a moment reaches the screen: generate it, imply it or build it in the editor."),
+    ("Pre-Production", "Topic 1. Everything decided before filming: story, script, shot list, character set, location set and prompts."),
+    ("Production", "Topic 2. Turning the prompts and the reference pictures into clips and voices."),
+    ("Post-Production", "Topic 3. Stitching, cutting, sound, captions, quality check, cover, credits and publishing."),
+    ("Pre-Production Pack", "One file with the story, script, shot list, both picture sets and a prompt for every shot."),
+    ("Character set", "The character sheets of everybody who appears more than once."),
+    ("Location set", "One empty picture of every place, reused in every shot filmed there."),
+    ("Quality check", "A separate pass after the edit: watch with the sound off, listen, play it on a phone, then run the Check tab."),
     ("Character sheet", "One generated reference image of a character, attached to every shot to keep the face consistent."),
     ("Backplate", "A generated still of an empty location, reused so the place does not change."),
     ("Prompt Log", "A record of every prompt version, its result against the script and the one change made."),
@@ -295,7 +315,7 @@ TBL(["Term", "Meaning"], [
     ("Change Plan", "Three decisions for the next episode, one structural, one scripting and one editing, each tied to a number.")], [1.9, 4.9])
 
 H("Sources")
-P("Facts and platform rules quoted in this guide were checked between 20 November and 24 December 2026. Platforms and tools change; check the page before you rely on a rule.")
+P("Facts and platform rules quoted in this guide were checked between 20 November and 25 December 2026. Platforms and tools change; check the page before you rely on a rule.")
 BUL([f"{name}: {url}" for name, url in C.SOURCES.values()])
 P(M.NOTE, italic=True, color=GREY)
 

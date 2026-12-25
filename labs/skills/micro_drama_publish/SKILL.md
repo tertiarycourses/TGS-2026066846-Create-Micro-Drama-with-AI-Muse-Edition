@@ -72,7 +72,7 @@ From the per-second retention table and the summary:
 
 - Engagement rate. (likes + comments + shares) / views.
 
-- Steepest drops. the largest loss in any 6-second window after second 3, as "from second X to Y, minus Z points".
+- Steepest drops. the largest loss in any 6-second window that starts at second 4 or later, as "from second X to Y, minus Z points".
 
 Then, for each drop: find the beat on screen in those seconds (`beat-sheets-ep1-3.csv`), say what the viewer saw and heard, and name the cause as ONE of three kinds:
 
@@ -83,7 +83,7 @@ Then, for each drop: find the beat on screen in those seconds (`beat-sheets-ep1-
 Ask Muse for numbers only. You decide the causes:
 ```text
 Below: per-second retention for three episodes, then views, likes, comments, shares and follows.
-For EACH episode report: retention at second 3; completion rate; engagement rate ((likes + comments + shares) / views); and the two steepest drops after second 3 over a 6-second window, as "from second X to second Y, minus Z points".
+For EACH episode report: retention at second 3; completion rate; engagement rate ((likes + comments + shares) / views); and the two steepest drops from second 4 onwards over a 6-second window, as "from second X to second Y, minus Z points".
 Numbers only, one table. Do not explain causes.
 DATA: [paste data/analytics-ep1-3.csv, then data/analytics-summary.csv]
 ```

@@ -109,7 +109,7 @@ B = [
                  ("A step is a note on a beat", "After the opening, the sharpest fall is from second 13 to 19. It points at what was on screen then.")],
       src="Course mock data for The Kueh Heiress, Episode 1 (labs/lab-06-publish-and-analyse/data). Illustrative, not a benchmark.", ytitle="% still watching",
       x="Viewing behaviour shows up as a retention curve: the share of viewers still watching at each second. The steepest fall is at the start, when viewers decide whether to stay "
-        "or swipe. After that, a gentle slope is normal. A sudden step down marks a moment that lost people, and it tells you which beat to look at. You will read curves like this in Topic 6."),
+        "or swipe. After that, a gentle slope is normal. A sudden step down marks a moment that lost people, and it tells you which beat to look at. You will read curves like this in Topic 3."),
  dict(k="table", t="Platform Conventions You Cannot Ignore", s="Each rule below comes from the platform's own help pages, checked on 20 November 2026.",
       head=["Convention", "What the platform says or does", "What you do"],
       body=[("Length and shape", "YouTube Shorts: up to 3 minutes, with a square or vertical aspect ratio.", "Export 9:16 at 1080 x 1920 and keep each episode to 3 minutes or less."),

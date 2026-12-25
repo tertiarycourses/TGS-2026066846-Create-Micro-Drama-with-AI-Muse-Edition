@@ -55,3 +55,12 @@ TOOL["lab4_start"] = dict(
  body="In LahLah Drama open Prompts and press Rebuild from the shot list. Read the draft for each shot. Then press Export, stay on Meta Muse, press Save the Muse ZIP and unzip it. "
       "START-HERE.txt says what to do and prompts.txt holds one prompt per clip with its file name. The prompts say which pictures are still missing: you make those next.",
  expect="A folder with START-HERE.txt and prompts.txt, and one prompt for every shot marked 'generate'. Compare the Shot 1 prompt with the one in the step below: which lines are the same?")
+
+# --- version 4 (three topics) ---
+TOOL["tools_short"].update({3: 'Muse for the pictures · LahLah Drama · a spreadsheet', 4: "Muse Video and Muse voices · LahLah Drama's pack · a spreadsheet"})
+TOOL.update(lab3_tools='LahLah Drama for the script, shots, prompts and pack · Muse (muse.ai) to draft the script and draw the sheets (the muse_reference_sheets skill does the same steps) · a spreadsheet',
+ lab3_signin="Sign in to Muse (muse.ai, the Muse app or WhatsApp; 18 and over, check the sign-up screen). Start a side chat called Kueh Heiress and draw every sheet in it: tomorrow you film in the same chat. This lab uses 3 or 4 pictures of the free plan's weekly limit.",
+ lab4_signin='Open your Muse side chat Kueh Heiress, the one that holds your sheets. The free plan has a weekly usage limit: this lab uses about 3 to 6 clips and 3 voice lines.',
+ lab4_scenario='Your Pre-Production Pack is locked. Today Muse films it. You attach the character set and the location set, paste one prompt per shot, judge each clip against its row, change one thing and log it. Then you make the voice lines.',
+ lab4_start=dict(body='In LahLah Drama open Film the shots, under 2 Production. Stay on Meta Muse, press Download everything for Muse and unzip the file. START-HERE.txt says what to do, prompts-ep01.txt holds one prompt per clip with its file name, and the pictures sit in character-set and location-set. Put TinSheet in the same folder.',
+  expect='One folder with every prompt, the character set and the location set. No prompt says a picture is missing. If one does, go back to that shot before you film it.'))

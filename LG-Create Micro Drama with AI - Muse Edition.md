@@ -1,18 +1,25 @@
 # Learner Guide: Create Micro Drama with AI
 
-**Tertiary Infotech Academy Pte Ltd** · UEN: 201200696W · TGS Ref No: TGS-2026066846 · Version 2.1 (25 December 2026)
+**Tertiary Infotech Academy Pte Ltd** · UEN: 201200696W · TGS Ref No: TGS-2026066846 · Version 3.0 (25 December 2026)
 
 | Version | Effective date | Summary of changes | Author |
 |---|---|---|---|
 | 1.0 | 28 November 2026 | Muse Edition, built from the main course v2.0 (same outcomes, topics, timings and assessment). Meta Muse replaces Claude and Higgsfield: Muse Image, Muse Video, Muse voices and ffmpeg on Muse's computer; nine Muse skills. | Dr. Alfred Ang |
 | 2.0 | 24 December 2026 | LahLah Drama for story, storyboard, shots and prompts; LahLah Video for the edit and export. Genres in detail; good practice for episodes, scenes, storyboards and shots. Every lab adds an own-prompt challenge; clip and episode are uploaded. | Dr. Alfred Ang |
 | 2.1 | 25 December 2026 | Real app screens replace four drawn or text slides: character sheets and locations from LahLah Drama (Topic 4), sound layers and effects from LahLah Video (Topic 5). Slide numbers, labs and assessment unchanged. | Dr. Alfred Ang |
+| 3.0 | 25 December 2026 | Now three topics: Pre-Production, Production, Post-Production; no content removed. Lab 3 ends with the Pre-Production Pack: character set, location set, a prompt for every shot. Quality check, covers, credits. A quiz per topic. Practical Exam: three tasks. | Dr. Alfred Ang |
 
 ## About This Guide
 
-This Learner Guide accompanies the two-day course Create Micro Drama with AI (TGS-2026066846). It follows the slide deck (Create Micro Drama with AI - Muse Edition-v2.1, 234 slides) topic by topic and prints every lab in full, so you can repeat the work after class.
+This Learner Guide accompanies the two-day course Create Micro Drama with AI (TGS-2026066846). It follows the slide deck (Create Micro Drama with AI - Muse Edition-v3.0, 256 slides) topic by topic and prints every lab in full, so you can repeat the work after class.
 
-Each topic has three parts, always in this order: the key concepts you need for the lab, the lab itself, and questions to reflect on. Read the concepts first; the lab applies them on the course series.
+The course has three topics, in the order a real production works: Pre-Production, Production and Post-Production. Topic 1 is taught in three parts (1A, 1B, 1C) and Topic 3 in two (3A, 3B). Every part gives you the key concepts for its lab, then the lab itself, then questions to reflect on. A ten-question quiz on the LMS closes each topic.
+
+| Topic | Software | You leave with | Practical Exam |
+|---|---|---|---|
+| 1. Pre-Production | LahLah Drama | The Pre-Production Pack: one prompt for every shot, the character set and the location set | Task 1 |
+| 2. Production | Meta Muse (default), Higgsfield or ChatGPT | One accepted clip for every shot, with a Prompt Log | Task 2 |
+| 3. Post-Production | LahLah Video | A finished episode that passes the quality check, ready to publish, and three changes for the next one | Task 3 |
 
 | Item | Detail |
 |---|---|
@@ -30,42 +37,42 @@ By the end of the course you will be able to:
 
 | LO | Learning outcome | Topic | Assessed in |
 |---|---|---|---|
-| LO1 | Explain micro drama formats, audience viewing behaviour and the platform conventions that shape short vertical serialised content. | Topic 1: The Micro Drama Format | Written Exam |
-| LO2 | Conceptualise and construct narrative structures, characters and story arcs suited to short serialised episodes. | Topic 2: Narrative Structure and Character | Practical Exam |
-| LO3 | Develop episode scripts and shot plans that sustain a story arc across a series and deliver a hook, turn and cliffhanger within each episode. | Topic 3: Scripting and Shot Planning | Practical Exam |
-| LO4 | Create prompts to generate video, image and audio assets with AI tools, and refine them until each asset matches the script and the intended look. | Topic 4: Generating Assets with AI | Practical Exam |
-| LO5 | Apply immersive video editing techniques to assemble footage, sound and effects into coherent vertical episodes with controlled pace and continuity. | Topic 5: Immersive Editing for Vertical Episodes | Practical Exam |
-| LO6 | Analyse episode performance data across retention, completion and engagement, and determine the changes required for the next episode or series. | Topic 6: Publishing and Performance Analysis | Written Exam |
+| LO1 | Explain micro drama formats, audience viewing behaviour and the platform conventions that shape short vertical serialised content. | Topic 1A · Pre-Production: The Micro Drama Format | Written Exam |
+| LO2 | Conceptualise and construct narrative structures, characters and story arcs suited to short serialised episodes. | Topic 1B · Pre-Production: Narrative Structure and Character | Practical Exam |
+| LO3 | Develop episode scripts and shot plans that sustain a story arc across a series and deliver a hook, turn and cliffhanger within each episode. | Topic 1C · Pre-Production: Scripting and Shot Planning | Practical Exam |
+| LO4 | Create prompts to generate video, image and audio assets with AI tools, and refine them until each asset matches the script and the intended look. | Topic 2 · Production: Generating Assets with AI | Practical Exam |
+| LO5 | Apply immersive video editing techniques to assemble footage, sound and effects into coherent vertical episodes with controlled pace and continuity. | Topic 3A · Post-Production: Immersive Editing for Vertical Episodes | Practical Exam |
+| LO6 | Analyse episode performance data across retention, completion and engagement, and determine the changes required for the next episode or series. | Topic 3B · Post-Production: Publishing and Performance Analysis | Written Exam |
 
 ## Course Schedule
 
-**Day 1 (9:00 AM to 5:00 PM): the format, the story and the script (Topics 1 to 3, Labs 1 to 3)**
+**Day 1 (9:00 AM to 5:00 PM): Topic 1, Pre-Production: format, story, script, shots, character set, location set and prompts (Labs 1 to 3)**
 
 | Time | Session | LO |
 |---|---|---|
-| 9:00 AM – 10:10 AM | Topic 1: The Micro Drama Format | LO1 |
+| 9:00 AM – 10:10 AM | Topic 1A · Pre-Production: The Micro Drama Format | LO1 |
 | 10:10 AM – 10:25 AM | Break (session break) | — |
-| 10:25 AM – 11:35 AM | Topic 1: The Micro Drama Format | LO1 |
-| 11:35 AM – 12:45 PM | Topic 2: Narrative Structure and Character | LO2 |
-| 12:45 PM – 1:15 PM | Lunch break | — |
-| 1:15 PM – 2:25 PM | Topic 2: Narrative Structure and Character | LO2 |
-| 2:25 PM – 2:40 PM | Break (session break) | — |
-| 2:40 PM – 3:50 PM | Topic 3: Scripting and Shot Planning | LO3 |
-| 3:50 PM – 5:00 PM | Topic 3: Scripting and Shot Planning | LO3 |
+| 10:25 AM – 11:15 AM | Topic 1A · Pre-Production: The Micro Drama Format | LO1 |
+| 11:15 AM – 12:15 PM | Topic 1B · Pre-Production: Narrative Structure and Character | LO2 |
+| 12:15 PM – 12:45 PM | Lunch break | — |
+| 12:45 PM – 1:55 PM | Topic 1B · Pre-Production: Narrative Structure and Character | LO2 |
+| 1:55 PM – 3:05 PM | Topic 1C · Pre-Production: Scripting and Shot Planning | LO3 |
+| 3:05 PM – 3:20 PM | Break (session break) | — |
+| 3:20 PM – 5:00 PM | Topic 1C · Pre-Production: Scripting and Shot Planning | LO3 |
 
-**Day 2 (9:00 AM to 7:00 PM): AI assets, the edit and the numbers (Topics 4 to 6, Labs 4 to 6), then assessment**
+**Day 2 (9:00 AM to 7:00 PM): Topic 2, Production (Lab 4) and Topic 3, Post-Production (Labs 5 and 6), then assessment**
 
 | Time | Session | LO |
 |---|---|---|
-| 9:00 AM – 10:10 AM | Topic 4: Generating Assets with AI | LO4 |
+| 9:00 AM – 10:10 AM | Topic 2 · Production: Generating Assets with AI | LO4 |
 | 10:10 AM – 10:25 AM | Break (session break) | — |
-| 10:25 AM – 11:35 AM | Topic 4: Generating Assets with AI | LO4 |
-| 11:35 AM – 12:45 PM | Topic 5: Immersive Editing for Vertical Episodes | LO5 |
+| 10:25 AM – 11:35 AM | Topic 2 · Production: Generating Assets with AI | LO4 |
+| 11:35 AM – 12:45 PM | Topic 3A · Post-Production: Immersive Editing for Vertical Episodes | LO5 |
 | 12:45 PM – 1:15 PM | Lunch break | — |
-| 1:15 PM – 2:25 PM | Topic 5: Immersive Editing for Vertical Episodes | LO5 |
+| 1:15 PM – 2:25 PM | Topic 3A · Post-Production: Immersive Editing for Vertical Episodes | LO5 |
 | 2:25 PM – 2:40 PM | Break (session break) | — |
-| 2:40 PM – 3:50 PM | Topic 6: Publishing and Performance Analysis | LO6 |
-| 3:50 PM – 5:00 PM | Topic 6: Publishing and Performance Analysis | LO6 |
+| 2:40 PM – 3:50 PM | Topic 3B · Post-Production: Publishing and Performance Analysis | LO6 |
+| 3:50 PM – 5:00 PM | Topic 3B · Post-Production: Publishing and Performance Analysis | LO6 |
 | 5:00 PM – 6:00 PM | Written Exam | Assessment |
 | 6:00 PM – 7:00 PM | Practical Exam | Assessment |
 
@@ -108,17 +115,17 @@ Tools: Meta Muse for writing, images (Muse Image), video (Muse Video) and voice,
 
 ### Tools and Set-up
 
-- **Meta Muse (muse.ai or the Muse app):** Your writers' room in Labs 1 to 3 and 6, and your studio in Lab 4: Muse Image for the sheets, Muse Video for the shots and Muse voices for the lines. Free with a weekly usage limit; in Singapore since 28 October 2026; 18 and over (check the sign-up screen). No Muse voice has a Singapore accent (course test). Keep one side chat per show.
+- **Meta Muse (muse.ai or the Muse app):** The course's default video tool. Your writers' room in Labs 1 to 3 and 6, and your studio for Topic 2, Production: Muse Image for the sheets (Lab 3), Muse Video for the shots and Muse voices for the lines. Free with a weekly usage limit; in Singapore since 28 October 2026; 18 and over (check the sign-up screen). No Muse voice has a Singapore accent (course test). Keep one side chat per show.
 - **The nine Muse skills (optional):** Folders in labs/skills/, in Muse's own custom-skill format. Attach a zip in Muse and ask it to install the skill as a custom skill.
-- **LahLah Drama (free, Mac and Windows):** Plans the series: story and characters, episodes, scenes, shots, storyboard and prompts, with a check on every page. It needs no AI account when Writer is set to Practice (no AI). Labs 1 to 5.
-- **LahLah Video (free, Mac and Windows):** The vertical edit in Lab 5 and the export in Lab 6. LahLah Drama opens your episode in it with one button.
+- **LahLah Drama (free, Mac and Windows):** Topic 1, Pre-Production. Story and characters, episodes, shots, the character set, the location set and a prompt for every shot, with a check on every page. It needs no AI account when Writer is set to Practice (no AI). Labs 1 to 5.
+- **LahLah Video (free, Mac and Windows):** Topic 3, Post-Production. The edit and the quality check in Lab 5; the cover, credits, episodes and export in Lab 6. LahLah Drama opens your episode in it with one button.
 - **CapCut desktop (capcut.com):** A second choice for the edit if LahLah Video will not install.
 - **A spreadsheet:** Excel, Numbers or Google Sheets, to fill in the CSV templates in every lab.
 - **Python 3 (optional):** Each lab has a checker script. If Python is not installed, paste the lab's check prompt into Muse instead, or attach the CSV and ask Muse to run the script on its own computer.
 
 ### Install the Two Course Apps
 
-Install both before Day 1 and open each one once. On a Mac: Apple menu, About This Mac; 'Apple M…' means Apple silicon.
+Install both before Day 1 and open each one once. You need LahLah Drama 0.2.1 or later: an older copy has no picture prompts and no extra views, so download it again. On a Mac: Apple menu, About This Mac; 'Apple M…' means Apple silicon.
 
 | Your computer | LahLah Drama (plan) | LahLah Video (edit) |
 |---|---|---|
@@ -133,30 +140,48 @@ Install both before Day 1 and open each one once. On a Mac: Apple menu, About Th
 
 ### Demo, Challenge, Capture, Upload
 
-Every topic follows the same pattern. Your trainer demonstrates a prompt on The Last Cup, the finished sample series. In the lab you follow the steps, then write a prompt of your own for The Kueh Heiress. You capture the result as a screenshot. In Labs 4 and 5 you also keep the video, because you upload it with your Practical Exam.
+Every part follows the same pattern. Your trainer demonstrates a prompt on The Last Cup, the finished sample series. In the lab you follow the steps, then write a prompt of your own for The Kueh Heiress. You capture the result as a screenshot. In Labs 3, 4 and 5 you also keep the file (the Pre-Production Pack, the clip and the episode), because you upload it with your Practical Exam.
 
 ### How the Labs Fit Together
 
 | Lab | You produce | Minutes | Feeds |
 |---|---|---|---|
-| Lab 1: Format teardown | outputs/episode-teardown.csv: one episode timed beat by beat | 30 | Written Exam practice |
-| Lab 2: Series bible | outputs/series-bible.csv: logline, three character rows and six arc rows | 35 | Practical Exam Task 1 |
-| Lab 3: Script and shot list | outputs/beat-sheet.csv: Episode 1 in timed beats | 35 | Practical Exam Task 2 |
-| Lab 4: Generate the assets | outputs/assets/: one character sheet, one prop sheet, one backplate, 3 or more video shots, 2 or more voice lines | 35 | Practical Exam Task 3 |
-| Lab 5: Edit Episode 1 | outputs/kueh-heiress-ep1.mp4: 9:16, 1080x1920, 55 to 65 seconds | 35 | Practical Exam Task 4 |
+| Lab 1: Format teardown | outputs/episode-teardown.csv: one episode timed beat by beat | 25 | Written Exam practice |
+| Lab 2: Series bible | outputs/series-bible.csv: logline, three character rows and six arc rows | 30 | Written Exam practice |
+| Lab 3: Pre-Production Pack | outputs/beat-sheet.csv, script-ep1.txt and shot-list.csv: Episode 1 on paper | 45 | Practical Exam Task 1 |
+| Lab 4: Film the shots | outputs/assets/: 3 or more video shots and 2 or more voice lines, each saved under its shot name | 35 | Practical Exam Task 2 |
+| Lab 5: Edit and quality check | outputs/kueh-heiress-ep1.mp4: 9:16, 1080x1920, 55 to 65 seconds | 35 | Practical Exam Task 3 |
 | Lab 6: Publish and analyse | outputs/publishing-pack.csv: title, caption, hashtags, cover frame, AI label, post time | 30 | Written Exam practice |
 
 The six labs are the course's hands-on learning activities: each one is a practice task on the same series, with a worked example from your trainer before it and a self-check after it.
 
 Lab folders: labs/lab-NN-…/ each hold LAB-NN-Instructions.pdf, data/, scripts/ and an empty outputs/ folder. If you missed a lab, the next lab's data/ folder contains a reference version of what you needed.
 
-## Topic 1: The Micro Drama Format
+## Topic 1: Pre-Production
+
+*Decide everything on paper. Leave with a prompt for every shot, a character set and a location set.*
+
+*Figure 1: Topic 1, Pre-Production: software, outcome and parts (deck slide 24)*
+
+**Software:** LahLah Drama.
+
+**You leave with:** The Pre-Production Pack: one prompt for every shot, the character set and the location set.
+
+**Day and time:** Day 1, 420 minutes. LO1, LO2, LO3 (and the prompt part of LO4).
+
+| Part | What it covers | Lab |
+|---|---|---|
+| Topic 1A · Pre-Production: The Micro Drama Format | What micro drama is and how it differs from short-form content and traditional drama; Episode length, series structure and release cadence; Vertical framing and how it changes composition; Audience viewing behaviour: the first three seconds, retention and drop-off; Platform conventions, subtitling norms and discovery mechanics. | Lab 1: Format teardown (25 min) |
+| Topic 1B · Pre-Production: Narrative Structure and Character | Conceptualising a premise that sustains a series; Story arc across a series and within a single episode; Character design: want, obstacle and flaw in very little screen time; Conflict, stakes and escalation across episodes; Constructing the hook, the turn and the cliffhanger. | Lab 2: Series bible (30 min) |
+| Topic 1C · Pre-Production: Scripting and Shot Planning | Writing dialogue that carries story at speed; Episode beat sheets and scene breakdowns; Shot lists and storyboards for vertical framing; Planning coverage: what must be generated and what can be implied; Writing to what AI tools can and cannot produce; The character set, the location set and one prompt for every shot. | Lab 3: Pre-Production Pack (45 min) |
+
+## Topic 1A · Pre-Production: The Micro Drama Format
 
 **Learning outcome:** LO1: Explain micro drama formats, audience viewing behaviour and the platform conventions that shape short vertical serialised content.
 
-**Day and time:** Day 1, 140 minutes. Slides 24 to 56. Assessed in the Written Exam.
+**Day and time:** Day 1, 120 minutes. Slides 25 to 57. Assessed in the Written Exam.
 
-In this topic:
+In this part:
 
 - What micro drama is and how it differs from short-form content and traditional drama
 - Episode length, series structure and release cadence
@@ -172,7 +197,7 @@ In this topic:
 
 Micro drama is a scripted series told in very short vertical episodes. Omdia put its global revenue at 11 billion US dollars in 2025 and expects 14 billion by the end of 2026. In Singapore, IMDA and TikTok launched a Microdrama Programme on 1 October 2026 with a live-action track and an AI-enabled animation track. The skill this course builds is the one that programme pays for: telling a serial story on a vertical screen.
 
-*Figure 1: An $11 Billion Habit, One Minute at a Time (deck slide 27)*
+*Figure 2: An $11 Billion Habit, One Minute at a Time (deck slide 28)*
 
 | Figure | What it measures | Detail |
 |---|---|---|
@@ -189,7 +214,7 @@ Micro drama is a scripted series told in very short vertical episodes. Omdia put
 
 Two numbers frame the course. In the United States, ReelShort users spent 35.7 minutes a day in the app in 2025, more than Netflix's mobile users at 24.8 minutes. And in the first half of 2026, 221,900 AI short dramas and manhua dramas were released on Douyin, of which 1,055, or 0.48%, passed 100 million views. Making a drama is now easy. Making one that people finish, and come back to, is the skill this course teaches.
 
-*Figure 2: Making One Is Easy. Making One People Finish Is Rare. (deck slide 28)*
+*Figure 3: Making One Is Easy. Making One People Finish Is Rare. (deck slide 29)*
 
 | Figure | What it measures | Detail |
 |---|---|---|
@@ -324,7 +349,7 @@ Every genre asks for certain shots, and AI video makes some shots more easily th
 
 Almost every micro drama episode has the same five beats. The hook is an image in the first three seconds. The setup shows who wants what. The turn brings new information that changes the goal. The escalation raises the cost. The cliffhanger cuts on a question. You will time these beats in a real episode in Lab 1, and write them for your own episode in Lab 3.
 
-*Figure 3: Anatomy of a 60-Second Episode (deck slide 36)*
+*Figure 4: Anatomy of a 60-Second Episode (deck slide 37)*
 
 | Beat or shot | From | To |
 |---|---|---|
@@ -390,18 +415,18 @@ Demonstration. The trainer plays one real micro drama episode and pauses at the 
 
 #### Trainer demonstration: LahLah Drama: a Whole Series in One Window
 
-*Your trainer opens The Last Cup, a finished sample. Everything you will make over two days has a place here.*
+*Three headings on the left: Pre-Production, Production, Post-Production. The app and this course share one map.*
 
-Demonstration. LahLah Drama holds a whole series in one window. The left side follows the order of the work: episodes, storyboard, character sets, scripts, shots and prompts. The strip along the bottom shows every shot of the open episode. The app checks each page against the rules of this course and shows PASS or what to fix. The Last Cup is a finished six-episode sample you can learn from; The Kueh Heiress is the series you will build. You do not need an AI account to use the app: choose the writer called Practice (no AI) and bring in your own files.
+Demonstration. LahLah Drama holds a whole series in one window, and the left side is the map of this course. 1 Pre-Production holds the episodes, the character set, the location set, the scripts, the shots, the storyboard, the prompts and the check. 2 Production is where you film the shots. 3 Post-Production hands the episode to LahLah Video. The strip along the bottom shows every shot of the open episode. The Last Cup is a finished six-episode sample you can learn from; The Kueh Heiress is the series you will build. You do not need an AI account to use the app: choose the writer called Practice (no AI) and bring in your own files.
 
-*Figure 4: LahLah Drama: a Whole Series in One Window (deck slide 41)*
+*Figure 5: LahLah Drama: a Whole Series in One Window (deck slide 42)*
 
 - **Pick the series, top left:** The Last Cup is finished. The Kueh Heiress is yours to work on.
-- **Work down the left side:** Episodes, Storyboard, Character Sets, Scripts, Shots, Prompts.
+- **Work down the left side:** 1 Pre-Production, 2 Production, 3 Post-Production.
 - **Read the PASS and FIX labels:** The app checks your plan against this course's rules as you save.
 - **Watch the strip at the bottom:** Every shot of the open episode, in order, with its length.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Vertical Framing: Faces High, Captions Low, Edges Empty
 
@@ -409,7 +434,7 @@ Demonstration. LahLah Drama holds a whole series in one window. The left side fo
 
 A vertical frame is 1080 pixels wide and 1920 tall, and the app covers part of it. Keep faces in the upper two-thirds, captions in the lower middle, and the top tenth, bottom fifth and lower right edge free of anything the viewer must see. Treat this as a working rule and always preview on a real phone, because each platform places its buttons slightly differently.
 
-*Figure 5: Vertical Framing: Faces High, Captions Low, Edges Empty (deck slide 42)*
+*Figure 6: Vertical Framing: Faces High, Captions Low, Edges Empty (deck slide 43)*
 
 - **Faces in the upper two-thirds:** The eye goes to a face first. Put it where no button will cover it.
 - **Captions in the lower middle:** Two lines, large, high contrast, above the app's own caption area.
@@ -422,7 +447,7 @@ A vertical frame is 1080 pixels wide and 1920 tall, and the app covers part of i
 
 Composition changes when the frame is tall. Two people side by side become two small faces, so film conversations as alternating single close-ups. When two people must share a frame, place one near and one far. Give important objects their own shot: an object fills a vertical frame well and can carry the plot without a word.
 
-*Figure 6: Vertical Changes Composition: Stack, Don't Spread (deck slide 43)*
+*Figure 7: Vertical Changes Composition: Stack, Don't Spread (deck slide 44)*
 
 - **Singles beat two-shots:** Film a conversation as alternating close-ups. Each face gets the whole frame.
 - **Use depth, not width:** One person near, one far, both in the same column of the frame.
@@ -432,9 +457,9 @@ Composition changes when the frame is tall. Two people side by side become two s
 
 *Audience retention for one 60-second episode: the share of viewers still watching at each second.*
 
-Viewing behaviour shows up as a retention curve: the share of viewers still watching at each second. The steepest fall is at the start, when viewers decide whether to stay or swipe. After that, a gentle slope is normal. A sudden step down marks a moment that lost people, and it tells you which beat to look at. You will read curves like this in Topic 6.
+Viewing behaviour shows up as a retention curve: the share of viewers still watching at each second. The steepest fall is at the start, when viewers decide whether to stay or swipe. After that, a gentle slope is normal. A sudden step down marks a moment that lost people, and it tells you which beat to look at. You will read curves like this in Topic 3.
 
-*Figure 7: The First Three Seconds Decide the Rest (deck slide 44)*
+*Figure 8: The First Three Seconds Decide the Rest (deck slide 45)*
 
 - **71% stayed past second 3:** Almost three in ten viewers swiped away before the story began. The hook is judged on this number.
 - **A slow slope is normal:** Viewers leave steadily through any video. A gentle slope means nothing is wrong.
@@ -512,7 +537,7 @@ Finish with one sentence: which version makes us wait longer, and why?
 
 ### Lab 1: Format Teardown: Why You Kept Watching
 
-**Time:** 30 minutes · LO1 · folder labs/lab-01-format-teardown/ · slides 49 to 54
+**Time:** 25 minutes · LO1 · folder labs/lab-01-format-teardown/ · slides 50 to 55
 
 *Before you write a word, take one episode apart and find the second it hooked you.*
 
@@ -540,7 +565,7 @@ Ondeh Days, a heritage kueh shop in Joo Chiat, has hired you as showrunner of it
 
 **How the lab runs**
 
-*Figure 8: Lab 1 workflow (deck slide 50)*
+*Figure 9: Lab 1 workflow (deck slide 51)*
 
 1. **Watch once (you):** Play the episode without pausing. Note the second you decided to stay.
 2. **Time the beats (you):** Watch again. Log the hook, the turn and the cliffhanger with timestamps.
@@ -647,7 +672,7 @@ DO NOT: …
 
 **Finished early?** Tear down a second episode from a different series and compare the hook times. Which one won you faster, and what did it show in its first frame?
 
-### Reflect on Topic 1
+### Reflect on Topic 1A
 
 Share with the class in one sentence each. Ten minutes.
 
@@ -661,13 +686,13 @@ Share with the class in one sentence each. Ten minutes.
 - **How many episodes is each project in the IMDA-TikTok Microdrama Programme built to run?:** Answer: 50 to 100, each one to three minutes. The programme equips participants to develop 50 to 100 episodes of one to three minutes each. A brand series, like the six episodes of The Kueh Heiress, can be far shorter.
 - **Which frame size do you deliver for a vertical episode?:** Answer: 1080 x 1920, 9:16. Vertical episodes are 9:16 at 1080 x 1920. Every prompt, project and export in this course uses that frame.
 
-## Topic 2: Narrative Structure and Character
+## Topic 1B · Pre-Production: Narrative Structure and Character
 
 **Learning outcome:** LO2: Conceptualise and construct narrative structures, characters and story arcs suited to short serialised episodes.
 
-**Day and time:** Day 1, 140 minutes. Slides 57 to 94. Assessed in the Practical Exam.
+**Day and time:** Day 1, 130 minutes. Slides 58 to 95. Assessed in the Practical Exam.
 
-In this topic:
+In this part:
 
 - Conceptualising a premise that sustains a series
 - Story arc across a series and within a single episode
@@ -718,7 +743,7 @@ Stress-test a premise with five questions. What one question holds the viewer to
 
 A series arc is one story stretched across all the episodes. The series question is asked in Episode 1 and answered in the last episode. In between, the stakes rise step by step and never fall: each episode makes the answer harder to reach. In The Kueh Heiress the stakes climb from a missing card to a burning one.
 
-*Figure 9: One Arc Across the Series: Stakes Climb Every Episode (deck slide 63)*
+*Figure 10: One Arc Across the Series: Stakes Climb Every Episode (deck slide 64)*
 
 | Episode | Stakes | Open question |
 |---|---|---|
@@ -776,7 +801,7 @@ Two arcs run together. The series arc asks one large question and answers it at 
 
 Every episode is built on four moves. The hook opens on the loudest moment of the story, before the viewer knows how it got there. The build-up gives the context, and swings the emotion every 20 to 30 seconds: a starting point, then hope, then a hit, then a chance. The escalation brings something the viewer did not see coming: a new character, new information or a higher cost. The cliffhanger stops one moment too early, usually on a face, just before the answer.
 
-*Figure 10: Every Episode Runs on Four Moves: Hook, Build-up, Escalation, Cliffhanger (deck slide 66)*
+*Figure 11: Every Episode Runs on Four Moves: Hook, Build-up, Escalation, Cliffhanger (deck slide 67)*
 
 | Beat or shot | From | To |
 |---|---|---|
@@ -866,20 +891,20 @@ Demonstration. The trainer pastes the brief into an AI assistant, asks for five 
 
 Demonstration. The series bible your assistant helps you write is a CSV file, and LahLah Drama reads it in one click. Open Episodes, then Story and characters, and press Import series-bible.csv. The app fills in the story, the characters and the six episodes and checks them. The words that describe each character's look are kept here once, and the app repeats them in every prompt, which is how one face stays the same across a series.
 
-*Figure 11: Bring the Bible into LahLah Drama and Let It Check (deck slide 73)*
+*Figure 12: Bring the Bible into LahLah Drama and Let It Check (deck slide 74)*
 
 - **Open Episodes, then Story and characters:** Choose The Kueh Heiress at the top left first.
 - **Press Import series-bible.csv:** Pick the file you saved in outputs/. Every box fills in.
 - **Read the two labels:** PASS means the rules are met. FIX names what is missing.
 - **Edit in the boxes, then Save:** The look words you type here go into every prompt later.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Character in Three Lines: Want, Obstacle, Flaw
 
 *You have seconds, not scenes. Each character needs three facts and one look.*
 
-A micro drama character is built from three facts. The want is what we see them chase. The obstacle is what blocks them. The flaw is the weakness the story presses on, and for the lead it must cause a setback before it is overcome. Add a look that identifies the character in one second: hair, clothes and one signature prop. That look is what you will give the image model tomorrow.
+A micro drama character is built from three facts. The want is what we see them chase. The obstacle is what blocks them. The flaw is the weakness the story presses on, and for the lead it must cause a setback before it is overcome. Add a look that identifies the character in one second: hair, clothes and one signature prop. That look is what you will give the image model in Lab 3.
 
 | Character | Wants | Blocked by | Flaw | Recognised in one second by |
 |---|---|---|---|---|
@@ -887,7 +912,7 @@ A micro drama character is built from three facts. The want is what we see them 
 | Vivian Lau | the ondeh-ondeh recipe, to launch it in 40 KuehLab outlets | the recipe was never written down in full | pride | sharp grey bob, cream blazer, jade bangle |
 | Darren Koh | to close the sale and please his father | he has loved this shop since he was a boy | avoids conflict | short hair, white shirt, lanyard, property folder under one arm |
 
-**Tip:** Want is what the camera can show them chasing. Flaw is what must change by the last episode. The look feeds your character sheet in Lab 4.
+**Tip:** Want is what the camera can show them chasing. Flaw is what must change by the last episode. The look feeds your character sheet in Lab 3.
 
 #### Conflict Needs an Opponent Who Is Right
 
@@ -933,7 +958,7 @@ The context section of an episode is where most viewers drift away, because it e
 
 Escalation does not stop at the end of an episode. Each cliffhanger becomes the next episode's hook, and the stakes rise from one episode to the next. In The Kueh Heiress, the voice note that cuts off at the end of Episode 1 leads straight to Vivian's offer in Episode 2, and the torn card at the end of Episode 2 is what Mei Lin finds in Episode 3. A viewer who arrives at any episode lands in the middle of a question.
 
-*Figure 12: Escalation Carries Over: Every Cliffhanger Is the Next Hook (deck slide 78)*
+*Figure 13: Escalation Carries Over: Every Cliffhanger Is the Next Hook (deck slide 79)*
 
 | Episode | Opens on | Stops one moment too early |
 |---|---|---|
@@ -986,7 +1011,7 @@ Six problems weaken most first episodes. If the opening explains, start on the i
 
 Construct three moments in every episode. The hook is an image that asks a question in the first three seconds. The turn is new information that changes what the lead wants. The cliffhanger cuts on an open question. In Episode 1 the hook is the gap in the recipe cards, the turn is the sale notice, and the cliffhanger is a voice note that is cut off.
 
-*Figure 13: Hook, Turn, Cliffhanger: the Three Moments You Construct (deck slide 81)*
+*Figure 14: Hook, Turn, Cliffhanger: the Three Moments You Construct (deck slide 82)*
 
 | Beat or shot | From | To |
 |---|---|---|
@@ -1028,7 +1053,7 @@ A viewer must recognise each character in one second, and an AI video model need
 - **A voice card:** Mei Lin: quick, flat, clipped. Vivian: low, slow, every word placed. The voice tells us who is good.
 - **The same words every time:** Write the look once and paste it into every prompt, word for word. Change nothing between scenes.
 
-**Tip:** The voice card stays the same in every scene; only the emotion is pushed up or down. The look feeds your character sheet in Lab 4.
+**Tip:** The voice card stays the same in every scene; only the emotion is pushed up or down. The look feeds your character sheet in Lab 3.
 
 #### Trainer demonstration: One Weak Cliffhanger, Rewritten Three Ways
 
@@ -1051,14 +1076,14 @@ Demonstration. The trainer takes a weak ending, in which a character simply look
 
 Demonstration. The Episode plan page shows the season at a glance: one bar for the tension of each episode and one row for its hook, surprise, ending and open question. The bars should climb and never drop. Reading only the endings, one after another, is the fastest way to find a cliffhanger that repeats.
 
-*Figure 14: See the Season: Tension Never Drops (deck slide 85)*
+*Figure 15: See the Season: Tension Never Drops (deck slide 86)*
 
 - **Open Episodes, then Episode plan:** One bar per episode, from 1 to 5.
 - **Look for a dip or a jump:** A dip loses viewers. Starting at 5 leaves nowhere to go.
 - **Read down the ending column:** Six endings in a row. Do any two repeat?
 - **Press Save plan:** The label turns to PASS when all six rows hold.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Trainer demonstration: Prompt Demo: Ask for an Ending That Cannot Be Ignored
 
@@ -1088,7 +1113,7 @@ Do not choose for me.
 
 ### Lab 2: Series Bible: Six Episodes That Pull You to the Next
 
-**Time:** 35 minutes · LO2 · folder labs/lab-02-series-bible/ · slides 87 to 92
+**Time:** 30 minutes · LO2 · folder labs/lab-02-series-bible/ · slides 88 to 93
 
 *A pretty clip gets one view. A premise with a question gets six.*
 
@@ -1105,7 +1130,7 @@ Ondeh Days wants six episodes that make viewers care about a kueh shop. You will
 - outputs/series-bible.csv: logline, three character rows and six arc rows
 - The same bible in LahLah Drama, with PASS on Story and characters and on Episode plan
 - A 25-word logline you can say aloud
-- Practical Exam Task 1 screenshot: your series bible: logline, three characters (want, obstacle, flaw) and six-episode arc (hook, turn, cliffhanger, stakes)
+- Part 1 of your Pre-Production Pack: story, characters and arc, all in LahLah Drama
 
 **Before you start**
 
@@ -1114,7 +1139,7 @@ Ondeh Days wants six episodes that make viewers care about a kueh shop. You will
 
 **How the lab runs**
 
-*Figure 15: Lab 2 workflow (deck slide 88)*
+*Figure 16: Lab 2 workflow (deck slide 89)*
 
 1. **Pitch premises (AI):** The assistant pitches five premises from the brief.
 2. **Choose one (you):** You pick and rewrite the logline in your own words.
@@ -1151,7 +1176,7 @@ MY PREMISE:
 [paste your logline here]
 ```
 
-**You should see:** Three rows. Each character wants something a camera can show. Change anything that sounds generic; the 'look' column feeds Lab 4.
+**You should see:** Three rows. Each character wants something a camera can show. Change anything that sounds generic; the 'look' column feeds Lab 3.
 
 #### Step 3: Construct the six-episode arc
 
@@ -1190,8 +1215,6 @@ MY ARC:
 **Optional check (terminal, from the lab folder):** python3 scripts/arc_check.py outputs/series-bible.csv
 
 **You should see:** RESULT: ARC OK from the script, or PASS on the Episode plan page. Then rewrite the weakest cliffhanger yourself, in your own words, and save it in the app too.
-
-**Screenshot:** Take the screenshot for Practical Exam Task 1 when this step is done. You will paste it into your Practical Exam paper.
 
 #### Step 6: Check Episode 1 against the five story rules
 
@@ -1246,7 +1269,7 @@ Do not choose for me.
 - All six rows have a hook, a turn and a cliffhanger; stakes never fall; episode 6 pays off the series question.
 - You rewrote at least one cliffhanger yourself.
 
-**Checkpoint:** arc_check.py prints RESULT: ARC OK. Take the Practical Exam Task 1 screenshot now: the logline, three characters (want, obstacle, flaw) and the six-episode arc (hook, turn, cliffhanger, stakes).
+**Checkpoint:** arc_check.py prints RESULT: ARC OK, or Episode plan shows PASS in LahLah Drama. The bible goes into your Pre-Production Pack in Lab 3.
 
 **If something goes wrong**
 
@@ -1260,7 +1283,7 @@ Do not choose for me.
 
 **Finished early?** Write the one-paragraph pitch you would send the Ondeh Days owner: premise, why six episodes, and where the product appears without becoming an advertisement.
 
-### Reflect on Topic 2
+### Reflect on Topic 1B
 
 Two volunteers read their six cliffhangers aloud. The class votes after each one.
 
@@ -1274,19 +1297,20 @@ Two volunteers read their six cliffhangers aloud. The class votes after each one
 - **Which link between two beats keeps the story moving?:** Answer: 'But' or 'therefore'. 'But' and 'therefore' mean each beat changes the situation or causes the next. 'And then' lists events and lets the viewer drift.
 - **Which ending is an honest cliffhanger?:** Answer: Vivian holds the card over the flame, and we cut before she decides. A choice cut before it is made keeps its promise. A dream, a quick answer or a repeated type cheats the viewer, who then stops trusting the next one.
 
-## Topic 3: Scripting and Shot Planning
+## Topic 1C · Pre-Production: Scripting and Shot Planning
 
 **Learning outcome:** LO3: Develop episode scripts and shot plans that sustain a story arc across a series and deliver a hook, turn and cliffhanger within each episode.
 
-**Day and time:** Day 1, 140 minutes. Slides 95 to 132. Assessed in the Practical Exam.
+**Day and time:** Day 1, 170 minutes. Slides 96 to 149. Assessed in the Practical Exam.
 
-In this topic:
+In this part:
 
 - Writing dialogue that carries story at speed
 - Episode beat sheets and scene breakdowns
 - Shot lists and storyboards for vertical framing
 - Planning coverage: what must be generated and what can be implied
 - Writing to what AI tools can and cannot produce
+- The character set, the location set and one prompt for every shot
 
 ### Key Concepts for Lab 3
 
@@ -1410,7 +1434,7 @@ DARREN: I am afraid I am not allowed to tell you that.
 
 Demonstration. The trainer converts the Episode 1 beat sheet into eight vertical shots. Each shot has a framing, one subject, one action and a coverage decision: generate, imply or editor. Anything the viewer must read, such as the sale notice, the phone screen and the end card, is built in the editor.
 
-*Figure 16: Episode 1 as Eight Vertical Shots (deck slide 106)*
+*Figure 17: Episode 1 as Eight Vertical Shots (deck slide 107)*
 
 | Shot | Framing | What happens | Coverage |
 |---|---|---|---|
@@ -1431,7 +1455,7 @@ Demonstration. The trainer converts the Episode 1 beat sheet into eight vertical
 
 Demonstration. These are the first five storyboard pictures of The Last Cup. An extreme close-up of coffee on a sleeve opens the episode. Rachel snaps in a medium close-up. The coffee lady offers a cloth in a medium shot. Daniel kneels, and the camera goes down with him. Marcus smiles in a close-up. Without a word of dialogue the viewer knows who is cruel, who is kind and who is dangerous. That is the test of a storyboard.
 
-*Figure 17: From Rows to Pictures: Five Shots of The Last Cup (deck slide 107)*
+*Figure 18: From Rows to Pictures: Five Shots of The Last Cup (deck slide 108)*
 
 1. **ECU · 0–3 s:** Coffee hits a sleeve. The question comes before the person.
 2. **MCU · 3–11 s:** Rachel snaps. Slow push-in; she looks down at someone.
@@ -1476,14 +1500,14 @@ Five production rules prevent the most common failures. Give each shot one actio
 
 Demonstration. In Scripts, import the beat sheet into the Outline and the script text into Script. The app times each line, counts the spoken words against the limit for the episode length and checks that no line is longer than twelve words.
 
-*Figure 18: Bring In the Script: the App Counts the Words (deck slide 110)*
+*Figure 19: Bring In the Script: the App Counts the Words (deck slide 111)*
 
 - **Open Scripts, then Outline:** Press Import CSV and choose beat-sheet.csv.
 - **Go to Script:** Press Import script.txt.
 - **Read the count:** 63 of 90 spoken words here. Shorter is better.
 - **Check every line:** Twelve words or fewer, and nothing the picture already shows.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Trainer demonstration: Bring In the Shot List: One Row, One Shot
 
@@ -1491,14 +1515,14 @@ Demonstration. In Scripts, import the beat sheet into the Outline and the script
 
 Demonstration. Shots shows the shot list with one row per shot. Import shot-list.csv, then read down one column at a time. The size should change from row to row, the action should be a single verb, and any words the viewer must read are made in the editor. The app moves shots with readable words to the editor by itself.
 
-*Figure 19: Bring In the Shot List: One Row, One Shot (deck slide 111)*
+*Figure 20: Bring In the Shot List: One Row, One Shot (deck slide 112)*
 
 - **Open Shots, press Import CSV:** Choose shot-list.csv from outputs/.
 - **Read How close:** Very close, face, head and chest, waist up. Does it change from row to row?
 - **Read ONE action:** If you see the word 'and', split the row.
 - **Check how it is made:** Film with AI, suggest it, or make it in the editor.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Trainer demonstration: See the Storyboard Before You Film
 
@@ -1506,18 +1530,18 @@ Demonstration. Shots shows the shot list with one row per shot. Import shot-list
 
 Demonstration. The Storyboard page groups the panels by scene, with the place, the seconds and the light of each scene. With the practice writer the panels are described in words at no cost; The Last Cup already has drawn pictures. Read the board with the captions covered. If something is unclear, change the row in the shot list and build the board again.
 
-*Figure 20: See the Storyboard Before You Film (deck slide 112)*
+*Figure 21: See the Storyboard Before You Film (deck slide 113)*
 
 - **Open Storyboard:** Press Generate storyboard with the practice writer. It costs nothing.
 - **Read it by scene:** Each scene names its place, its seconds and its light.
 - **Cover the captions:** Do the pictures still make sense in order?
 - **Fix the shot list, not the picture:** Go back to Shots, change the row, then build the board again.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### The Shot List Is the Contract with Tomorrow
 
-*Nine columns. Fill them today and tomorrow's prompts almost write themselves.*
+*Nine columns. Fill them, and the prompts almost write themselves.*
 
 A shot list has one row per shot. Give each shot a number and timing, a framing, one subject, one action, a location named the same way every time, its sound and a coverage decision. One subject and one action per shot is the rule that most improves AI-generated video.
 
@@ -1537,7 +1561,7 @@ A shot list has one row per shot. Give each shot a number and timing, a framing,
 
 Shot size and camera angle set the feeling of a moment before a word is spoken. A wide shot places the viewer; a medium shot shows hands and body language; a close-up fills the vertical frame with one face; an extreme close-up holds the eyes or a hand at the height of tension. An over-the-shoulder shot puts two people in one conflict. A low angle makes a character powerful, a high angle makes them small, and a top-down shot turns hands and objects into a clue.
 
-*Figure 21: Shot Size and Angle Set the Feeling Before Anyone Speaks (deck slide 114)*
+*Figure 22: Shot Size and Angle Set the Feeling Before Anyone Speaks (deck slide 115)*
 
 | Frame | What it does |
 |---|---|
@@ -1671,6 +1695,154 @@ Write the script to what the tools can produce. Today they handle one character 
 
 **Tip:** Before you lock a shot list, generate one test shot of the hardest row. If it fails three times, rewrite the shot, not the prompt.
 
+#### A Video Prompt Has Five Parts. Write All Five, Every Time.
+
+*A vague prompt lets the model choose. Five named parts make the choices yours.*
+
+A video prompt has five parts: shot type, subject, action, lighting and style. Write all five as labelled lines. Shot type covers framing, angle and camera movement. Subject names who or what, with identifying details. Action is one thing that happens. Lighting gives the source and colour. Style sets the look. Two optional lines help: audio, and a list of what to avoid.
+
+| Part | It answers | Shot 1 of The Kueh Heiress |
+|---|---|---|
+| SHOT TYPE | How close, what angle, does the camera move? | Extreme close-up, static camera, vertical 9:16 |
+| SUBJECT | Who or what, with the details that identify them | A woman's hands with a thin silver watch; a dented vintage biscuit tin |
+| ACTION | ONE thing that happens | The lid lifts to show the recipe cards with one empty gap |
+| LIGHTING | Where the light comes from and its colour | One warm tungsten bulb from above, deep teal shadows |
+| STYLE | The look, lens and mood | Photorealistic drama, shallow depth of field, 35mm film grain, slow and tense |
+
+**Tip:** Add two more lines when they help: AUDIO (what we hear) and AVOID (readable text, extra people, camera shake).
+
+#### Same Shot, Two Prompts
+
+*Both ask for the opening shot. Only one tells the model what the script needs.*
+
+Compare two prompts for the same shot. The vague prompt leaves framing, light, expression and even the number of people to the model. The five-part prompt fixes each of them, and it reads like a row of the shot list. That is the point of planning: the shot list is the prompt, written early.
+
+**Vague**
+
+- 'A woman opens an old tin of recipes in a shop, cinematic.'
+- The model picks the framing: usually a wide shot
+- The model picks the light: usually daylight
+- She may smile; the tin may be new; a second person may appear
+
+**Five-part**
+
+- Extreme close-up: we see only hands and tin
+- The watch identifies her without a face
+- One action: the lid lifts, the gap shows
+- One bulb, teal shadows: the mood of the whole series
+
+**Tip:** A good prompt reads like a row of your shot list, because it is one.
+
+#### Good Practice for Prompts: Seven Habits
+
+*Each habit replaces a word the tool has to guess at with one it can draw.*
+
+Seven habits improve almost any prompt. Show a feeling through the body. Ask for one action. Give the light a source and a colour. Repeat the same fixed look words for each character. Say where the person looks. Name everyone in the frame, then add 'and nobody else'. End with a list of what to leave out. Words such as epic, stunning and cinematic describe what you hope for, and give the tool nothing to draw.
+
+| Habit | Instead of | Write |
+|---|---|---|
+| Show, do not label | She is sad | She presses her lips together and looks at the floor |
+| One action | She opens the tin, gasps and runs out | The lid lifts and her fingers stop |
+| Give the light a source | Cinematic lighting | One warm bulb from above right, teal light from the street |
+| Fix the look words | The same woman as before | Low ponytail, pale blue shirt, rolled sleeves, silver watch |
+| Say where to look | Looking around | Looks down at the tin, then to screen right |
+| Close the door | Mei Lin in the shop | Mei Lin, and nobody else |
+| Say what to leave out | (nothing) | AVOID: readable text, a second person, looking into the lens |
+
+**Tip:** Words like epic, stunning and cinematic describe your hope. Describe the picture.
+
+#### One Face Across Every Shot: the Character Sheet Method
+
+*Most AI micro dramas break here. Five habits hold a character together.*
+
+Character consistency is where most AI micro dramas break. Generate one character sheet with three panels: the body from the front with the head left out, the body from the back and a close-up of the face. Attach that image to every shot of the character. Repeat the same identity words in every prompt and never reword them. Generate one backplate of the location and reuse it. Then compare each new shot with the sheet before accepting it.
+
+1. **Generate one sheet:** Front without the head, back and a face close-up, one outfit, plain grey.
+2. **Attach it every time:** Use it as the reference or start image for every shot of that character.
+3. **Repeat four identity words:** Low ponytail, blue shirt, rolled sleeves, silver watch. Never reword them.
+4. **Lock the place too:** One backplate of the shop, reused, so the room does not change.
+5. **Compare side by side:** Put each new shot beside the sheet before you accept it.
+
+**Tip:** In the course test, Shot 6 with the three sheets attached kept her face, shirt, watch and the tin. Shot 1 without them drew a different tin.
+
+**Source:** Course test in Meta Muse (free plan, Singapore), 28 Nov 2026. Muse changes often; check the app on the day.
+
+#### The Character Sheet: Front Without the Head, Back, Face Close-Up
+
+*One image per character, on plain grey. The video model takes the outfit from the body and the face from one place only.*
+
+The screen shows the Character Set page of LahLah Drama. Rachel Seah of the sample series The Last Cup has a finished sheet, with the prompt that drew it beside the picture. She is fictional and was drawn with AI. A character sheet is one image with three panels on a plain grey background: the full body from the front with the head left out, the full body from the back, and a close-up of the face. The front panel has no head on purpose: if the sheet showed two faces, the video model might copy one in one shot and the other in the next. Make the face first as its own picture, then combine it with the outfit. The three look words under each name, such as sleek high bun, emerald green blazer and gold hoop earrings, go into every prompt. For a second look, such as a flashback outfit or hair let down, edit the approved sheet and keep the face the same.
+
+*Figure 23: The Character Sheet: Front Without the Head, Back, Face Close-Up (deck slide 128)*
+
+- **Leave the head off the front:** If two panels show a face, the model may use one in one shot and the other in the next. One face reference, one face.
+- **Back view, same outfit:** Shots from behind and over the shoulder stay true to the clothes, the hair and the bun or ponytail.
+- **Face close-up on the right:** Made first as its own picture. In your lab: MeiLinFace first, then the outfit, and the two become MeiLinSheet.
+
+**Tip:** Plain grey background, not white or black. The three look words under each name go into every prompt. A flashback look is a second sheet: change the clothes, keep the face.
+
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### Props and Places Get Sheets Too
+
+*If it shows up twice, it gets a sheet. Every sheet gets a name you reuse.*
+
+The screen shows the four places of The Last Cup in LahLah Drama: the office lobby, the boardroom, the coffee stall and the office pantry. Each one is empty and has its light written under it, so every shot in that room is lit the same way. Anything that appears in more than one shot gets its own reference picture. Locations are generated empty, because the people come from their own sheets. A three-quarter view shows more of the layout than a straight-on view, so the model guesses less when the camera angle changes. In your series, ShopNight is the counter, the mosaic floor and one bulb. A prop sheet shows the object from every angle and in every state it appears in, such as the tin closed, open and with the missing card. Small details, such as Mei Lin's silver watch or Vivian's jade bangle, get a separate close-up. Give each reference one name: MeiLinFace, MeiLinSheet, TinSheet, ShopNight. Name it when you attach it; in the prompt, say what it shows. Attach them in the same order every time: the person, then the place, then the prop, as LahLah Drama numbers them. Each sheet is a row in the Prompt Log, with its prompt and the version you accepted.
+
+*Figure 24: Props and Places Get Sheets Too (deck slide 129)*
+
+- **Places: empty, with their light:** No people; they come from their own sheets. Write the light under each place.
+- **Three-quarter view if you can:** The lobby shows more of its room than the straight-on boardroom, so the model guesses less.
+- **Props: every angle, every state:** TinSheet: closed, open, the gap in the cards, the torn half card. The silver watch gets a close-up.
+- **One name, one order, one log:** Attach the person, then the place, then the prop. Log each sheet with its prompt.
+
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### The Location Set: Film the Empty Room First
+
+*One empty picture per place. Every shot in that room starts from it.*
+
+Demonstration. The Location Set page holds one empty picture for each place in the series, with a prompt you can copy. Nobody is in the picture, because people come from the character set. Write where the light comes from, and keep it the same in every shot of that room. If a scene happens in the same place at another time of day, make a second picture. A scene that looks both ways, or a close-up, may need another angle: Add extra views writes prompts for a three-quarter view, the opposite side, a background for close-ups and a detail. Each one copies the main picture, so draw the main picture first. Extra views are optional. Leave signs blank: AI tools draw broken letters, so readable words are typed in the editor.
+
+*Figure 25: The Location Set: Film the Empty Room First (deck slide 130)*
+
+- **One card per place:** Lobby, café, office. A new time of day is a new picture.
+- **Nobody in it, no readable signs:** People come from the character set. Words are typed later.
+- **Say where the light is:** Window left, lamp above. It must not move between shots.
+- **Need another angle?:** Press Add extra views: the opposite side, or a background for close-ups.
+
+**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### Images First: Sheets, Backplates and Stills
+
+*Stills are quick to generate and quick to fix. Get them right before you spend on video.*
+
+Generate images before video. A character sheet is a plain reference with three views. A backplate is the empty location with no people or readable signs. Story stills, such as an old photograph, can be animated in the editor with a slow push-in. Starting a video from an approved still gives you control of the first frame.
+
+- **Character sheet:** Front without the head, back, face close-up, even light, no text. It is a reference, not a poster.
+- **Backplate:** The empty location at the right time of day. No people, no readable signs, static camera height.
+- **Story stills:** A photograph, a prop, a detail. Animate them in the editor with a slow push-in under voice-over.
+
+**Tip:** Image first, then image-to-video: a still you approve becomes the first frame, so the clip starts where you want it.
+
+#### Every Prompt Travels with Its Pictures
+
+*Episode 1 of The Kueh Heiress. The video tool sees only what you attach, so decide it here, shot by shot.*
+
+Go down the shot list and write, for every shot, which picture from the character set it needs, which picture from the location set and which prop. Shot 6 needs three pictures: Mei Lin, the shop at night and the tin. Shot 1 shows only hands, so it needs the tin and the shop. Shots 3, 5 and 7 are built in the editor: LahLah Drama writes a prompt for one still picture, and you type the words over it. In the course test one shot was filmed without a sheet for Darren. His clothes followed the words, but he was a different man. The pictures carry what words cannot.
+
+| Shot | What happens | From the character set | From the location set | Prop |
+|---|---|---|---|---|
+| 1 · 3 s | The lid lifts: one gap | Nobody: hands only, described in words | Shop at night | The tin |
+| 2 · 8 s | Mei Lin counts the cards | Mei Lin | Shop at night | The tin |
+| 4 · 7 s | Darren steps in with a paper | Darren | Shop doorway | Blank paper |
+| 6 · 10 s | She looks from the paper to the tin | Mei Lin | Shop at night | The tin |
+| 3, 5, 7 | A photo, a notice, a voice note | Nobody | The shop, for a still | Type the words |
+
+**Tip:** A person with no sheet becomes a stranger. In the course test, Darren had no sheet and came back as a different man.
+
+**Source:** Trainer's Episode 1 shot list (labs/trainer-reference/shot-list.csv) and course tests, 28 Nov and 24 Dec 2026.
+
 #### Trainer demonstration: Two Shots the Tools Cannot Shoot, Rewritten
 
 *Your trainer fixes the shot list, then runs shot_check.py.*
@@ -1710,43 +1882,142 @@ RULES: no feelings as actions, no second person in frame, no readable text.
 - **The clever part:** Asking for the shot before and after keeps the joins in mind.
 - **What we got:** Medium close-up. She pulls her stained sleeve away and looks down.
 
-### Lab 3: Episode 1: Script and Shot List the Tools Can Shoot
+#### Trainer demonstration: Your Shot List Is Already a Set of Prompts
 
-**Time:** 35 minutes · LO3 · folder labs/lab-03-script-and-shot-list/ · slides 125 to 130
+*LahLah Drama turns every 'Film with AI' row into a five-part prompt, with the same look words every time.*
+
+Demonstration. The Prompts page builds one five-part prompt for each shot you plan to film with AI. The size, action and place come from the shot list. The look words come from the character page, so they are identical in every prompt. Read each prompt before you use it. It is a draft made from your own plan, and you decide whether it says what you mean.
+
+*Figure 26: Your Shot List Is Already a Set of Prompts (deck slide 135)*
+
+- **Open Prompts:** Press Build the prompts, or Rebuild from the shot list.
+- **Find the five parts:** Shot type, subject, action, lighting, style. Then audio and avoid.
+- **Look at the first two lines:** Length, shape, and which picture is which. The app writes them.
+- **Read before you film:** The app writes a draft. You decide if it says what you mean.
+
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### Trainer demonstration: One Card per Shot: the Prompt, the People, the Place
+
+*Open Prompts in LahLah Drama. If you can film from the card without asking a question, it is ready.*
+
+Demonstration. In LahLah Drama open Prompts and choose one shot of The Last Cup. The card shows the whole prompt: a first line with the length and the shape, a REFERENCES line, the five parts you know, then AUDIO and AVOID. Beside it are the pictures the shot needs, already numbered: Image 1 is the person from the character set, Image 2 is the place from the location set. The prompt says which attached picture is which person and which is the room. If a picture is missing, the card says so. Copy prompt copies the words; Download saves each picture. Save the clip as gives the file name. The app does not number props: when a shot needs the tin, attach its sheet last and type one more line, Image 3 is the tin. This card is the hand-off to the video tool.
+
+*Figure 27: One Card per Shot: the Prompt, the People, the Place (deck slide 136)*
+
+- **Read the prompt aloud:** The five parts, plus the sound and what to avoid.
+- **Look at Image 1:** The person, from your character set. The prompt says so by name.
+- **Look at Image 2:** The empty place, from your location set. A missing one is marked.
+- **Copy prompt, attach in order:** Image 1 first, then Image 2, then paste into Meta Muse.
+
+**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### Trainer demonstration: No Video Prompt? The Shot Still Gets a Picture Prompt
+
+*Letters, signs and phone screens are built in the editor: one still picture, and words you type yourself.*
+
+Demonstration. Some shots are not filmed: a letter, a sale notice, a phone screen. AI video tools draw broken letters, so these shots are built in the editor. LahLah Drama still gives you everything for them. The card in this picture is Shot 7 of Episode 4 of The Last Cup, a folded letter. It holds a prompt for one still photograph, the place to attach, the name to save the picture under, and the exact words to type over it. The prompt asks for a clear, empty area, because the words go there. Make the picture, add it to the shot, and type the words in LahLah Video. Every shot in the list now has a prompt, whether it is filmed or not.
+
+*Figure 28: No Video Prompt? The Shot Still Gets a Picture Prompt (deck slide 137)*
+
+- **Find the shots you do not film:** The card says: No video prompt, make this in LahLah Video.
+- **Copy the picture prompt:** One photograph, with an empty area where the words will go.
+- **Attach the place:** The still is taken in the same room, in the same light.
+- **Copy the words:** Type them over the picture in LahLah Video. They will be spelled right.
+
+**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### Trainer demonstration: Prompt Demo: Rachel's First Shot, Written from Nothing
+
+*Your trainer writes one prompt by hand and films it. In Lab 4 you write one for your own episode.*
+
+Demonstration. The trainer writes the prompt for Rachel's first shot from the shot list row, one labelled line at a time, and films it. In Muse, attach the character sheet and the empty lobby, paste the prompt and ask for one clip. Her line is made separately as a voice file and laid in during the edit, because Muse Video does not voice lines reliably.
+
+```
+Attach the two pictures first: the character sheet, then the empty lobby.
+REFERENCES: Image 1 is the woman, Image 2 is the lobby.
+SHOT TYPE: medium close-up, slow push-in, vertical 9:16, face in the upper third.
+SUBJECT: the same woman as Image 1: sleek high bun, emerald green blazer, gold hoop earrings. Her left sleeve is stained with coffee.
+ACTION: she pulls the stained sleeve away and looks down at someone below the frame.
+LIGHTING: soft morning daylight from tall windows on the left, warm ceiling glow.
+STYLE: photorealistic drama, natural skin, shallow depth of field, muted warm colours, restrained acting.
+CAST: Rachel, and nobody else.
+AUDIO: quiet lobby, a cup rolling on stone, no music, no speech.
+AVOID: readable text, logos, distorted hands, camera shake, looking into the lens.
+```
+
+- **Read it as a camera:** Every line is something you could point at.
+- **The strongest line:** 'Looks down at someone below the frame': we feel the other person without filming them.
+- **Before you send:** Attach both pictures. Ask Muse for one clip, not a batch.
+
+#### Trainer demonstration: The Pre-Production Check: Six Green Lines Before You Film
+
+*LahLah Drama reads your plan and tells you what is missing.*
+
+Demonstration. The Pre-Production check puts the whole plan on one screen: story, script, shot list, character set, location set and prompts. Each line says pass or tells you what is missing, and takes you to the page where you fix it. When all six pass, press Download the Pre-Production Pack (PDF). In Lab 3 this screen is your Practical Exam Task 1 screenshot, and the pack is the file you upload.
+
+*Figure 29: The Pre-Production Check: Six Green Lines Before You Film (deck slide 139)*
+
+- **Story, script, shot list:** The first three lines: is Episode 1 fully decided?
+- **Character set, location set:** The next two: does everybody, and every place, have a picture?
+- **Prompts:** The sixth: one prompt for every shot you will film.
+- **Download the pack:** Press Download the Pre-Production Pack (PDF). It holds all six.
+
+**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
+
+#### Trainer demonstration: Six Things Leave Pre-Production. The Camera Waits for All Six.
+
+*Together they are your Pre-Production Pack. Somebody who has never met you could film from it.*
+
+Pre-production ends when six things exist: the story and its arc, the script, the shot list, the character set, the location set and one prompt for every shot. The character set holds one reference sheet for each person who appears more than once. The location set holds one empty picture of every place. The prompts tell the video tool what happens in each shot and which of those pictures to follow. Test the pack with one question: could somebody who has never met you film the episode from it? If a row is missing, finish it now. A missing decision costs one minute on Day 1 and a wasted clip on Day 2.
+
+- **Story and arc:** One logline, three characters, six episodes that each end on an open question.
+- **Script:** Episode 1 in 90 words or fewer, timed against five beats.
+- **Shot list:** Six to eight vertical shots. Each has a length, one person and one action.
+- **Character set:** One sheet for everybody who appears twice. The face never changes again.
+- **Location set:** One empty picture of every place. The room never changes again.
+- **A prompt for every shot:** Five parts, and the names of the pictures that go with it.
+
+**Tip:** Practical Exam Task 1 asks for this pack. You finish it in Lab 3.
+
+### Lab 3: The Pre-Production Pack: a Prompt, a Face and a Place for Every Shot
+
+**Time:** 45 minutes · LO2, LO3, LO4 · folder labs/lab-03-script-and-shot-list/ · slides 141 to 146
 
 *Sixty seconds, six to eight shots, one question left open.*
 
-**Goal:** Write Episode 1 as a timed beat sheet, a script of 90 words or fewer and a vertical shot list with a coverage decision for every shot.
+**Goal:** Finish pre-production: the Episode 1 script and shot list, a character set, a location set and one clear prompt for every shot.
 
-Episode 1 of The Kueh Heiress must hook in 3 seconds, turn by the half-way mark and cut on a cliffhanger. You will develop the timed beat sheet, the dialogue and a vertical shot list, and mark every shot as generate, imply or build in the editor, so that tomorrow's generation goes right the first time.
+Tomorrow you film. Tonight nothing may be undecided. You write Episode 1 with a hook in 3 seconds, a turn by the half-way mark and a cliffhanger, list its shots, then make the pictures that keep Mei Lin, the tin and the shop the same in every clip. You leave with a prompt for every shot and one file that holds it all.
 
-**Tools:** Muse (muse.ai, the Muse app or WhatsApp) (it can load the micro_drama_story and muse_storyboard skills) · a spreadsheet · LahLah Drama
+**Tools:** LahLah Drama for the script, shots, prompts and pack · Muse (muse.ai) to draft the script and draw the sheets (the muse_reference_sheets skill does the same steps) · a spreadsheet
 
-**Your call:** You cut the lines and decide what is generated and what is implied. The assistant drafts and counts.
+**Your call:** You cut the lines, choose what is filmed and approve every picture. The assistant drafts, counts and draws.
 
 **You will hand in**
 
-- outputs/beat-sheet.csv: Episode 1 in timed beats
-- outputs/script-ep1.txt: dialogue and voice-over, 90 words or fewer
-- outputs/shot-list.csv: 6 to 8 vertical shots with coverage decisions
-- Episode 1 loaded in LahLah Drama: outline, script, shots and storyboard, all PASS
-- outputs/storyboard.csv: the camera angle, move and frame for every shot
-- Practical Exam Task 2 screenshot: your shot list
+- outputs/beat-sheet.csv, script-ep1.txt and shot-list.csv: Episode 1 on paper
+- Character set: outputs/assets/MeiLinSheet.png (and Darren, if time allows) with the prop sheet TinSheet.png
+- Location set: outputs/assets/ShopNight.png
+- One five-part prompt in LahLah Drama for every shot marked generate
+- Practical Exam Task 1: a screenshot of the Pre-Production check, and the pack itself (outputs/pre-production-pack.pdf)
 
 **Before you start**
 
 - Lab 2 done: outputs/series-bible.csv exists (or use data/reference-series-bible.csv).
+- Time plan for 45 minutes: beats 4, script 5, shot list and check 8, load Episode 1 into LahLah Drama 4, character sheet 5, tin 3, empty shop 4, prompts 6, your own prompt 4, check and pack 2. Start the next picture while you judge the last one. Short of time? Use the sheets in labs/trainer-reference/.
 - Read data/tool-limits.txt: what AI video does well today and where it breaks.
+- Sign in to Muse (muse.ai, the Muse app or WhatsApp; 18 and over, check the sign-up screen). Start a side chat called Kueh Heiress and draw every sheet in it: tomorrow you film in the same chat. This lab uses 3 or 4 pictures of the free plan's weekly limit.
 
 **How the lab runs**
 
-*Figure 22: Lab 3 workflow (deck slide 126)*
+*Figure 30: Lab 3 workflow (deck slide 142)*
 
-1. **Beat sheet (AI):** Time the hook, turn and cliffhanger for a 60-second episode.
-2. **Script (you):** Dialogue and voice-over, then cut it by a third.
-3. **Shot list (AI):** One row per shot: framing, subject, action, sound.
-4. **Coverage (you):** Mark each shot generate, imply or editor.
-5. **Check it (you):** Run the shot check; fix what the tools cannot shoot.
+1. **Beats and script (AI):** Five beats in 60 seconds; 90 words or fewer.
+2. **Shot list (you):** One row per shot, checked, then loaded into LahLah Drama.
+3. **Character set (AI):** Mei Lin and the tin, each on one sheet.
+4. **Location set (AI):** The empty shop at night, once, for every shot.
+5. **Prompts and pack (you):** One prompt per shot; run the check; save the PDF.
 
 #### Step 1: Turn the Episode 1 arc row into a timed beat sheet
 
@@ -1820,62 +2091,99 @@ MY SHOT LIST:
 
 **You should see:** RESULT: SHOT LIST OK. Rewrite any failing shot yourself.
 
-**Screenshot:** Take the screenshot for Practical Exam Task 2 when this step is done. You will paste it into your Practical Exam paper.
-
-#### Step 5: Storyboard the shots: angle, move and the close-up
-
-**Prompt, paste into:** Muse (muse.ai, the Muse app or WhatsApp) (the muse_storyboard skill does this if installed)
-
-```
-Turn my shot list into a storyboard table with these columns: shot, camera_angle (eye level, low, high, top-down, over the shoulder, POV or insert), camera_move (push-in, pull-back reveal, whip pan, orbit, handheld or locked-off), frame_prompt (one sentence that describes the still frame, naming everyone in it and ending 'and nobody else'), line (the exact words spoken in that shot, or none), frame_file (leave empty).
-Rules: one camera move per shot; a low angle for whoever holds the power, a high angle for whoever is losing; the tension builds by cutting closer; the last shot holds on a face; keep my shot numbers and timings.
-
-MY SHOT LIST:
-[paste outputs/shot-list.csv]
-```
-
-**You should see:** One row per shot. Save it as outputs/storyboard.csv. Pictures take seconds and video takes minutes: ask Muse to draw each row as a Muse Image frame (four per message, the sheets attached), or sketch the frames on paper.
-
-#### Step 6: Load Episode 1 into LahLah Drama and see the storyboard
+#### Step 5: Load Episode 1 into LahLah Drama and see the storyboard
 
 In LahLah Drama open Scripts. In Outline press Import CSV and choose beat-sheet.csv. In Script press Import script.txt and choose script-ep1.txt. Open Shots, press Import CSV and choose shot-list.csv. Then open Storyboard and press Generate storyboard with the practice writer. It costs nothing and uses no AI account.
 
 **You should see:** PASS on Outline, Script and Shots, and one storyboard panel for every shot. Cover the captions and read the panels in order. Change any row that is unclear, in Shots, and build the board again.
 
-#### Lab 3 Challenge: Rescue Your Weakest Shot
+#### Step 6: Start the character set: one sheet for Mei Lin
 
-Find the row of your shot list your partner could not act out. Write your own prompt that turns it into one filmable shot.
+**Prompt, paste into:** Muse (muse.ai) · Muse Image, 16:9 (or the muse_reference_sheets skill)
+
+```
+Character reference sheet, landscape 16:9, three panels side by side on a plain mid-grey background. One fictional woman, 27, Singaporean Chinese, shoulder-length black hair tied in a low ponytail, pale blue office shirt with sleeves rolled to the elbow, dark trousers, flat black shoes, thin silver watch on the left wrist.
+Panel 1: full body from the FRONT, cropped at the neck, with NO head and no face visible.
+Panel 2: full body from the BACK, same outfit, the low ponytail visible.
+Panel 3: a close-up of her FACE, tired but determined, natural skin texture.
+Exactly one face on the whole sheet, in panel 3. Soft even studio light, photorealistic, 50mm lens look. No text, no logo, no watermark.
+```
+
+**You should see:** One sheet, three panels, one face. Save it as outputs/assets/MeiLinSheet.png and attach it to every shot she is in. If a face appears in panel 1, generate again with 'NO head' repeated. Add it to Mei Lin in LahLah Drama. Time left? Make a sheet for Darren the same way: he is in Shot 4.
+
+#### Step 7: Add the prop everybody looks at: the tin
+
+**Prompt, paste into:** Muse (muse.ai) · Muse Image, 16:9
+
+```
+Prop reference sheet, landscape 16:9, plain mid-grey background, six views of ONE dented vintage biscuit tin with faded floral print: 1 closed, front; 2 closed, three-quarter; 3 lid off, seen from above, five blank cream recipe cards standing in a row with ONE obvious empty slot where a sixth card is missing; 4 close-up of that single empty slot; 5 the tin's paper lining peeled back; 6 half a rectangular recipe card, torn cleanly, lying beside the tin. Same tin, same dents, same print in every view. Soft even light, photorealistic. No readable handwriting, no text, no logo.
+```
+
+**You should see:** Six views of the same tin, with ONE clear empty slot. Save it as outputs/assets/TinSheet.png. If it shows up twice, it gets a sheet. (Course test: 'a row of cards with one gap' lost the gap; 'five cards and ONE obvious empty slot' kept it.)
+
+#### Step 8: Make the location set: the empty shop at night
+
+**Prompt, paste into:** Muse (muse.ai) · Muse Image, 9:16
+
+```
+Empty interior of a small heritage kueh shop in a Singapore shophouse at night, vertical 9:16, seen in a three-quarter view from the doorway so the counter, the floor and the back shelves all show. Glass display counter on the left with bamboo steamer baskets, green-and-white mosaic floor tiles, wooden shelves with glass jars, one warm tungsten bulb above the counter, blue streetlight through the shutter slats. No people. Static camera at chest height, shallow depth of field. Photorealistic, muted warm palette with teal shadows. No readable signs, no text.
+```
+
+**You should see:** An empty room you could stand a character in. Save it as outputs/assets/ShopNight.png. People come from their own sheets; reuse this so the shop looks the same in every shot. Add it to the shop in LahLah Drama.
+
+#### Step 9: Write one clear prompt for every shot
+
+In LahLah Drama open Prompts and press Rebuild from the shot list. Every shot you film with AI has a card: the prompt, the pictures to attach in order, and the name for the clip. Read each card. A vague line is fixed where it comes from: ACTION and SUBJECT in Shots, the look words in Story and characters, LIGHTING with the place. Then press Rebuild from the shot list again. The card already says which picture is which: Image 1 is the person, Image 2 is the place. When a shot shows the tin, write one more line for it: Image 3 is the tin. Keep its shape, its dent and its label the same.
+
+**You should see:** One prompt for every shot marked generate, each with five parts and the pictures it needs. The other shots have a prompt for a still picture and the words to type over it. Read one aloud to your partner. If they ask a question, the answer belongs in the prompt.
+
+#### Step 10: Run the Pre-Production check and save your pack
+
+In LahLah Drama open the Pre-Production check. Fix every line that is not a pass. Then press Download the Pre-Production Pack (PDF) and copy the file into outputs/ as pre-production-pack.pdf.
+
+**You should see:** Story, script, shot list, character set, location set and prompts all pass, and the PDF opens. That screen is your Practical Exam Task 1 screenshot; the PDF is the file you upload.
+
+**Screenshot:** Take the screenshot for Practical Exam Task 1 when this step is done. You will paste it into your Practical Exam paper.
+
+#### Lab 3 Challenge: Rescue Your Weakest Shot, Then Write Its Prompt
+
+Find the row your partner could not act out. Rewrite it as one filmable shot, then write its five-part prompt yourself.
 
 **Fill in this frame.** The words are yours.
 
 ```
-ROLE: You are a storyboard artist for …
 WEAK ROW: '…'
-REWRITE IT AS ONE SHOT OF … SECONDS OR LESS
-RETURN: size and angle, who, one action, where they look, light, last frame
-ALSO: the shot before it and the shot after it
-RULES: no …, no …
+THE SHOT NOW: … seconds, who, one action, last frame
+
+REFERENCES: Image 1 is …, Image 2 is …
+SHOT TYPE: …, vertical 9:16
+SUBJECT: … (the look words from the sheet)
+ACTION: … (one verb)
+LIGHTING: … from …
+STYLE: …
+AVOID: …
 ```
 
 **Your prompt must have**
 
 - Your own weak row, quoted
 - One person and one action
-- Where the person looks
-- The shot before and the shot after
+- Which picture is which
+- All five parts, in your own words
 
-**Capture:** Your prompt beside the old row and the new row: outputs/my-capture-lab3.png.
+**Capture:** Your old row beside the new prompt: outputs/my-capture-lab3.png.
 
-**Upload:** Replace the row in your shot list and in LahLah Drama. Save the prompt as outputs/my-prompt-lab3.txt.
+**Upload:** Replace the row and the prompt in LahLah Drama, so that both are in your pack. Save the prompt as outputs/my-prompt-lab3.txt.
 
 #### Lab 3: Test It (self-check)
 
-- The beat sheet has a hook in 3 seconds or less, a turn near the middle and a cliffhanger at the end.
-- The script is 90 words or fewer and reads aloud inside the episode length.
-- Every shot has one character, one action and a coverage decision.
-- No readable text is left for the video model to generate.
+- The script is 90 words or fewer, with a hook in 3 seconds, a turn near the middle and a cliffhanger.
+- Every shot has one character, one action and a coverage decision; readable text is left for the editor.
+- The character sheet shows ONE face, and the empty shop shows nobody.
+- Every shot marked generate has a five-part prompt that names its pictures.
+- The Pre-Production check in LahLah Drama passes, and the PDF opens.
 
-**Checkpoint:** shot_check.py prints RESULT: SHOT LIST OK. Take the Practical Exam Task 2 screenshot of your shot list now.
+**Checkpoint:** Every line of the Pre-Production check passes. Take the Practical Exam Task 1 screenshot now and keep pre-production-pack.pdf.
 
 **If something goes wrong**
 
@@ -1886,10 +2194,13 @@ RULES: no …, no …
 | A shot needs a readable sale notice | Set coverage to editor: generate the hand holding a blank sheet, and type the words in LahLah Video. |
 | Total length is over 65 seconds | Merge two setup shots, or imply one with a sound effect over the next shot. |
 | LahLah Drama says a column is missing | Compare your first row with data/shot-list-template.csv. The nine column names must match exactly; ask your assistant to return the table with those names. |
+| A face appears on the headless body | Make the sheet again with 'NO head' repeated in Panel 1. Two faces on one sheet give you two different women. |
+| Somebody is standing in the empty shop | Add 'No people, no reflections of people' and make it again. A person in the room turns up in every shot. |
+| The check says a picture is missing | Open that shot. Either add the sheet to the character or the place, or change the shot to imply. |
 
-**Finished early?** Sketch a six-frame storyboard on paper: one 9:16 box per shot, stick figures allowed. Mark where the caption sits in each frame.
+**Finished early?** Sketch a six-frame storyboard on paper: one 9:16 box per shot, stick figures allowed. Mark where the caption sits in each frame. Or make a second location: the shop in the morning.
 
-### Reflect on Topic 3
+### Reflect on Topic 1C
 
 Swap shot lists. Mark any shot your partner cannot generate tomorrow.
 
@@ -1903,13 +2214,33 @@ Swap shot lists. Mark any shot your partner cannot generate tomorrow.
 - **A low-angle shot of Vivian tells the viewer that...:** Answer: Vivian holds the power in this scene. A camera below the eyes makes a character look powerful. A high angle does the opposite.
 - **Why storyboard with still pictures before making any video?:** Answer: A picture is cheap to fix and a video clip is not. Make your choices at the cheapest point: redrawing a frame takes seconds, regenerating a clip takes minutes and your usage limit.
 
-## Topic 4: Generating Assets with AI
+### Topic 1 Quiz: Pre-Production
+
+Topic 1 ends with a ten-question quiz. Sign in at https://lms-tms.tertiaryinfotech.com/, open this course, choose Lesson and open Topic 1. The quiz is the last item. Every answer comes with a reason. It is practice and does not count towards your assessment.
+
+## Topic 2: Production
+
+*Turn each prompt into a clip. Attach the character set and the location set, judge the result, change one thing.*
+
+*Figure 31: Topic 2, Production: software, outcome and parts (deck slide 150)*
+
+**Software:** Meta Muse (default), Higgsfield or ChatGPT.
+
+**You leave with:** One accepted clip for every shot, with a Prompt Log.
+
+**Day and time:** Day 2, 140 minutes. LO4.
+
+| Part | What it covers | Lab |
+|---|---|---|
+| Topic 2 · Production: Generating Assets with AI | Prompting for video: shot type, subject, action, lighting and style; Prompting for images, backplates and character consistency across shots; Generating voice, dialogue and sound with AI tools; Refining prompts until an asset matches the script; Rights, likeness and disclosure considerations for AI-generated content. | Lab 4: Film the shots (35 min) |
+
+## Topic 2 · Production: Generating Assets with AI
 
 **Learning outcome:** LO4: Create prompts to generate video, image and audio assets with AI tools, and refine them until each asset matches the script and the intended look.
 
-**Day and time:** Day 2, 140 minutes. Slides 133 to 168. Assessed in the Practical Exam.
+**Day and time:** Day 2, 140 minutes. Slides 151 to 180. Assessed in the Practical Exam.
 
-In this topic:
+In this part:
 
 - Prompting for video: shot type, subject, action, lighting and style
 - Prompting for images, backplates and character consistency across shots
@@ -1927,120 +2258,37 @@ Day 1 produced the plan: the format rules, the series bible, the Episode 1 scrip
 
 Day 1 recap: a Format Sheet, a series bible, a 47-word script and eight shots with coverage decisions. Four of those shots are generated today, with one character sheet, one backplate and three voices.
 
-#### A Video Prompt Has Five Parts. Write All Five, Every Time.
+#### From Pack to Clip in Five Moves
 
-*A vague prompt lets the model choose. Five named parts make the choices yours.*
+*Production is one short routine, repeated for every shot. Nothing is invented today: it was all decided yesterday.*
 
-A video prompt has five parts: shot type, subject, action, lighting and style. Write all five as labelled lines. Shot type covers framing, angle and camera movement. Subject names who or what, with identifying details. Action is one thing that happens. Lighting gives the source and colour. Style sets the look. Two optional lines help: audio, and a list of what to avoid.
+Production repeats five moves for every shot. Attach the character sheets of the people in the shot. Attach the empty room from the location set, and the prop sheet if a prop matters. Paste the prompt and say which picture is which: Image 1 is the woman, Image 2 is the shop, Image 3 is the tin. Judge the clip against its row in the shot list: face, place, action and light. If one thing is wrong, change one line and make it again. Then save the clip under its shot name and write one line in the Prompt Log.
 
-| Part | It answers | Shot 1 of The Kueh Heiress |
-|---|---|---|
-| SHOT TYPE | How close, what angle, does the camera move? | Extreme close-up, static camera, vertical 9:16 |
-| SUBJECT | Who or what, with the details that identify them | A woman's hands with a thin silver watch; a dented vintage biscuit tin |
-| ACTION | ONE thing that happens | The lid lifts to show the recipe cards with one empty gap |
-| LIGHTING | Where the light comes from and its colour | One warm tungsten bulb from above, deep teal shadows |
-| STYLE | The look, lens and mood | Photorealistic drama, shallow depth of field, 35mm film grain, slow and tense |
+1. **Attach the people:** The sheet of everybody in the shot, from the character set.
+2. **Attach the place:** The empty room from the location set. Then the prop, if there is one.
+3. **Paste the prompt:** One prompt, one shot, one clip. Say which picture is which.
+4. **Judge against the row:** Face, place, action, light. Change ONE thing if it is wrong.
+5. **Name it and log it:** ep01-shot-06.mp4, and one line in the Prompt Log.
 
-**Tip:** Add two more lines when they help: AUDIO (what we hear) and AVOID (readable text, extra people, camera shake).
+**Tip:** Attached nothing? Then the tool invents the face, the room and the tin, and each clip invents them again.
 
-#### Same Shot, Two Prompts
+#### Muse, Higgsfield or ChatGPT: Same Pack, Three Studios
 
-*Both ask for the opening shot. Only one tells the model what the script needs.*
+*Muse is the course default. The prompts, the character set and the location set work in all three.*
 
-Compare two prompts for the same shot. The vague prompt leaves framing, light, expression and even the number of people to the model. The five-part prompt fixes each of them, and it reads like a row of the shot list. That is the point of yesterday's planning: the shot list is the prompt, written early.
+Three tools can film the same pack. Meta Muse is the course default: it is free with a weekly limit and makes clips in which people move. Higgsfield also makes moving clips and lets you choose the video model, but every clip costs credits: four test clips at 480p took 87 credits. ChatGPT with GPT-6.3 Astra draws a still and moves it with code: the camera, the light and the dust move, but people do not act. Pick one and stay with it for an episode, because each tool has its own look. The figures come from the course tests on 28 November and 24 December 2026. Plans and prices change, so read the screen before you press the button.
 
-**Vague**
+|  | Meta Muse (default) | Higgsfield | ChatGPT (GPT-6.3 Astra) |
+|---|---|---|---|
+| What you get | Moving clips with people acting | Moving clips with people acting; you choose the model | A still, then a camera move made with code. People do not act |
+| What it costs | Free, with a weekly limit | Credits: four test clips at 480p took 87 | A paid plan that includes GPT-6.3 Astra; no extra credits in the test |
+| Clip length | 5 or 10 seconds in the test | 4, 7, 8 and 10 seconds in the test | Any length: the move is made to fit |
+| Voices | Text to speech; no Singapore accent found | Voices inside Higgsfield | You record them in LahLah Video |
+| Choose it when | You are learning, or want no bill | You need a certain model or a longer take | You want full control of a still frame |
 
-- 'A woman opens an old tin of recipes in a shop, cinematic.'
-- The model picks the framing: usually a wide shot
-- The model picks the light: usually daylight
-- She may smile; the tin may be new; a second person may appear
+**Tip:** This edition's labs use Meta Muse. The other two editions of this course are free on GitHub.
 
-**Five-part**
-
-- Extreme close-up: we see only hands and tin
-- The watch identifies her without a face
-- One action: the lid lifts, the gap shows
-- One bulb, teal shadows: the mood of the whole series
-
-**Tip:** A good prompt reads like a row of your shot list, because it is one.
-
-#### Good Practice for Prompts: Seven Habits
-
-*Each habit replaces a word the tool has to guess at with one it can draw.*
-
-Seven habits improve almost any prompt. Show a feeling through the body. Ask for one action. Give the light a source and a colour. Repeat the same fixed look words for each character. Say where the person looks. Name everyone in the frame, then add 'and nobody else'. End with a list of what to leave out. Words such as epic, stunning and cinematic describe what you hope for, and give the tool nothing to draw.
-
-| Habit | Instead of | Write |
-|---|---|---|
-| Show, do not label | She is sad | She presses her lips together and looks at the floor |
-| One action | She opens the tin, gasps and runs out | The lid lifts and her fingers stop |
-| Give the light a source | Cinematic lighting | One warm bulb from above right, teal light from the street |
-| Fix the look words | The same woman as before | Low ponytail, pale blue shirt, rolled sleeves, silver watch |
-| Say where to look | Looking around | Looks down at the tin, then to screen right |
-| Close the door | Mei Lin in the shop | Mei Lin, and nobody else |
-| Say what to leave out | (nothing) | AVOID: readable text, a second person, looking into the lens |
-
-**Tip:** Words like epic, stunning and cinematic describe your hope. Describe the picture.
-
-#### One Face Across Every Shot: the Character Sheet Method
-
-*Most AI micro dramas break here. Five habits hold a character together.*
-
-Character consistency is where most AI micro dramas break. Generate one character sheet with three panels: the body from the front with the head left out, the body from the back and a close-up of the face. Attach that image to every shot of the character. Repeat the same identity words in every prompt and never reword them. Generate one backplate of the location and reuse it. Then compare each new shot with the sheet before accepting it.
-
-1. **Generate one sheet:** Front without the head, back and a face close-up, one outfit, plain grey.
-2. **Attach it every time:** Use it as the reference or start image for every shot of that character.
-3. **Repeat four identity words:** Low ponytail, blue shirt, rolled sleeves, silver watch. Never reword them.
-4. **Lock the place too:** One backplate of the shop, reused, so the room does not change.
-5. **Compare side by side:** Put each new shot beside the sheet before you accept it.
-
-**Tip:** In the course test, Shot 6 with the three sheets attached kept her face, shirt, watch and the tin. Shot 1 without them drew a different tin.
-
-**Source:** Course test in Meta Muse (free plan, Singapore), 28 Nov 2026. Muse changes often; check the app on the day.
-
-#### The Character Sheet: Front Without the Head, Back, Face Close-Up
-
-*One image per character, on plain grey. The video model takes the outfit from the body and the face from one place only.*
-
-The screen shows two finished sheets in LahLah Drama: Rachel Seah and Marcus Thio, two characters of the sample series The Last Cup. Both were drawn with AI and both people are fictional. A character sheet is one image with three panels on a plain grey background: the full body from the front with the head left out, the full body from the back, and a close-up of the face. The front panel has no head on purpose: if the sheet showed two faces, the video model might copy one in one shot and the other in the next. Make the face first as its own picture, then combine it with the outfit. The three look words under each name, such as sleek high bun, emerald green blazer and gold hoop earrings, go into every prompt. For a second look, such as a flashback outfit or hair let down, edit the approved sheet and keep the face the same.
-
-*Figure 23: The Character Sheet: Front Without the Head, Back, Face Close-Up (deck slide 141)*
-
-- **Leave the head off the front:** If two panels show a face, the model may use one in one shot and the other in the next. One face reference, one face.
-- **Back view, same outfit:** Shots from behind and over the shoulder stay true to the clothes, the hair and the bun or ponytail.
-- **Face close-up on the right:** Made first as its own picture. In your lab: MeiLinFace first, then the outfit, and the two become MeiLinSheet.
-
-**Tip:** Plain grey background, not white or black. The three look words under each name go into every prompt. A flashback look is a second sheet: change the clothes, keep the face.
-
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Sample series The Last Cup, drawn with AI; every person is fictional. Screen captured 25 Dec 2026.
-
-#### Props and Places Get Sheets Too
-
-*If it shows up twice, it gets a sheet. Every sheet gets a name you reuse.*
-
-The screen shows the four places of The Last Cup in LahLah Drama: the office lobby, the boardroom, the coffee stall and the office pantry. Each one is empty and has its light written under it, so every shot in that room is lit the same way. Anything that appears in more than one shot gets its own reference picture. Locations are generated empty, because the people come from their own sheets. A three-quarter view shows more of the layout than a straight-on view, so the model guesses less when the camera angle changes. In your series, ShopNight is the counter, the mosaic floor and one bulb. A prop sheet shows the object from every angle and in every state it appears in, such as the tin closed, open and with the missing card. Small details, such as Mei Lin's silver watch or Vivian's jade bangle, get a separate close-up. Give each reference one name: MeiLinFace, MeiLinSheet, TinSheet, ShopNight. Name it when you attach it; in the prompt, say what it shows. Attach them in the same order every time: the location, then the people, then the props. Each sheet is a row in the Prompt Log, with its prompt and the version you accepted.
-
-*Figure 24: Props and Places Get Sheets Too (deck slide 142)*
-
-- **Places: empty, with their light:** No people; they come from their own sheets. Write the light under each place.
-- **Three-quarter view if you can:** The lobby shows more of its room than the straight-on boardroom, so the model guesses less.
-- **Props: every angle, every state:** TinSheet: closed, open, the gap in the cards, the torn half card. The silver watch gets a close-up.
-- **One name, one order, one log:** Attach the place, then people, then props. Log each sheet with its prompt.
-
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Sample series The Last Cup, drawn with AI; every person is fictional. Screen captured 25 Dec 2026.
-
-#### Images First: Sheets, Backplates and Stills
-
-*Stills are quick to generate and quick to fix. Get them right before you spend on video.*
-
-Generate images before video. A character sheet is a plain reference with three views. A backplate is the empty location with no people or readable signs. Story stills, such as an old photograph, can be animated in the editor with a slow push-in. Starting a video from an approved still gives you control of the first frame.
-
-- **Character sheet:** Front without the head, back, face close-up, even light, no text. It is a reference, not a poster.
-- **Backplate:** The empty location at the right time of day. No people, no readable signs, static camera height.
-- **Story stills:** A photograph, a prop, a detail. Animate them in the editor with a slow push-in under voice-over.
-
-**Tip:** Image first, then image-to-video: a still you approve becomes the first frame, so the clip starts where you want it.
+**Source:** Course tests: Higgsfield and ChatGPT (GPT-6.3 Astra, in Codex) 24 Dec 2026, Meta Muse (free plan, Singapore) 28 Nov 2026. Plans change: read the screen on the day.
 
 #### Discuss: Where Does AI Video Break the Illusion?
 
@@ -2057,58 +2305,20 @@ Discussion. Rank four common flaws by how much a viewer will forgive: a drifting
 
 **Tip:** Then decide: which flaw would you fix by regenerating, which by re-planning the shot, and which in the edit?
 
-#### Trainer demonstration: Your Shot List Is Already a Set of Prompts
+#### Trainer demonstration: Download One ZIP, Then Film in Muse
 
-*LahLah Drama turns every 'Film with AI' row into a five-part prompt, with the same look words every time.*
+*Every prompt, every face and every place leaves LahLah Drama in one file.*
 
-Demonstration. The Prompts page builds one five-part prompt for each shot you plan to film with AI. The size, action and place come from the shot list. The look words come from the character page, so they are identical in every prompt. Read each prompt before you use it. It is a draft made from your own plan, and you decide whether it says what you mean.
+Demonstration. In LahLah Drama open Film the shots, under 2 Production, and choose Meta Muse in step 2. Press Download everything for Muse and unzip the file. Inside are the prompts, one block per shot, the character set, the location set and the storyboard. Each block names its pictures in order, its length and the file name to save the clip under. Attach the pictures, Image 1 first, paste the prompt and ask for one clip. Look at it before you send the next. Muse's free plan has a weekly limit, so try one shot before you make them all.
 
-*Figure 25: Your Shot List Is Already a Set of Prompts (deck slide 145)*
+*Figure 32: Download One ZIP, Then Film in Muse (deck slide 158)*
 
-- **Open Prompts:** Press Rebuild from the shot list.
-- **Find the five parts:** Shot type, subject, action, lighting, style. Then audio and avoid.
-- **Look at the subject:** The fixed look words come from the character page. You cannot forget them.
-- **Read before you film:** The app writes a draft. You decide if it says what you mean.
+- **Open Film the shots:** It is under 2 Production. In step 2 choose Meta Muse.
+- **Press Download everything for Muse:** Unzip it. prompts-ep01.txt has one block per shot.
+- **Work down the blocks:** Attach the pictures in the order of the ATTACH line, paste the prompt, send.
+- **Save each clip by its name:** The name is in the block: ep01-shot-01.mp4.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
-
-#### Trainer demonstration: Prompt Demo: Rachel's First Shot, Written from Nothing
-
-*Your trainer writes one prompt by hand and films it. In Lab 4 you write one for your own episode.*
-
-Demonstration. The trainer writes the prompt for Rachel's first shot from the shot list row, one labelled line at a time, and films it. In Muse, attach the character sheet and the empty lobby, paste the prompt and ask for one clip. Her line is made separately as a voice file and laid in during the edit, because Muse Video does not voice lines reliably.
-
-```
-Attach the two pictures first: the character sheet, then the empty lobby.
-REFERENCES: Image 1 is the woman, Image 2 is the lobby.
-SHOT TYPE: medium close-up, slow push-in, vertical 9:16, face in the upper third.
-SUBJECT: the same woman as Image 1: sleek high bun, emerald green blazer, gold hoop earrings. Her left sleeve is stained with coffee.
-ACTION: she pulls the stained sleeve away and looks down at someone below the frame.
-LIGHTING: soft morning daylight from tall windows on the left, warm ceiling glow.
-STYLE: photorealistic drama, natural skin, shallow depth of field, muted warm colours, restrained acting.
-CAST: Rachel, and nobody else.
-AUDIO: quiet lobby, a cup rolling on stone, no music, no speech.
-AVOID: readable text, logos, distorted hands, camera shake, looking into the lens.
-```
-
-- **Read it as a camera:** Every line is something you could point at.
-- **The strongest line:** 'Looks down at someone below the frame': we feel the other person without filming them.
-- **Before you send:** Attach both pictures. Ask Muse for one clip, not a batch.
-
-#### Trainer demonstration: Save One ZIP, Then Film in Muse
-
-*Everything Muse needs leaves LahLah Drama in one file. No copying from six pages.*
-
-Demonstration. Press Export in LahLah Drama and stay on Meta Muse. Save the Muse ZIP, unzip it and open START-HERE. The file prompts.txt lists one prompt for each clip, with the pictures to attach and the file name to save it under. Send one clip at a time, look at it, then send the next. Muse's free plan has a weekly limit, so try one shot before you make them all.
-
-*Figure 26: Save One ZIP, Then Film in Muse (deck slide 147)*
-
-- **Press Export, stay on Meta Muse:** Step 2 is called Film the shots.
-- **Press Save the Muse ZIP:** It lands in Downloads. Unzip it and open START-HERE.
-- **Work down prompts.txt:** For each clip, attach the pictures it names, paste the prompt, send.
-- **Save each clip by its name:** The name is at the top of each prompt: ep01-shot-01.mp4.
-
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Trainer demonstration: Shot 1, Version 1: the Prompt the Trainer Starts With
 
@@ -2150,7 +2360,7 @@ Demonstration, continued, with the real Prompt Log from the course test in Meta 
 
 Demonstration. Three frames from the course test in Muse. Shot 1 had the tin sheet attached and shows the right tin with one clear gap. Shot 4 was made with no character sheet for Darren: the shirt, the lanyard and the folder follow the prompt, but Muse chose a man who does not match the character in the bible. Shot 6 had all three sheets and kept Mei Lin and the shop the same. Anyone who appears twice needs a sheet. The notice in Darren's hand is blank on purpose, because readable words are typed in the editor.
 
-*Figure 27: With a Sheet and Without: Three Clips from the Course Test (deck slide 150)*
+*Figure 33: With a Sheet and Without: Three Clips from the Course Test (deck slide 161)*
 
 1. **Shot 1 · version 3:** Tin sheet attached. The right tin, one clear gap, no lettering.
 2. **Shot 4 · no sheet for him:** Right clothes and folder, wrong man. This is not our Darren.
@@ -2166,14 +2376,14 @@ Demonstration. Three frames from the course test in Muse. Shot 1 had the tin she
 
 Demonstration. Under each prompt is a control to change one part. Choose the part, rewrite the line and save. The app keeps every version with the part that changed, which gives you the Prompt Log the Practical Exam asks for. The look words cannot be edited here by accident. If a character's look must change, change it on the character page so that every shot follows.
 
-*Figure 28: Change ONE Part, and the App Keeps the History (deck slide 151)*
+*Figure 34: Change ONE Part, and the App Keeps the History (deck slide 162)*
 
-- **Choose the part:** The menu under the prompt: action, lighting, and so on.
-- **Rewrite only that line:** The look words stay locked.
-- **Press Save this one change:** The app adds a version. Your Prompt Log builds itself.
+- **Add the first clip:** The change box opens under a prompt once a clip is in.
+- **Choose one part, rewrite it:** Action, lighting, and so on. The look words stay locked.
+- **Press Save this one change:** Your Prompt Log builds itself.
 - **Film it again and compare:** Keep the better one and write down why.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Voice, Dialogue and Sound: Generate What the Ear Expects
 
@@ -2198,7 +2408,7 @@ The five-part prompt (shot type, subject, action, lighting, style) stays the cor
 
 | Add | What it does | Example for Episode 1 |
 |---|---|---|
-| REFERENCES | Numbers the attached sheets, by content | Image 1 is the shop, Image 2 the woman, Image 3 the tin |
+| REFERENCES | Numbers the attached sheets, by content | Image 1 is the woman, Image 2 the shop, Image 3 the tin |
 | CAST | Names everyone, then closes the door | Mei Lin, and nobody else |
 | CAMERA | One move, one lens | Slow push-in, 50mm, ends on her eyes |
 | AUDIO | Sound only, never speech | Room tone, a distant motorbike, no music, no speech |
@@ -2213,7 +2423,7 @@ The five-part prompt (shot type, subject, action, lighting, style) stays the cor
 
 Meta Muse runs the whole asset stage in one chat. In the course test it made the character sheet, the tin sheet and the empty shop in under a minute with Muse Image, and reviewed each one against the brief, catching the watch on the wrong wrist and the missing gap in the tin. Shot 6, made with Muse Video and all three sheets attached, kept Mei Lin's face, shirt and watch, the tin and the shop. Shot 1, made without references, drew a different tin and older hands. Keep one side chat per show so every sheet can be attached by name, and change one line per version.
 
-*Figure 29: Muse Plans, Draws and Shoots in One Chat (deck slide 154)*
+*Figure 35: Muse Plans, Draws and Shoots in One Chat (deck slide 165)*
 
 - **One side chat per show:** Name it Kueh Heiress. Every sheet stays in the chat, so you attach it by name later.
 - **Ask for its own check:** 'Tell me whether each one matches the brief.' Muse caught the watch on the wrong wrist.
@@ -2289,7 +2499,7 @@ DISCLOSURE ROW: All video, images and voices in Episode 1 are AI-generated. AI l
 
 A real failure from the course test. Shot 1 version 2 fixed what it was asked to fix: the tin from TinSheet, young hands with unpainted nails, blank cards and one empty slot. But the prompt named the reference as 'Image 1 = TinSheet v2', and Muse Video printed the word TinSheet on the side of the tin. Attach references by name in your message to Muse, describe them by what they show inside the prompt, and add 'no lettering or labels on any object' to the AVOID line. The camera also ignored 'static, from directly above' and pushed in from a wide view, which is the next single change to log.
 
-*Figure 30: Name the Reference, Get the Name on Screen (deck slide 159)*
+*Figure 36: Name the Reference, Get the Name on Screen (deck slide 170)*
 
 - **What went right:** The fix worked: TinSheet attached, unpainted nails, blank cards. The gap is clear.
 - **What went wrong:** The prompt said 'Image 1 = TinSheet v2'. Muse Video lettered the label onto the prop.
@@ -2300,26 +2510,26 @@ A real failure from the course test. Shot 1 version 2 fixed what it was asked to
 
 *ep01-shot-02.mp4 means Episode 1, Shot 2. The app reads the name and puts the clip in its place.*
 
-Demonstration. File names join the three tools together. Name each clip by its episode and shot, such as ep01-shot-02.mp4. In LahLah Drama press Export, go to step 3 and choose all the clips together. The app matches each name to its shot, and you can correct any match from the menu. Say which tool made them, because that goes into the AI disclosure note.
+Demonstration. File names join the three tools together. Name each clip by its episode and shot, such as ep01-shot-02.mp4. In LahLah Drama open Film the shots, go to step 3 and choose all the clips together. The app matches each name to its shot, and you can correct any match from the menu. Say which tool made them, because that goes into the AI disclosure note.
 
-*Figure 31: Give Each Clip Its Shot Name and Add Them All at Once (deck slide 160)*
+*Figure 37: Give Each Clip Its Shot Name and Add Them All at Once (deck slide 171)*
 
 - **Rename as you download:** ep01-shot-01.mp4, ep01-shot-02.mp4 and so on.
-- **Open Export, step 3, Choose clips:** Pick them all together. Each one finds its shot.
+- **Film the shots, step 3, Choose clips:** Pick them all together. Each one finds its shot.
 - **Say what made them:** Made with: Meta Muse. It goes into the AI label note.
 - **Press Add clips:** '4 of 4 clips are in' means you are ready to edit.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
-### Lab 4: Generate the Assets: One Face, Every Shot, Three Voices
+### Lab 4: Film the Shots: One Prompt, One Clip, One Change
 
-**Time:** 35 minutes · LO4 · folder labs/lab-04-generate-assets/ · slides 161 to 166
+**Time:** 35 minutes · LO4 · folder labs/lab-04-generate-assets/ · slides 172 to 177
 
-*The first result is never the shot. The third prompt usually is.*
+*The first result is never the shot. The third one usually is.*
 
-**Goal:** Generate the Episode 1 assets from five-part prompts, keep one character consistent across shots and log each refinement.
+**Goal:** Turn the Pre-Production Pack into clips: attach the character set and the location set, film each shot from its prompt and log every change.
 
-Your shot list is locked. Now create the prompts that generate Episode 1: a character sheet that keeps Mei Lin's face the same in every shot, a backplate of the shop, the video shots and the voice lines. You log every prompt and what you changed, until each asset matches the script.
+Your Pre-Production Pack is locked. Today Muse films it. You attach the character set and the location set, paste one prompt per shot, judge each clip against its row, change one thing and log it. Then you make the voice lines.
 
 **Tools:** LahLah Drama for the prompts · Muse (muse.ai): Muse Image for the sheets, Muse Video for the shots, Muse voices for the lines (the muse_reference_sheets, muse_video and muse_voice skills do the same steps) · a spreadsheet for the Prompt Log
 
@@ -2327,70 +2537,35 @@ Your shot list is locked. Now create the prompts that generate Episode 1: a char
 
 **You will hand in**
 
-- outputs/assets/: one character sheet, one prop sheet, one backplate, 3 or more video shots, 2 or more voice lines
-- outputs/prompt-log.csv: every prompt, its result and what you changed
-- The disclosure row filled in for the episode
-- Practical Exam Task 3: a screenshot of your own prompt and Prompt Log beside the clip it made, and the clip itself (MP4)
+- outputs/assets/: 3 or more video shots and 2 or more voice lines, each saved under its shot name
+- outputs/prompt-log.csv: every prompt, its result and what you changed, with the disclosure row filled in
+- Practical Exam Task 2: a screenshot of your own prompt and Prompt Log beside the clip it made, and the clip itself (MP4)
 
 **Before you start**
 
-- Lab 3 done: outputs/shot-list.csv exists (or use data/reference-shot-list.csv).
-- Time plan for 35 minutes: prompts from LahLah Drama 2, sheets and the empty shop 8, Shot 1, one change and its clip 7, one character shot 5, your own prompt 7, voice 3, clips into LahLah Drama 3. Start the next picture or clip while you judge the last one. Short of time? Use the trainer's sheets from labs/trainer-reference/ and start at Shot 1.
-- Sign in to Muse (muse.ai, the Muse app or WhatsApp; 18 and over, check the sign-up screen). Start a side chat called Kueh Heiress and do every step of this lab in it, so Muse can reuse your sheets. The free plan has a weekly usage limit: this lab uses about 4 pictures, 3 to 6 clips and 3 voice lines.
+- Lab 3 done: your prompts, MeiLinSheet, TinSheet and ShopNight (or use data/reference-shot-list.csv and the trainer's sheets in labs/trainer-reference/).
+- Time plan for 35 minutes: pack out of LahLah Drama 2, Shot 1 with one change 9, one character shot 6, your own prompt and its two clips 10, voice 4, clips into LahLah Drama 4. Start the next clip while you judge the last one. Out of clips? Use the trainer's test clips in labs/trainer-reference/.
+- Open your Muse side chat Kueh Heiress, the one that holds your sheets. The free plan has a weekly usage limit: this lab uses about 3 to 6 clips and 3 voice lines.
 - Read data/disclosure-checklist.txt (1 minute).
 - Optional: attach each zip from this folder's skills/ subfolder in Muse and type: Install this as a custom skill in ~/workspace/custom-skills/ and confirm it loads.
 
 **How the lab runs**
 
-*Figure 32: Lab 4 workflow (deck slide 162)*
+*Figure 38: Lab 4 workflow (deck slide 173)*
 
-1. **Prompts from the app (AI):** LahLah Drama writes a five-part draft for every shot.
-2. **Sheets and shop (AI):** Make Mei Lin, the tin and the empty shop once; reuse them in every shot.
+1. **Open the pack (you):** Prompts, character set and location set, out of LahLah Drama together.
+2. **Attach the sets (you):** The people, the place and the prop go in before the words.
 3. **Video shots (AI):** Image-to-video, 9:16, one action per shot.
 4. **Judge and refine (you):** Compare with the shot list; change one thing; log it.
 5. **Voice, then collect (you):** One voice per character; clips named and added to LahLah Drama.
 
-#### Step 1: Get your prompts out of LahLah Drama
+#### Step 1: Take the pack out of LahLah Drama
 
-In LahLah Drama open Prompts and press Rebuild from the shot list. Read the draft for each shot. Then press Export, stay on Meta Muse, press Save the Muse ZIP and unzip it. START-HERE.txt says what to do and prompts.txt holds one prompt per clip with its file name. The prompts say which pictures are still missing: you make those next.
+In LahLah Drama open Film the shots, under 2 Production. Stay on Meta Muse, press Download everything for Muse and unzip the file. START-HERE.txt says what to do, prompts-ep01.txt holds one prompt per clip with its file name, and the pictures sit in character-set and location-set. Put TinSheet in the same folder.
 
-**You should see:** A folder with START-HERE.txt and prompts.txt, and one prompt for every shot marked 'generate'. Compare the Shot 1 prompt with the one in the step below: which lines are the same?
+**You should see:** One folder with every prompt, the character set and the location set. No prompt says a picture is missing. If one does, go back to that shot before you film it.
 
-#### Step 2: Generate the character sheet for your lead
-
-**Prompt, paste into:** Muse (muse.ai) · Muse Image, 16:9 (or the muse_reference_sheets skill)
-
-```
-Character reference sheet, landscape 16:9, three panels side by side on a plain mid-grey background. One fictional woman, 27, Singaporean Chinese, shoulder-length black hair tied in a low ponytail, pale blue office shirt with sleeves rolled to the elbow, dark trousers, flat black shoes, thin silver watch on the left wrist.
-Panel 1: full body from the FRONT, cropped at the neck, with NO head and no face visible.
-Panel 2: full body from the BACK, same outfit, the low ponytail visible.
-Panel 3: a close-up of her FACE, tired but determined, natural skin texture.
-Exactly one face on the whole sheet, in panel 3. Soft even studio light, photorealistic, 50mm lens look. No text, no logo, no watermark.
-```
-
-**You should see:** One sheet, three panels, one face. Save it as outputs/assets/MeiLinSheet.png and attach it to every shot she is in. If a face appears in panel 1, generate again with 'NO head' repeated.
-
-#### Step 3: Generate the prop sheet for the tin
-
-**Prompt, paste into:** Muse (muse.ai) · Muse Image, 16:9
-
-```
-Prop reference sheet, landscape 16:9, plain mid-grey background, six views of ONE dented vintage biscuit tin with faded floral print: 1 closed, front; 2 closed, three-quarter; 3 lid off, seen from above, five blank cream recipe cards standing in a row with ONE obvious empty slot where a sixth card is missing; 4 close-up of that single empty slot; 5 the tin's paper lining peeled back; 6 half a rectangular recipe card, torn cleanly, lying beside the tin. Same tin, same dents, same print in every view. Soft even light, photorealistic. No readable handwriting, no text, no logo.
-```
-
-**You should see:** Six views of the same tin, with ONE clear empty slot. Save it as outputs/assets/TinSheet.png. If it shows up twice, it gets a sheet. (Course test: 'a row of cards with one gap' lost the gap; 'five cards and ONE obvious empty slot' kept it.)
-
-#### Step 4: Generate the shop backplate
-
-**Prompt, paste into:** Muse (muse.ai) · Muse Image, 9:16
-
-```
-Empty interior of a small heritage kueh shop in a Singapore shophouse at night, vertical 9:16, seen in a three-quarter view from the doorway so the counter, the floor and the back shelves all show. Glass display counter on the left with bamboo steamer baskets, green-and-white mosaic floor tiles, wooden shelves with glass jars, one warm tungsten bulb above the counter, blue streetlight through the shutter slats. No people. Static camera at chest height, shallow depth of field. Photorealistic, muted warm palette with teal shadows. No readable signs, no text.
-```
-
-**You should see:** An empty room you could stand a character in. Save it as outputs/assets/ShopNight.png. People come from their own sheets; reuse this so the shop looks the same in every shot.
-
-#### Step 5: Generate Shot 1, the hook
+#### Step 2: Generate Shot 1, the hook
 
 **Prompt, paste into:** Muse (muse.ai) · Muse Video, vertical 9:16 (no aspect setting: the course test gave 720x1280 files; Muse picks 5 or 10 seconds)
 
@@ -2406,7 +2581,7 @@ AVOID: readable handwriting, extra fingers, camera shake, text on screen.
 
 **You should see:** A 5 or 10-second clip you will trim to 3 seconds. Log the prompt as version 1 in outputs/prompt-log.csv with what matched and what did not. In the course test, version 1 drew a different tin and older hands: nothing was attached.
 
-#### Step 6: Refine: change ONE thing and log it
+#### Step 3: Refine: change ONE thing and log it
 
 Compare the result with your shot list row: framing, subject, action, light, length. Write the mismatch in the log, change ONE line of the prompt, generate again. Stop when the shot matches the script or after three versions; then decide to accept, re-plan the shot, or build it in the editor.
 
@@ -2425,26 +2600,26 @@ ACTION: the lid lifts; blank cream cards stand in a row with one empty slot.
 
 **You should see:** Two or three logged versions of Shot 1, each with one change and its effect. The accepted version is marked 'yes' in the log.
 
-#### Step 7: Generate the character shots with the reference image
+#### Step 4: Generate the character shots with the reference image
 
-**Prompt, paste into:** Muse (muse.ai) · Muse Video (first line: attach ShopNight, MeiLinSheet and TinSheet from this chat as Images 1, 2 and 3)
+**Prompt, paste into:** Muse (muse.ai) · Muse Video (first line: attach MeiLinSheet, ShopNight and TinSheet from this chat as Images 1, 2 and 3)
 
 ```
-Attach ShopNight, MeiLinSheet and TinSheet from this chat as Images 1, 2 and 3, then generate this clip:
-REFERENCES: Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin.
+Attach MeiLinSheet, ShopNight and TinSheet from this chat as Images 1, 2 and 3, then generate this clip:
+REFERENCES: Image 1 is the woman, Image 2 is the empty shop, Image 3 is the tin.
 SHOT TYPE: close-up, slow push-in, vertical 9:16, face in the upper third of the frame.
-SUBJECT: the same woman as Image 2: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.
+SUBJECT: the same woman as Image 1: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.
 ACTION: she looks down at the tin from Image 3, then up towards the door, breathing out once.
-LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 1.
+LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 2.
 STYLE: photorealistic drama, shallow depth of field, 35mm film grain, the same film look as every shot.
 CAST: Mei Lin, and nobody else.
 AUDIO: quiet room tone, a distant motorbike, no music, no speech.
 AVOID: a second person, a change of outfit or hairstyle, lettering or labels on any object, text on screen, looking into the lens.
 ```
 
-**You should see:** The same face, hair, shirt and watch as the character sheet: in the course test this prompt kept all four and the tin. Her line comes from the next step, not from the clip. Generate your remaining 'generate' shots the same way, one action each, and log them. With the muse_video skill installed, Muse writes these prompts from your shot list and waits for your yes before making any clip.
+**You should see:** The same face, hair, shirt and watch as the character sheet: in the course test these three pictures kept all four and the tin. Her line comes from the next step, not from the clip. Generate your remaining 'generate' shots the same way, one action each, and log them. With the muse_video skill installed, Muse writes these prompts from your shot list and waits for your yes before making any clip.
 
-#### Step 8: Generate the voice lines
+#### Step 5: Generate the voice lines
 
 **Prompt, paste into:** Muse (muse.ai) · Muse voices (text to speech; or the muse_voice skill)
 
@@ -2457,15 +2632,15 @@ Darren (30, polite, uncomfortable, quick): "Thirty days, Mei Lin. After that, th
 
 **You should see:** Three MP3s, saved in outputs/assets/. Write each voice ID and speed in your show notes and reuse them every episode (course test: Paloma 115, Myrtle 80, Twenty 110). No voice in the catalogue has a Singapore accent: pace and pauses carry the character. Fill in the disclosure row of the Prompt Log.
 
-#### Step 9: Put the clips back into LahLah Drama
+#### Step 6: Put the clips back into LahLah Drama
 
-Name each clip by its episode and shot: ep01-shot-01.mp4, ep01-shot-06.mp4 and so on. In LahLah Drama press Export, go to step 3, Add the finished clips, and press Choose clips. Select them all together. Set Made with to Meta Muse and press Add clips.
+Name each clip by its episode and shot: ep01-shot-01.mp4, ep01-shot-06.mp4 and so on. In LahLah Drama open Film the shots, go to step 3, Add the finished clips, and press Choose clips. Select them all together. Set Made with to Meta Muse and press Add clips.
 
 **You should see:** The line reads '4 of 4 clips are in', or your own number. A shot without a clip keeps its storyboard picture, so you can still edit the whole episode in Lab 5.
 
 #### Lab 4 Challenge: Write the Prompt, Make the Clip
 
-Pick a 'generate' shot nobody has written for you (Shot 2 or Shot 4). Write the whole prompt yourself, make the clip, change one part, make it again.
+Pick a 'generate' shot nobody has written for you (Shot 2 or Shot 4). Write the whole prompt yourself, attach its pictures, make the clip, change one part, make it again.
 
 **Fill in this frame.** The words are yours.
 
@@ -2488,7 +2663,7 @@ AVOID: …
 - One action, and who is in frame
 - Two versions with ONE change logged
 
-**Capture:** One screenshot: your prompt and Prompt Log beside the clip it made. This is your Practical Exam Task 3 evidence.
+**Capture:** One screenshot: your prompt and Prompt Log beside the clip it made. This is your Practical Exam Task 2 evidence.
 
 **Upload:** Keep the clip as ep01-shot-NN.mp4. You upload it to the LMS with your Practical Exam.
 
@@ -2502,7 +2677,7 @@ AVOID: …
 
 **Optional check:** python3 scripts/prompt_log_check.py outputs/prompt-log.csv
 
-**Checkpoint:** prompt_log_check.py prints RESULT: PROMPT LOG OK, and your own prompt has made a clip that matches its row. Take the Practical Exam Task 3 screenshot now and keep the MP4.
+**Checkpoint:** prompt_log_check.py prints RESULT: PROMPT LOG OK, and your own prompt has made a clip that matches its row. Take the Practical Exam Task 2 screenshot now and keep the MP4.
 
 **If something goes wrong**
 
@@ -2517,7 +2692,7 @@ AVOID: …
 
 **Finished early?** Generate the same shot in a second style (for example, anime or soft watercolour). Which style hides AI flaws better, and which fits Ondeh Days?
 
-### Reflect on Topic 4
+### Reflect on Topic 2
 
 Show the class one failed first attempt and the single change that fixed it.
 
@@ -2531,13 +2706,34 @@ Show the class one failed first attempt and the single change that fixed it.
 - **The tin appears in four shots: closed, open, with a gap, and with a torn card. What do you make?:** Answer: One prop sheet that shows every angle and every state. If it shows up twice, it gets a sheet, with every state it is seen in.
 - **When may Muse generate the clips?:** Answer: After you have checked the storyboard and approved the clip list. Two stops: check the storyboard while a fix takes seconds, then approve the clip list. No clip is made before both.
 
-## Topic 5: Immersive Editing for Vertical Episodes
+### Topic 2 Quiz: Production
+
+Topic 2 ends with a ten-question quiz. Sign in at https://lms-tms.tertiaryinfotech.com/, open this course, choose Lesson and open Topic 2. The quiz is the last item. Every answer comes with a reason. It is practice and does not count towards your assessment.
+
+## Topic 3: Post-Production
+
+*Stitch the shots, cut to the beat, check the quality, then publish and read the numbers.*
+
+*Figure 39: Topic 3, Post-Production: software, outcome and parts (deck slide 181)*
+
+**Software:** LahLah Video.
+
+**You leave with:** A finished episode that passes the quality check, ready to publish, and three changes for the next one.
+
+**Day and time:** Day 2, 280 minutes. LO5, LO6.
+
+| Part | What it covers | Lab |
+|---|---|---|
+| Topic 3A · Post-Production: Immersive Editing for Vertical Episodes | Assembly editing: building the episode from generated assets; Pace, rhythm and cutting to sustain retention; Continuity across shots generated separately; Sound design, music and dialogue mixing; Colour, effects and titling for a coherent vertical look. | Lab 5: Edit and quality check (35 min) |
+| Topic 3B · Post-Production: Publishing and Performance Analysis | Export settings and platform delivery requirements; Titles, thumbnails, captions and hooks; Retention curves, completion rate and engagement metrics; Reading where an audience dropped off and why; Determining what to change in the next episode or series. | Lab 6: Publish and analyse (30 min) |
+
+## Topic 3A · Post-Production: Immersive Editing for Vertical Episodes
 
 **Learning outcome:** LO5: Apply immersive video editing techniques to assemble footage, sound and effects into coherent vertical episodes with controlled pace and continuity.
 
-**Day and time:** Day 2, 140 minutes. Slides 169 to 197. Assessed in the Practical Exam.
+**Day and time:** Day 2, 140 minutes. Slides 182 to 213. Assessed in the Practical Exam.
 
-In this topic:
+In this part:
 
 - Assembly editing: building the episode from generated assets
 - Pace, rhythm and cutting to sustain retention
@@ -2575,7 +2771,7 @@ Assemble an episode in five passes. First a rough cut with every shot in order. 
 
 Pace is the rhythm of shot lengths. Open with a short hook and follow it with a longer shot. Vary neighbouring shots so the episode never feels like a slideshow. Give the longest shots to moments that carry meaning, and close with a short shot. As working limits, keep every shot under ten seconds and the average under eight.
 
-*Figure 33: Pace: Shot Lengths Are a Rhythm, Not an Average (deck slide 174)*
+*Figure 40: Pace: Shot Lengths Are a Rhythm, Not an Average (deck slide 187)*
 
 | Beat or shot | From | To |
 |---|---|---|
@@ -2635,14 +2831,14 @@ Discussion. Compare two cuts of the same shots. Cut A lets every clip play out a
 
 Demonstration. When the clips are in, press Open episode 1 in LahLah Video. The episode opens as a project: every shot in order at its planned length, captions from the script, and the end card as text. A shot with no clip yet shows its storyboard picture, so you can check the timing early. LahLah Video must be open, with Allow API control switched on under Settings, API. If the two apps cannot connect, open the lahlah-edit.json file from the export folder with File, Open edit.
 
-*Figure 34: One Button from LahLah Drama to LahLah Video (deck slide 177)*
+*Figure 41: One Button from LahLah Drama to LahLah Video (deck slide 190)*
 
 - **Open LahLah Video first:** Settings, then API, and switch on Allow API control. You do this once.
-- **In LahLah Drama press Export:** Step 3 should say all your clips are in.
-- **Press Open episode 1 in LahLah Video:** It is in the app's step 4. The project opens on the timeline at its planned length.
+- **In LahLah Drama open Edit and publish:** It is under 3 Post-Production. Step 1 counts your clips.
+- **Press Open episode 1 in LahLah Video:** The project opens on the timeline at its planned length.
 - **No connection?:** In LahLah Video: File, Open edit… and choose lahlah-edit.json from the export folder.
 
-**Source:** LahLah Drama, a free course app by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Drama 0.2, a free course app by Tertiary Infotech Academy. The stories are samples; every person is fictional and drawn with AI. Screen captured 25 Dec 2026.
 
 #### Trainer demonstration: LahLah Video: Your Rough Cut Is Already There
 
@@ -2650,7 +2846,7 @@ Demonstration. When the clips are in, press Open episode 1 in LahLah Video. The 
 
 Demonstration. LahLah Video opens the episode as a rough cut. Play it once without stopping and note where your attention slips. Then trim on the main track by dragging clip edges, or press S to split at the playhead. The tracks above hold text and captions; the tracks below hold music, voice-over and effects. Click any clip to change its speed, colour, zoom or volume in the panel on the right.
 
-*Figure 35: LahLah Video: Your Rough Cut Is Already There (deck slide 178)*
+*Figure 42: LahLah Video: Your Rough Cut Is Already There (deck slide 191)*
 
 - **Play it once and do not touch it:** Note every second where you want to look away.
 - **Trim on the main track:** Drag the edge of a clip, or press S to split.
@@ -2658,6 +2854,21 @@ Demonstration. LahLah Video opens the episode as a rough cut. Play it once witho
 - **Click a clip to change it:** Speed, colour, zoom and volume are in the panel on the right.
 
 **Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+
+#### Trainer demonstration: Stitch the Shots: File Names Put Them in Order
+
+*Eight files, eight names, one timeline. ep01-shot-01 goes first because its name says so.*
+
+Demonstration. When clips carry their shot names, LahLah Video puts them on the timeline in the order of the shot list. A missing number shows you a missing shot. Play the rough cut once without changing anything, and write down the first second that bores you: start cutting there.
+
+*Figure 43: Stitch the Shots: File Names Put Them in Order (deck slide 192)*
+
+- **Import every clip at once:** Then press Add all to the timeline.
+- **Let the names sort them:** ep01-shot-01, 02, 03: the order of your shot list.
+- **Look for the hole:** A missing number is a shot you have not filmed.
+- **Play it once:** Do not touch anything. Find the first second that bores you.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
 
 #### Trainer demonstration: The Trainer's Edit Decision List for Episode 1
 
@@ -2695,7 +2906,7 @@ Three routes lead to the same episode. The course route is LahLah Video, the fre
 
 In the course test Muse assembled a rough cut from one message: Shot 1 trimmed to three seconds, Shot 6 with its own sound replaced by Mei Lin's voice file, a caption inside the safe zone, a one-second freeze and a black end card, exported at 1080 by 1920. It reported the loudness honestly at -15.8 LUFS instead of the -14 asked for, and said pushing further would clip the peaks. Muse checks frames and measures sound but cannot watch or listen, so you watch the result and ask for one fix at a time.
 
-*Figure 36: Muse Cut the Rough Cut on Its Own Computer (deck slide 181)*
+*Figure 44: Muse Cut the Rough Cut on Its Own Computer (deck slide 195)*
 
 - **Give it the decision list:** Which clip, in and out points, where each voice file starts, the caption and the ending.
 - **Read its report:** 1080x1920, 24 fps, 10 s. Loudness -15.8 LUFS: it said so rather than claim -14.
@@ -2722,7 +2933,7 @@ Shots generated separately do not match on their own. Fix colour and light by pa
 
 The screen shows LahLah Video with Audio open on the left and the Mixer on the right. Record voice-over and Import sound effect put sound on the Voice-over and SFX track; Add music fills the Music track. The Mixer has one fader for each track, and Lower music under voice-over is already ticked. Mix sound in four layers, in order of importance. Dialogue and voice-over first, peaking near minus six decibels. Then a room tone under the whole episode. Then two or three sound effects on actions. Music last, twelve to eighteen decibels under the dialogue. Check the mix with eyes closed and then on a phone speaker at arm's length.
 
-*Figure 37: Sound Design: Four Layers, Mixed in This Order (deck slide 183)*
+*Figure 45: Sound Design: Four Layers, Mixed in This Order (deck slide 197)*
 
 - **Dialogue and voice-over:** Set the voices first. Peaks near -6 dB. Every word must be clear on a phone speaker.
 - **Room tone:** A quiet bed under the whole episode, so silence never drops to digital nothing.
@@ -2748,7 +2959,7 @@ When a clip has a mistake, fix only the mistake. Name the exact seconds, describ
 
 Give the series one look. Apply the same colour grade to every shot and every episode. Check the timing of the captions that came from your script, correct names and local words by hand, and keep captions to two large lines inside the safe zone. Type readable text in the editor in one typeface. Use effects only where they serve the story: a slow push on a still, a cut to black.
 
-*Figure 38: Colour, Captions and Titles: One Look from First Frame to End Card (deck slide 185)*
+*Figure 46: Colour, Captions and Titles: One Look from First Frame to End Card (deck slide 199)*
 
 - **One grade for the series:** Warm highlights, teal shadows, slightly lowered saturation. Save it and paste it on every episode.
 - **Captions you corrected yourself:** They arrive from your script. Check the timing and every name. Two lines, large, inside the safe zone.
@@ -2761,7 +2972,7 @@ Give the series one look. Apply the same colour grade to every shot and every ep
 
 The screen shows LahLah Video with Effects open and Slow zoom applied to Shot 5. Cinematic effects are worth adding when each one tells the viewer something. Freeze the last frame on the reaction face and drain the colour, so time stops on the question: Freeze frame is in the More menu, and Noir is under Filters. Use a white flash in and out of a flashback, with a soft dreamy look between, so the viewer knows it is the past; Flash is under Transitions. Put each character's name on screen the first time we meet them, and never again. Push in on a held shot with Slow zoom, drop the music a beat before a reveal, and slow the picture as the turn lands. Captions sit above the app buttons, because most people watch with the sound off and the captions carry the story.
 
-*Figure 39: Cinematic Effects That Each Do One Job (deck slide 186)*
+*Figure 47: Cinematic Effects That Each Do One Job (deck slide 200)*
 
 - **Slow zoom on a held shot:** In Effects. The picture grows a little, so a still moment keeps moving.
 - **Freeze and drain the colour:** More, Freeze frame on the last reaction face, then the Noir filter. Time stops on the question.
@@ -2803,7 +3014,7 @@ Demonstration. The trainer checks the captions that came from the script, places
 
 Demonstration. The captions come from the script, so names such as Mei Lin and local words are already spelled correctly. Play the episode and check that each caption lands with its first word. Shorten any caption that needs more than two lines, and keep them clear of the bottom fifth of the frame, where the apps place their buttons.
 
-*Figure 40: Captions Arrive from Your Script. Check Every One (deck slide 189)*
+*Figure 48: Captions Arrive from Your Script. Check Every One (deck slide 203)*
 
 - **Open Captions:** Each spoken line is a row with its time.
 - **Play and watch the first word:** The caption should land as the word is said.
@@ -2834,13 +3045,41 @@ Then tell me in one line which sound should start before the cut.
 - **Ask for an object:** A cup, a cloth, a hand. No face means nothing to mismatch.
 - **Hide it with sound:** A cup rolling on stone, started early, carries the eye across.
 
+#### Trainer demonstration: Quality Check: Watch It Four Times, Four Different Ways
+
+*You have seen this episode fifty times. Your viewer sees it once, on a bus, with the sound off.*
+
+Quality check is a separate pass, done after the edit is finished. Watch the episode four times. The first time, turn the sound off and look for anything that breaks the illusion: a jump in light, a changed shirt, a strange hand. The second time, look away and listen: every word must be clear, and the music must stay under the voices. The third time, play it on a phone held upright and read every caption. The fourth time, let LahLah Video check what a machine checks better than you: length, gaps, captions, size and sound. Fix what is red, export again and watch the exported file.
+
+- **Once with your eyes:** Sound off. Does a jump, a flicker, a sixth finger or a wrong shirt pull you out?
+- **Once with your ears:** Screen down. Can you follow every word? Is the music under the voices?
+- **Once on a phone:** Held upright, at arm's length. Is every caption readable and clear of the buttons?
+- **Once with the check:** Let LahLah Video read the length, the gaps, the captions and the size. Fix every red line.
+
+**Tip:** Fix the picture, then the sound, then the words. Then export again and watch the exported file, not the timeline.
+
+#### Trainer demonstration: The Check Tab Reads Your Timeline Before a Viewer Does
+
+*It finds gaps, long shots and captions in the wrong place. You still judge the story.*
+
+Demonstration. The Check tab in LahLah Video reads the timeline and lists what it finds: empty gaps, shots held too long, captions that are missing or sit under the app buttons, sound that is too quiet or too loud, and the size and length of the episode. Click a line to jump to that second, fix it, and check again. It cannot tell you whether the ending works. That is still your job.
+
+*Figure 49: The Check Tab Reads Your Timeline Before a Viewer Does (deck slide 206)*
+
+- **Open Check, on the right:** Under What is this video for? choose Micro drama episode.
+- **Click a line:** The player jumps to the second where the problem is.
+- **Press the fix:** Trim to the last shot. Move into the safe area.
+- **Read the last line yourself:** 'Switch on the AI label' is a reminder. Only you can do it.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
+
 ### Lab 5: Edit Episode 1: Cut for the Thumb
 
-**Time:** 35 minutes · LO5 · folder labs/lab-05-edit-episode-1/ · slides 191 to 195
+**Time:** 35 minutes · LO5 · folder labs/lab-05-edit-episode-1/ · slides 207 to 211
 
 *Separate clips become one episode when the cuts, the sound and the look agree.*
 
-**Goal:** Assemble, tighten, match, mix, caption and export Episode 1 as a 60-second vertical episode.
+**Goal:** Stitch, tighten, match, mix and caption Episode 1, pass the quality check and export it as a 60-second vertical episode.
 
 You have the clips, the stills and the voices. Assemble them into a vertical episode that holds a viewer to the last frame: cut to the beat sheet, hide the joins between separately generated shots, mix dialogue over music, add captions inside the safe zone and export.
 
@@ -2852,7 +3091,7 @@ You have the clips, the stills and the voices. Assemble them into a vertical epi
 
 - outputs/kueh-heiress-ep1.mp4: 9:16, 1080x1920, 55 to 65 seconds
 - outputs/edit-decision-list.csv: every cut, with its reason
-- Practical Exam Task 4: a screenshot of your LahLah Video timeline with the episode in the preview, and the exported episode (MP4)
+- Practical Exam Task 3: a screenshot of your LahLah Video timeline with the episode in the preview, and the exported episode (MP4)
 
 **Before you start**
 
@@ -2862,17 +3101,17 @@ You have the clips, the stills and the voices. Assemble them into a vertical epi
 
 **How the lab runs**
 
-*Figure 41: Lab 5 workflow (deck slide 192)*
+*Figure 50: Lab 5 workflow (deck slide 208)*
 
 1. **Assemble (AI):** One button in LahLah Drama puts every shot on the timeline in order.
 2. **Tighten (you):** Trim every shot to its beat; hook in 3 seconds.
 3. **Continuity (you):** Fix jumps in light, eyeline and position.
 4. **Sound (you):** Dialogue first, then room tone, effects and music.
-5. **Caption and export (you):** Check the captions, add the end card, export 1080x1920.
+5. **Check and export (you):** Captions, end card, quality check, then 1080x1920.
 
 #### Step 1: Send Episode 1 to LahLah Video
 
-Open LahLah Video first. In LahLah Drama press Export, go to step 4 and press Open episode 1 in LahLah Video. The shots arrive in order at their planned length, with the captions from your script and the end card. If the two apps do not connect, use File, Open edit… in LahLah Video and choose lahlah-edit.json from the export folder. Add your voice files on the Voice-over track. Play the episode once without touching it. Using CapCut instead? New project, Ratio 9:16, import everything in outputs/assets/ and drop the shots on the timeline in shot-list order.
+Open LahLah Video first. In LahLah Drama open Edit and publish, under 3 Post-Production, and press Open episode 1 in LahLah Video. The shots arrive in order at their planned length, with the captions from your script and the end card. If the two apps do not connect, use File, Open edit… in LahLah Video and choose lahlah-edit.json from the export folder. Add your voice files on the Voice-over track. Play the episode once without touching it. Using CapCut instead? New project, Ratio 9:16, import everything in outputs/assets/ and drop the shots on the timeline in shot-list order.
 
 **You should see:** A 9:16 timeline with 6 to 8 shots in story order and captions above them. A shot you did not film shows its picture.
 
@@ -2909,9 +3148,15 @@ MY EDIT DECISION LIST:
 
 **You should see:** A short table of three or four effects with times. Apply them, then play the last five seconds: time should stop on the question.
 
-#### Step 6: Check the captions, add the end card and export
+#### Step 6: Check the captions and add the end card
 
-Open Captions and play the episode. Move any caption that does not land on its first word, and shorten any that needs more than two lines. Keep them clear of the top 10% and the bottom 20% of the frame. Type the sale notice and the end card with Text: 'EP 2 · TOMORROW 8PM'. Press Export, choose Download MP4, 1080p and 30 frames per second, and name it kueh-heiress-ep1.mp4. Copy the file into outputs/.
+Open Captions and play the episode. Move any caption that does not land on its first word, and shorten any that needs more than two lines. Keep them clear of the top 10% and the bottom 20% of the frame. Type the sale notice and the end card with Text: 'EP 2 · TOMORROW 8PM'.
+
+**You should see:** Captions that a stranger can read on a phone with the sound off, and an end card that says when Episode 2 arrives.
+
+#### Step 7: Run the quality check, fix it, then export
+
+Open Check in LahLah Video and clear every red line: gaps, shots over 10 seconds, captions outside the safe area, loudness. Then watch the episode four times: eyes only, ears only, on a phone, and once more from the exported file. Press Export, choose Download MP4, 1080p and 30 frames per second, name it kueh-heiress-ep1.mp4 and copy it into outputs/.
 
 **You should see:** A 55 to 65 second vertical MP4 that plays with captions on a phone held upright. It is saved in Movies/LahLah Video (Mac) or Videos\LahLah Video (Windows).
 
@@ -2941,7 +3186,7 @@ AVOID: …
 - The same light as its neighbours
 - A line in the edit decision list saying why
 
-**Capture:** Your LahLah Video timeline with the new shot in place and the episode in the preview. This is your Practical Exam Task 4 evidence.
+**Capture:** Your LahLah Video timeline with the new shot in place and the episode in the preview. This is your Practical Exam Task 3 evidence.
 
 **Upload:** Export the finished episode as kueh-heiress-ep1.mp4. You upload it to the LMS with your Practical Exam. No clips left? Use a still with a slow zoom.
 
@@ -2953,10 +3198,11 @@ AVOID: …
 - Dialogue is clear over the music; room tone runs throughout.
 - Captions are correct, two lines at most and inside the safe zone.
 - The file is 1080x1920 MP4 and plays on a phone.
+- The Check tab shows no red line, and you have watched the exported file on a phone.
 
 **Optional check:** python3 scripts/edit_check.py outputs/edit-decision-list.csv
 
-**Checkpoint:** edit_check.py prints RESULT: EDIT OK. Take the Practical Exam Task 4 screenshot now: your LahLah Video timeline with the episode in the preview. Keep the exported MP4.
+**Checkpoint:** edit_check.py prints RESULT: EDIT OK and the Check tab in LahLah Video is clear. Take the Practical Exam Task 3 screenshot now: your timeline with the episode in the preview. Keep the exported MP4.
 
 **If something goes wrong**
 
@@ -2971,7 +3217,7 @@ AVOID: …
 
 **Finished early?** Make a second export that is 10 seconds shorter. Screen both to a neighbour without telling them which is which. Which one did they finish?
 
-### Reflect on Topic 5
+### Reflect on Topic 3A
 
 Two rough cuts on the big screen. Critique the cut, not the person.
 
@@ -2985,13 +3231,13 @@ Two rough cuts on the big screen. Critique the cut, not the person.
 - **When does a character's name card appear?:** Answer: The first time we meet them, and never again. A name card helps the viewer once. Repeating it clutters the frame and slows the episode.
 - **Two seconds of a 15-second clip are wrong. What do you do?:** Answer: Remake a short new shot for those seconds and cut it in. Fix only what is broken. It costs less and keeps everything that already works.
 
-## Topic 6: Publishing and Performance Analysis
+## Topic 3B · Post-Production: Publishing and Performance Analysis
 
 **Learning outcome:** LO6: Analyse episode performance data across retention, completion and engagement, and determine the changes required for the next episode or series.
 
-**Day and time:** Day 2, 140 minutes. Slides 198 to 226. Assessed in the Written Exam.
+**Day and time:** Day 2, 140 minutes. Slides 214 to 248. Assessed in the Written Exam.
 
-In this topic:
+In this part:
 
 - Export settings and platform delivery requirements
 - Titles, thumbnails, captions and hooks
@@ -3018,37 +3264,113 @@ Export one master file for all three platforms: a 9:16 frame at 1080 by 1920, th
 
 **Source:** YouTube Help: Upload YouTube Shorts; Disclosing use of GenAI content · TikTok Support: AI-generated content (checked 20 Nov 2026). Check each platform's current upload page before you publish.
 
-#### Export and Share: One Window, Five Destinations
+#### Six Episodes: One Long Video, or a Playlist?
+
+*A feed wants episodes one by one. YouTube and a client screening want them together. LahLah Video does both.*
+
+Demonstration. When several episodes are finished, add them to LahLah Video. They line up by episode number. Stitch them into one long video for a client screening or for YouTube, with a short card between episodes. Or save them as a playlist: each episode stays a separate file, numbered and played in order, which is what TikTok and Instagram need. Watch the joins: the cliffhanger of one episode should run straight into the hook of the next.
+
+*Figure 51: Six Episodes: One Long Video, or a Playlist? (deck slide 218)*
+
+- **Open Video, then Episodes:** Press Add episodes. They line up by episode number.
+- **Press Play in order:** Watch the joins. Each cliffhanger should run into the next hook.
+- **Join into one video:** For YouTube or a client, with a short card between episodes.
+- **Or Save as a playlist:** Numbered MP4s in one folder, ready to upload one by one.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
+
+#### A Cover, a Title, a Name: Make It Look Like a Series
+
+*Pick the loudest frame. Put the series name and the episode number where no button covers them.*
+
+Demonstration. LahLah Video makes the cover from a frame of the episode or from a picture. Choose the loudest moment, usually a face. Add the series name and the episode number and keep both inside the safe area. Save the cover as a picture for the upload page. Use the same type and the same position for all six episodes so that a viewer recognises the series in the feed.
+
+*Figure 52: A Cover, a Title, a Name: Make It Look Like a Series (deck slide 219)*
+
+- **Open Text, then Cover:** Stop on a face at its worst moment and press Use this frame.
+- **Type two things:** Series title, episode number. Nothing else.
+- **Put it at the start:** One second is enough. Save JPG gives you the thumbnail.
+- **Use it six times:** Same type, same place. Only the picture and the number change.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
+
+#### Words on Screen: Say What the Picture Cannot
+
+*A name, a place, a time, a threat. If the picture already says it, take the words out.*
+
+Demonstration. In LahLah Video open Text, type the words and pick a style. The text lands at the playhead and you drag it into place in the player. Use a big headline over the first shot when the hook needs words, and a lower third the first time we meet a character. Every readable word in a micro drama is typed here, never generated, because AI tools still draw broken letters. Keep the words off the face and inside the safe area, and read them on a phone at arm's length.
+
+*Figure 53: Words on Screen: Say What the Picture Cannot (deck slide 220)*
+
+- **Open Text:** Type the words, then pick a style. They land at the playhead.
+- **Big headline for the hook:** Six words or fewer, on screen while the first shot plays.
+- **Lower third for a name:** Once, the first time we meet them.
+- **Drag it, then read it on a phone:** Keep it off the face and inside the safe area.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
+
+#### End Credits: Label the AI, Sell the Next Episode
+
+*Five seconds is enough for an episode. The full roll belongs at the end of the series.*
+
+Demonstration. Add end credits in LahLah Video: a role and a name on each line, the series title, a line that says the pictures were made with AI, and a line that points to the next episode. Keep an episode's credits to about five seconds, because every extra second lowers the completion rate. Save the full roll for the last episode or for the long version. A credit line does not replace the platform's own AI label: switch that on when you upload.
+
+*Figure 54: End Credits: Label the AI, Sell the Next Episode (deck slide 221)*
+
+- **Open Text, then Credits:** One line each: writer, director, editor, voices.
+- **Say what is AI:** Keep 'Made with AI'. Then switch on the platform's label too.
+- **Point to the next one:** 'EP 2 · Tomorrow 8 pm' is the last thing they read.
+- **Card, not Roll:** Five seconds for an episode. Save the roll for the finale.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
+
+#### Export and Share: One Window, Every Destination
 
 *Press Export in LahLah Video and choose where the episode is going.*
 
-Press Export in LahLah Video. Five destinations appear: download the MP4, YouTube, YouTube Shorts, TikTok and Instagram Reels. Download the MP4 first, at 1080p and 30 frames per second, and name it by series and episode. That file is your master copy and the file you upload for your assessment. It is saved in Movies/LahLah Video on a Mac and in Videos\LahLah Video on Windows.
+Press Export in LahLah Video. Choose where the episode goes: an MP4 on this computer, YouTube, YouTube Shorts, TikTok, Instagram Reels, or all three networks at once through a posting service. The line above the button shows what the quality check found. Download the MP4 first, at 1080p and 30 frames per second, and name it by series and episode. That file is your master copy and the file you upload for your assessment. It is saved in Movies/LahLah Video on a Mac and in Videos\LahLah Video on Windows.
 
-*Figure 42: Export and Share: One Window, Five Destinations (deck slide 202)*
+*Figure 55: Export and Share: One Window, Every Destination (deck slide 222)*
 
 - **Download MP4:** Always do this first. It is the file you upload for your assessment.
 - **Keep 1080p and 30:** Sharp enough for a phone, small enough to upload.
 - **Name it properly:** kueh-heiress-ep1.mp4: series, then episode.
 - **Find it again:** Movies/LahLah Video on a Mac; Videos\LahLah Video on Windows.
 
-**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
 
-#### Four Ways Out: Post It, or Keep Every MP4
+#### Send It to YouTube, Instagram and TikTok from One Window
 
-*The app prepares the file. On TikTok and Instagram you press Post yourself, so you always see it before the public does.*
+*You check the file, the title and the account. Then you press the button. No robot posts for you.*
 
-There are four ways out of the editor. YouTube can receive the file directly after a one-time set-up with your own Google client ID; without it, the app opens YouTube Studio and shows you the file. TikTok and Instagram let only approved apps post for you, so LahLah Video makes the MP4, copies your caption and opens the site, and you drag the file in and press Post. If you want the files and nothing else, export one MP4 per episode and keep them in one folder. Switch on the AI label wherever you post. In class, stop before the Post button.
+Demonstration. From the Export window an episode can go to YouTube, Instagram and TikTok. LahLah Video can open each upload page for you, or send one file to all three through a posting service that your organisation has set up. Before anything is sent, a summary shows the file, the title and the account. You confirm it yourself. In class we stop at the summary: Ondeh Days has not approved the episode.
+
+*Figure 56: Send It to YouTube, Instagram and TikTok from One Window (deck slide 223)*
+
+- **Pass the check first:** The window shows its result. Fix the red lines.
+- **Choose All three at once:** Tick the networks, then press Export and review.
+- **Read the summary:** Which file, which title, which account.
+- **You press Publish:** Publishing is public. In class, press Not now.
+
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
+
+#### Five Ways Out: Post It, or Keep Every MP4
+
+*Whichever way you choose, you look at the file and press the last button yourself.*
+
+There are five ways out of the editor. YouTube can receive the file directly after a one-time set-up with your own Google client ID; without it, the app opens YouTube Studio and shows you the file. TikTok and Instagram let only approved apps post for you, so LahLah Video makes the MP4, copies your caption and opens the site, and you drag the file in and press Post. 'All three at once' sends one file to YouTube, TikTok and Instagram through a posting service. Your organisation needs an account with that service, and the class does not use it. If you want the files and nothing else, export one MP4 per episode and keep them in one folder. Switch on the AI label wherever you post. In class, stop before the Post button.
 
 | Where | What LahLah Video does | What you do | AI label |
 |---|---|---|---|
 | YouTube, Shorts | Uploads it after a one-time set-up, or opens YouTube Studio and shows you the file | Check the title. Start with Unlisted or Private | Tick altered or synthetic content |
 | TikTok | Makes the MP4, copies your caption, opens the upload page | Drag the file in, paste the caption, press Post | Switch on AI-generated content |
 | Instagram Reels | Makes the MP4, copies your caption, opens Instagram | Press Create, drag the file in, share | Add the AI label |
+| All three at once | Sends one file through the posting service your organisation has set up | Read the summary, then press Publish | Open each post and check its label |
 | Every MP4 | Saves one MP4 for each episode project | Export each episode; keep them in one folder with the captions | Note it in your publishing pack |
 
 **Tip:** In class, stop before Post. Publish only with the client's approval, and never publish a classmate's work.
 
-**Source:** LahLah Video README and Export window, 24 Dec 2026. Platform labels: YouTube Help, TikTok Support; check the upload page on the day.
+**Source:** LahLah Video README and Export window, 25 Dec 2026. Platform labels: YouTube Help, TikTok Support; check the upload page on the day.
 
 #### The Publishing Pack: Five Things Around the Video
 
@@ -3070,14 +3392,14 @@ A publishing pack surrounds the video: a title that states the hook and the epis
 
 Choose TikTok or Instagram Reels in the Export window and a caption box appears. Paste the caption from your publishing pack. When you export, the app makes the file, copies the caption and opens the upload page. Drag the file in, paste the caption and switch on the AI label before you post.
 
-*Figure 43: Write the Caption Once, Where You Export (deck slide 205)*
+*Figure 57: Write the Caption Once, Where You Export (deck slide 226)*
 
 - **Choose TikTok:** The same steps work for Reels.
 - **Paste your caption:** First line: a question. Then three to five hashtags.
-- **Press Export for TikTok:** The file is made and the upload page opens.
+- **Press Export and open TikTok:** The file is made and the upload page opens.
 - **Drag, paste, label:** Drag the file in, paste the caption, switch on the AI label.
 
-**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 24 Dec 2026.
+**Source:** LahLah Video, the free course editor by Tertiary Infotech Academy. Screen captured 25 Dec 2026.
 
 #### Covers Win the Tap Before the Story Does
 
@@ -3085,7 +3407,7 @@ Choose TikTok or Instagram Reels in the Export window and a caption box appears.
 
 On drama apps, viewers choose what to watch from a grid of covers, so the cover is the first thing that has to work. Make a portrait cover for app grids, about 3:4 (check each app's own spec), and a 9:16 version for Shorts, Reels and TikTok. Show the loudest moment, attach the character sheets of everyone on it so the faces match the episode, and letter the title large enough to read at thumbnail size. Make a title-only and a no-title version as well, because the trailer ends on them.
 
-*Figure 44: Covers Win the Tap Before the Story Does (deck slide 206)*
+*Figure 58: Covers Win the Tap Before the Story Does (deck slide 227)*
 
 - **Two shapes:** A portrait cover for app grids (about 3:4; check the app's spec) and 9:16 for Shorts, Reels and TikTok.
 - **The loudest moment:** A face mid-reaction, the tin, the flame. Not a smiling group photo.
@@ -3101,7 +3423,7 @@ On drama apps, viewers choose what to watch from a grid of covers, so the cover 
 
 A trailer sells the whole series in about a minute. Write about ten short narrator lines, one for each shot, that tell the story up to the twist but never the ending. After most narrator lines, let a real line from the episode play. Put the best moments under the voice-over, add music, and end on a white flash into a five-second motion poster made from the no-title cover, with one call to watch the series.
 
-*Figure 45: A Trailer That Sells the Series in One Minute (deck slide 207)*
+*Figure 59: A Trailer That Sells the Series in One Minute (deck slide 228)*
 
 | Beat or shot | From | To |
 |---|---|---|
@@ -3127,7 +3449,7 @@ A trailer sells the whole series in about a minute. Write about ten short narrat
 
 A series earns in stages. First, grow the audience for free with teaser episodes posted as a numbered playlist on TikTok, YouTube Shorts and Reels, each pointing to the next. Platform payouts come next: today YouTube's Partner Program opens Shorts revenue sharing at 1,000 subscribers and 10 million Shorts views in 90 days, with higher thresholds announced from 1 February 2027. Then put a paywall at the cliffhanger: TikTok Series lets creators with 10,000 or more followers sell collections of up to 80 videos at a price they choose, and drama apps give away the first 5 to 10 episodes before charging coins or a VIP subscription. Memberships and brand series follow: Crocs' series on ReelShort drew 7.8 million views in three weeks. Check each platform's current terms before you plan around them.
 
-*Figure 46: From Free Teaser to Paid Episodes: Five Ways a Series Earns (deck slide 208)*
+*Figure 60: From Free Teaser to Paid Episodes: Five Ways a Series Earns (deck slide 229)*
 
 - **Free teaser episodes:** Post the first episodes on TikTok, Shorts and Reels as a numbered playlist, each pointing to the next.
 - **Platform payouts:** YouTube Partner Program: 1,000 subscribers and 10M Shorts views in 90 days for Shorts revenue share today.
@@ -3174,7 +3496,7 @@ Three numbers summarise an episode. Viewed versus swiped away is the share of vi
 
 Three episodes show three patterns. Episode 1 hooks well, then loses eleven points in six seconds during the setup. Episode 2 slides in the middle, losing eleven points in six seconds before its turn arrives. Episode 3 loses almost half its viewers in the first four seconds and drops again late. Each pattern points to a different kind of problem.
 
-*Figure 47: Three Episodes, Three Curves, Three Different Problems (deck slide 211)*
+*Figure 61: Three Episodes, Three Curves, Three Different Problems (deck slide 232)*
 
 - **Episode 1: a step at 13 to 19 s:** A good hook (71% stay), then 11 points lost in six seconds of the setup.
 - **Episode 2: a slide at 28 to 34 s:** The middle sags: 11 points lost in six seconds, before the turn arrives.
@@ -3255,7 +3577,7 @@ Turn each finding into a change that is specific enough for an editor to carry o
 
 | Kind | Evidence | Change for Episode 4 | How we will know |
 |---|---|---|---|
-| STRUCTURE | EP 2, 28 to 34 s: minus 11 points; EP 3, 0 to 4 s: a recap card | Land the turn by second 25: reveal the buyer's name at second 22. Open on the hook, with no recap card | Completion 38% or higher; 65% or more still watching at second 3 |
+| STRUCTURE | EP 2, 28 to 34 s: minus 11 points; EP 3, 0 to 4 s: a recap card | Land the turn by second 25: reveal the buyer's name at second 22. Open on the hook, with no recap card | Completion 41% or higher, the level of Episode 1; 65% or more still watching at second 3 |
 | SCRIPT | EP 1, 13 to 19 s: minus 11 points | Cut every line that describes the picture; one line of 6 words over any still | No 6-second window loses more than 6 points |
 | EDIT | EP 3, 43 to 49 s: minus 9 points | Music 15 dB under dialogue; every line captioned | No spoken line loses more than 4 points |
 
@@ -3299,7 +3621,7 @@ AVOID: a second face, logos, any other words, a smile.
 
 ### Lab 6: Publish and Analyse: Let the Curve Rewrite Episode 4
 
-**Time:** 30 minutes · LO6 · folder labs/lab-06-publish-and-analyse/ · slides 219 to 224
+**Time:** 30 minutes · LO6 · folder labs/lab-06-publish-and-analyse/ · slides 240 to 245
 
 *A retention curve is not a grade. It is a note on your script, timed to the second.*
 
@@ -3324,10 +3646,10 @@ Episodes 1 to 3 of The Kueh Heiress have been live for a week. Write the publish
 
 **How the lab runs**
 
-*Figure 48: Lab 6 workflow (deck slide 220)*
+*Figure 62: Lab 6 workflow (deck slide 241)*
 
 1. **Publishing pack (you):** Title, caption, cover frame, AI label, post time.
-2. **Read the curve (AI):** Find the steepest 6-second drops after second 3.
+2. **Read the curve (AI):** Find the steepest 6-second drops from second 4 onwards.
 3. **Match the beat (you):** Which beat was on screen at each drop?
 4. **Name the cause (you):** Structure, script or edit?
 5. **Decide (you):** One change of each kind for Episode 4.
@@ -3346,19 +3668,25 @@ EPISODE 1 BEAT SHEET:
 
 **You should see:** Seven rows. Edit them into your own words and save as outputs/publishing-pack.csv. With Instagram connected, Muse can turn the pack into a Reel and show it as an approval card. In class, read the card and do not approve it.
 
-#### Step 2: Rehearse the upload, and stop before Post
+#### Step 2: Give the episode a cover and end credits
 
-In LahLah Video press Export and look at the five destinations. Choose TikTok or Instagram Reels and paste the caption from your publishing pack. Read what the app will do for you and what you must do yourself, then close the window. Do not post in class: Ondeh Days has not approved the episode.
+In LahLah Video open Text, then Cover. Stop on the loudest frame, press Use this frame, type the series name and 'EP 1', then Put it at the start. Keep both lines clear of the top 10% and the bottom 20%. Open Credits: your name and role, the line 'Made with AI', and 'Next: EP 2, tomorrow 8 pm'. Set five seconds and press Add end credits. Working with a neighbour? Open Video, then Episodes, press Add episodes, choose both files and press Play in order.
+
+**You should see:** A cover you can recognise at the size of a stamp, and an episode that ends on the next one, not on a black screen.
+
+#### Step 3: Rehearse the upload, and stop before Post
+
+In LahLah Video press Export and read the destinations. Choose TikTok or Instagram Reels and paste the caption from your publishing pack. Read what the app will do for you and what you must do yourself, then close the window. Do not post in class: Ondeh Days has not approved the episode.
 
 **You should see:** You can say which platform needs you to drag the file in, where the AI label is switched on, and which folder your MP4 is in.
 
-#### Step 3: Find the steepest drops after the opening
+#### Step 4: Find the steepest drops after the opening
 
 **Prompt, paste into:** Muse (muse.ai, the Muse app or WhatsApp)
 
 ```
 Below are two tables for three episodes: per-second audience retention (percentage of viewers still watching), then views, likes, comments, shares and follows.
-For EACH episode report: the viewed versus swiped-away rate (retention at second 3), the completion rate (retention at the last second), the engagement rate ((likes + comments + shares) / views), and the two steepest drops after second 3, each measured over a 6-second window, as 'from second X to second Y, minus Z points'.
+For EACH episode report: the viewed versus swiped-away rate (retention at second 3), the completion rate (retention at the last second), the engagement rate ((likes + comments + shares) / views), and the two steepest drops from second 4 onwards, each measured over a 6-second window, as 'from second X to second Y, minus Z points'.
 Do not explain the causes. Only report the numbers in one table.
 
 DATA:
@@ -3369,13 +3697,13 @@ DATA:
 
 **You should see:** One table of numbers for three episodes. Check two of the figures against the CSV yourself.
 
-#### Step 4: Match each drop to the beat on screen
+#### Step 5: Match each drop to the beat on screen
 
 Open data/beat-sheets-ep1-3.csv. For each drop, find the beat that was on screen in those seconds. Write what the viewer was looking at and hearing. Then name the cause as one of three kinds: STRUCTURE (the beat is in the wrong place or missing), SCRIPT (the line or scene does not earn its time) or EDIT (pace, sound, caption or a visible join).
 
 **You should see:** Three findings, each with a timestamp, a beat and a cause you can defend.
 
-#### Step 5: Decide the changes for Episode 4
+#### Step 6: Decide the changes for Episode 4
 
 In data/change-plan-template.csv write three rows, one of each kind. Each row has: finding (the number), evidence (episode and seconds), cause, change for Episode 4 (specific enough for an editor to carry out), and how you will know it worked (which metric, and by how much). Save it as outputs/change-plan.csv.
 
@@ -3383,7 +3711,7 @@ In data/change-plan-template.csv write three rows, one of each kind. Each row ha
 
 **You should see:** RESULT: CHANGE PLAN OK. One structural, one scripting and one editing change, each tied to a number.
 
-#### Step 6: Design the covers
+#### Step 7: Design the covers
 
 **Prompt, paste into:** Muse (muse.ai, the Muse app or WhatsApp) (or the micro_drama_cover_trailer skill)
 
@@ -3398,7 +3726,7 @@ EPISODE 1 BEAT SHEET:
 
 **You should see:** Four prompts. Save them in outputs/cover-prompts.txt. Then ask Muse Image for the 9:16 cover with MeiLinSheet and TinSheet attached, and check every letter of the title: in the course test it spelled the title right but drew the wrong tin when TinSheet was not attached.
 
-#### Step 7: Write the trailer script and the money plan
+#### Step 8: Write the trailer script and the money plan
 
 **Prompt, paste into:** Muse (muse.ai, the Muse app or WhatsApp) (or the micro_drama_cover_trailer and micro_drama_publish skills)
 
@@ -3460,7 +3788,7 @@ AVOID: …
 
 **Finished early?** Episode 3 lost more viewers at the start than Episode 2. Rewrite the first 3 seconds of Episode 4 as one image and one line of 6 words or fewer.
 
-### Reflect on Topic 6
+### Reflect on Topic 3B
 
 Go round the room. Each learner states one change, its evidence and its target.
 
@@ -3474,6 +3802,10 @@ Go round the room. Each learner states one change, its evidence and its target.
 - **What should a series cover show?:** Answer: The loudest moment, with a title you can read at thumbnail size. Covers win the tap before the story does: a face mid-reaction or the key prop, faces matching the sheets, and a big lettered title.
 - **Where does a paid series put its paywall?:** Answer: At a cliffhanger, after the free episodes have hooked the viewer. Free episodes build the habit and the question. The paywall goes where the viewer most needs the answer.
 
+### Topic 3 Quiz: Post-Production
+
+Topic 3 ends with a ten-question quiz. Sign in at https://lms-tms.tertiaryinfotech.com/, open this course, choose Lesson and open Topic 3. The quiz is the last item. Every answer comes with a reason. It is practice and does not count towards your assessment.
+
 ## Assessment Guide
 
 The assessment is on Day 2 from 5:00 PM. Take the Assessment digital attendance and complete the TRAQOM survey first, then sit the two papers in order.
@@ -3481,11 +3813,11 @@ The assessment is on Day 2 from 5:00 PM. Take the Assessment digital attendance 
 | Paper | What it assesses | Time | What to bring |
 |---|---|---|---|
 | Written Exam: Written Assessment, Short Answer Questions (WA-SAQ) | LO1 and LO6: the micro drama format, viewing behaviour and platform conventions; reading episode performance data and deciding what to change | 60 minutes, open book | Slides, this guide and your own lab notes |
-| Practical Exam: Practical Performance Assessment (PP) | LO2 to LO5: your series bible (Lab 2), shot list (Lab 3), your own prompt, its Prompt Log and the clip it made (Lab 4), and your edited episode (Lab 5) | 60 minutes | Your own lab outputs, one clip made from your own prompt and your exported episode (MP4) |
+| Practical Exam: Practical Performance Assessment (PP) | LO2 to LO5, one task for each topic. Task 1: your Pre-Production Pack (Lab 3). Task 2: your own prompt, its Prompt Log and the clip it made (Lab 4). Task 3: your edited, quality-checked episode (Lab 5) | 60 minutes | Your own lab outputs: the pack (PDF), one clip from your own prompt and your exported episode (MP4) |
 
 - Answer each Written Exam question in one to three sentences, in your own words.
 - For each Practical Exam task, paste one screenshot of your own work from the lab named in the task.
-- For Tasks 3 and 4, also upload the video: the clip from your own prompt and the finished episode. If a file is too big, upload it to your own Google Drive or to YouTube as Unlisted and paste the link into the paper.
+- For each task, also upload the file: the Pre-Production Pack (PDF), the clip from your own prompt and the finished episode. If a file is too big, upload it to your own Google Drive or to YouTube as Unlisted and paste the link into the paper.
 - Work individually. No discussion and no help from an AI assistant during either paper.
 - Upload your completed papers on the LMS at https://lms-tms.tertiaryinfotech.com/ and sign the Assessment Summary Record.
 - You are assessed as Competent or Not Yet Competent. An assessor may ask you a short oral question to clarify an answer.
@@ -3509,6 +3841,13 @@ The assessment is on Day 2 from 5:00 PM. Take the Assessment digital attendance 
 | Eyeline | The direction a person looks. Two people in separate clips must look towards each other. |
 | Cutaway | A short shot of an object or a detail, used to hide a join between two shots. |
 | Coverage | How a moment reaches the screen: generate it, imply it or build it in the editor. |
+| Pre-Production | Topic 1. Everything decided before filming: story, script, shot list, character set, location set and prompts. |
+| Production | Topic 2. Turning the prompts and the reference pictures into clips and voices. |
+| Post-Production | Topic 3. Stitching, cutting, sound, captions, quality check, cover, credits and publishing. |
+| Pre-Production Pack | One file with the story, script, shot list, both picture sets and a prompt for every shot. |
+| Character set | The character sheets of everybody who appears more than once. |
+| Location set | One empty picture of every place, reused in every shot filmed there. |
+| Quality check | A separate pass after the edit: watch with the sound off, listen, play it on a phone, then run the Check tab. |
 | Character sheet | One generated reference image of a character, attached to every shot to keep the face consistent. |
 | Backplate | A generated still of an empty location, reused so the place does not change. |
 | Prompt Log | A record of every prompt version, its result against the script and the one change made. |
@@ -3522,7 +3861,7 @@ The assessment is on Day 2 from 5:00 PM. Take the Assessment digital attendance 
 
 ## Sources
 
-Facts and platform rules quoted in this guide were checked between 20 November and 24 December 2026. Platforms and tools change; check the page before you rely on a rule.
+Facts and platform rules quoted in this guide were checked between 20 November and 25 December 2026. Platforms and tools change; check the page before you rely on a rule.
 
 - Digital i, 'Romance, betrayal, revenge: who's watching microdramas on YouTube?', 9 Dec 2026: https://www.digital-i.com/insight-articles/romance-betrayal-revenge-whos-watching-microdramas-on-youtube
 - Forrester, 'Microdramas: three surprisingly wrong stereotypes', 3 Sep 2026: https://www.forrester.com/blogs/microdramas-three-surprisingly-wrong-stereotypes/

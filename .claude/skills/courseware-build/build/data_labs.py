@@ -110,7 +110,7 @@ dict(num=2, goal="Build a series bible: a logline, three characters and a six-ep
               "The voice should tell a viewer who is good and who is not.\n"
               "Rules: fictional Singapore names; the lead's flaw must cause at least one setback; the opponent must believe they are right.\n\n"
               "MY PREMISE:\n[paste your logline here]",
-       expect="Three rows. Each character wants something a camera can show. Change anything that sounds generic; the 'look' column feeds Lab 4."),
+       expect="Three rows. Each character wants something a camera can show. Change anything that sounds generic; the 'look' column feeds Lab 3."),
   dict(title="Construct the six-episode arc",
        where=AI,
        prompt="Build the series arc as a table with exactly six rows, one per episode, and these columns: "
@@ -301,18 +301,18 @@ dict(num=4, goal="Generate the Episode 1 assets from five-part prompts, keep one
        expect="Two or three logged versions of Shot 1, each with one change and its effect. The accepted version is marked 'yes' in the log.",
        shot=True),
   dict(title="Generate the character shots with the reference image",
-       where=MU + " · Muse Video (first line: attach ShopNight, MeiLinSheet and TinSheet from this chat as Images 1, 2 and 3)",
-       prompt="Attach ShopNight, MeiLinSheet and TinSheet from this chat as Images 1, 2 and 3, then generate this clip:\n"
-              "REFERENCES: Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin.\n"
+       where=MU + " · Muse Video (first line: attach MeiLinSheet, ShopNight and TinSheet from this chat as Images 1, 2 and 3)",
+       prompt="Attach MeiLinSheet, ShopNight and TinSheet from this chat as Images 1, 2 and 3, then generate this clip:\n"
+              "REFERENCES: Image 1 is the woman, Image 2 is the empty shop, Image 3 is the tin.\n"
               "SHOT TYPE: close-up, slow push-in, vertical 9:16, face in the upper third of the frame.\n"
-              "SUBJECT: the same woman as Image 2: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.\n"
+              "SUBJECT: the same woman as Image 1: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.\n"
               "ACTION: she looks down at the tin from Image 3, then up towards the door, breathing out once.\n"
-              "LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 1.\n"
+              "LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 2.\n"
               "STYLE: photorealistic drama, shallow depth of field, 35mm film grain, the same film look as every shot.\n"
               "CAST: Mei Lin, and nobody else.\n"
               "AUDIO: quiet room tone, a distant motorbike, no music, no speech.\n"
               "AVOID: a second person, a change of outfit or hairstyle, lettering or labels on any object, text on screen, looking into the lens.",
-       expect="The same face, hair, shirt and watch as the character sheet: in the course test this prompt kept all four and the tin. Her line comes from the next step, not from the clip. Generate your remaining 'generate' shots the same way, one action each, and log them. With the muse_video skill installed, Muse writes these prompts from your shot list and waits for your yes before making any clip."),
+       expect="The same face, hair, shirt and watch as the character sheet: in the course test these three pictures kept all four and the tin. Her line comes from the next step, not from the clip. Generate your remaining 'generate' shots the same way, one action each, and log them. With the muse_video skill installed, Muse writes these prompts from your shot list and waits for your yes before making any clip."),
   dict(title="Generate the voice lines",
        where=MU + " · Muse voices (text to speech; or the muse_voice skill)",
        prompt="Make these voice lines with your text-to-speech, one MP3 per line, word for word, a different voice for each character. Tell me the voice ID and speed you used for each.\n"
@@ -338,7 +338,7 @@ dict(num=4, goal="Generate the Episode 1 assets from five-part prompts, keep one
 ),
 # ============================================================================================ LAB 5
 dict(num=5, goal="Assemble, tighten, match, mix, caption and export Episode 1 as a 60-second vertical episode.", code="05", slug="lab-05-edit-episode-1", skills=["micro_drama_edit"], label="Lab 5", topic=5, day=2, minutes=35, lo="LO5", icon="film",
- title="Edit Episode 1: Cut for the Thumb", short="Edit Episode 1", shot="Practical Exam Task 4",
+ title="Edit Episode 1: Cut for the Thumb", short="Edit Episode 1", shot="Practical Exam Task 3",
  hook="Separate clips become one episode when the cuts, the sound and the look agree.",
  scenario="You have the clips, the stills and the voices. Assemble them into a vertical episode that holds a viewer to the last frame: "
           "cut to the beat sheet, hide the joins between separately generated shots, mix dialogue over music, add captions inside the safe zone and export.",
@@ -347,7 +347,7 @@ dict(num=5, goal="Assemble, tighten, match, mix, caption and export Episode 1 as
  paradigm="Assemble, tighten, finish",
  deliverables=["outputs/kueh-heiress-ep1.mp4: 9:16, 1080x1920, 55 to 65 seconds",
                "outputs/edit-decision-list.csv: every cut, with its reason",
-               "Practical Exam Task 4 screenshot: your CapCut timeline with the episode in the preview"],
+               "Practical Exam Task 3 screenshot: your CapCut timeline with the episode in the preview"],
  prereq=["Lab 4 done: clips, stills and voice files in outputs/assets/ (or the trainer's shared asset pack).",
          "CapCut desktop installed and opened; headphones connected.",
          "Open data/safe-zones.txt and outputs/beat-sheet.csv side by side."],
@@ -401,7 +401,7 @@ dict(num=5, goal="Assemble, tighten, match, mix, caption and export Episode 1 as
          "Dialogue is clear over the music; room tone runs throughout.",
          "Captions are correct, two lines at most and inside the safe zone.",
          "The file is 1080x1920 MP4 and plays on a phone."],
- check="edit_check.py prints RESULT: EDIT OK. Take the Practical Exam Task 4 screenshot now: your CapCut timeline with the episode in the preview.",
+ check="edit_check.py prints RESULT: EDIT OK. Take the Practical Exam Task 3 screenshot now: your CapCut timeline with the episode in the preview.",
  check_cmd="python3 scripts/edit_check.py outputs/edit-decision-list.csv",
  trouble=[("The episode is 80 seconds long", "Cut the setup first. If a shot only repeats what the last one showed, remove it."),
           ("A still looks frozen", "Add a slow scale or a slow pan, and lay room tone under it."),
@@ -426,7 +426,7 @@ dict(num=6, goal="Write the publishing pack for Episode 1, read three retention 
  prereq=["Open data/analytics-ep1-3.csv, data/analytics-summary.csv and data/beat-sheets-ep1-3.csv.",
          "Read data/metric-definitions.txt (1 minute)."],
  flow=[("megaphone", "Publishing pack", "Title, caption, cover frame, AI label, post time.", "you"),
-       ("chart", "Read the curve", "Find the steepest 6-second drops after second 3.", "ai"),
+       ("chart", "Read the curve", "Find the steepest 6-second drops from second 4 onwards.", "ai"),
        ("search", "Match the beat", "Which beat was on screen at each drop?", "you"),
        ("lightbulb", "Name the cause", "Structure, script or edit?", "you"),
        ("flag", "Decide", "One change of each kind for Episode 4.", "you")],
@@ -444,7 +444,7 @@ dict(num=6, goal="Write the publishing pack for Episode 1, read three retention 
        cmd="python3 scripts/retention_report.py data/analytics-ep1-3.csv",
        prompt="Below are two tables for three episodes: per-second audience retention (percentage of viewers still watching), then views, likes, comments, shares and follows.\n"
               "For EACH episode report: the viewed versus swiped-away rate (retention at second 3), the completion rate (retention at the last second), "
-              "the engagement rate ((likes + comments + shares) / views), and the two steepest drops after second 3, each measured over a 6-second window, as 'from second X to second Y, minus Z points'.\n"
+              "the engagement rate ((likes + comments + shares) / views), and the two steepest drops from second 4 onwards, each measured over a 6-second window, as 'from second X to second Y, minus Z points'.\n"
               "Do not explain the causes. Only report the numbers in one table.\n\n"
               "DATA:\n[paste data/analytics-ep1-3.csv, then data/analytics-summary.csv]",
        expect="One table of numbers for three episodes. Check two of the figures against the CSV yourself."),
@@ -491,9 +491,11 @@ dict(num=6, goal="Write the publishing pack for Episode 1, read three retention 
 # Version 3 (24 Dec 2026): LahLah Drama and LahLah Video steps, and the own-prompt challenge in every lab
 import labs_v3
 labs_v3.extend(LABS)
+import labs_v4
+labs_v4.extend(LABS)
 
 # Practical Exam evidence map: task -> lab (used by the deck, LG, FG and AP so they never drift)
-PP_EVIDENCE = {1: 2, 2: 3, 3: 4, 4: 5}
+PP_EVIDENCE = {1: 3, 2: 4, 3: 5}
 for _L in LABS:
     assert all(len(f) == 4 for f in _L["flow"]), _L["num"]
 assert sum(L["minutes"] for L in LABS if L["day"] == 1) == 100 and sum(L["minutes"] for L in LABS if L["day"] == 2) == 100   # CP: Drill and Practice 100 min a day

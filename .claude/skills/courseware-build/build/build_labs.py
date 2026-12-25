@@ -58,7 +58,7 @@ def challenge_html(L):
 def lab_html(L):
     F = M.FILES[L["code"]]
     p = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>{L['label']}: {e(L['title'])}</title><style>{CSS}{PRINT}</style></head><body><div class='wrap'>",
-         f"<p class='k'>{C.COURSE_CODE} · Topic {L['topic']} · {L['label']} · Day {L['day']} · {L['minutes']} min · {L['lo']}</p><h1>{e(L['title'])}</h1>"
+         f"<p class='k'>{C.COURSE_CODE} · Topic {C.UNIT_LABEL[L['topic']]}, {L['stage']} · {L['label']} · Day {L['day']} · {L['minutes']} min · {L['lo']}</p><h1>{e(L['title'])}</h1>"
          f"<p class='meta'>{e(C.TITLE)} · Version {C.VERSION} · {C.VERSION_DATE}" + (f" · Deck {slides_of(L)}" if slides_of(L) else "") + "</p>",
          f"<p class='hook'>{e(L['hook'])}</p><p><b>Goal:</b> {e(L['goal'])}</p><h2>Your mission</h2><p>{e(L['scenario'])}</p>",
          "<h2>You will hand in</h2><ul>" + "".join(f"<li>{e(d)}</li>" for d in L["deliverables"]) + "</ul>",
@@ -95,11 +95,15 @@ def lab_html(L):
 def to_pdf(txt, out):
     with tempfile.TemporaryDirectory() as td:
         src = os.path.join(td, "page.html"); open(src, "w", encoding="utf-8").write(txt)
-        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={out}", "file://" + src], check=True, capture_output=True)
+        for t_ in range(4):
+            r_ = subprocess.run([CHROME, "--headless=new", f"--user-data-dir={td}/chrome{t_}", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={out}", "file://" + src], capture_output=True)
+            if r_.returncode == 0: break
+            __import__("time").sleep(5)
+        else: raise RuntimeError(r_.stderr.decode()[-400:])
         subprocess.run(["python3", str(__import__("pathlib").Path.home() / ".claude/skills/wsq-courseware/scripts/pdf_compat.py"), "--fix", str(out)], check=True, capture_output=True)   # Chrome prints PDF 1.4, unlinearised; learners get linearised 1.5 (TGS-2024042309 QA, 1 Dec 2026)
 
 def prompts_page():
-    nav = "<a href='#skills'>Skills</a>" + "".join(f"<a href='#lab-{L['code']}'>{L['label']}</a>" for L in LABS)
+    nav = "<a href='#skills'>Skills</a>" + "".join(f"<span class='tn'>{s['num']} {s['title']}</span>" + "".join(f"<a href='#lab-{LABS[u - 1]['code']}'>{LABS[u - 1]['label']}</a>" for u in s["units"]) for s in C.STAGES)
     sk = sorted({k for L in LABS for k in L.get("skills", [])} | {"micro_drama_showrunner"})
     skills_html = ("<section class='lab' id='skills'><p class='k'>Muse skills · optional · free</p><h2>Nine skills that run the labs in Muse</h2>"
                    "<p class='hook'>Copy a prompt below into Muse, or install a skill and let Muse do the step, with a stop before any video is made or anything is posted.</p>"
@@ -109,7 +113,8 @@ def prompts_page():
                      "Each skill is a folder with skill.yaml and SKILL.md, the format Muse uses for its own custom skills.</p></div></section>")
     secs = []; n = 0
     for L in LABS:
-        rel = f"../labs/{L['slug']}"; blocks = []
+        rel = f"../labs/{L['slug']}"; blocks = []; s_ = C.stage_of(L['num'])
+        if L['num'] == s_['units'][0]: secs.append(f"<div class='topic' id='topic-{s_['num']}'><p class='k'>Topic {s_['num']} of 3 · Day {s_['day']}</p><h2>{e(s_['title'])}</h2><p>{e(s_['pitch'])}</p><p><b>Software:</b> {e(s_['software'])}. <b>You leave with:</b> {e(s_['outcome'])}.</p></div>")
         for i, st in enumerate(L["steps"], 1):
             if st.get("prompt"):
                 n += 1
@@ -123,7 +128,7 @@ def prompts_page():
                               + (f"<p>Optional check, in a terminal from the lab folder: <code>{e(st['cmd'])}</code></p>" if st.get("cmd") else "")
                               + (f"<p class='exp'>✓ {e(st['expect'])}</p>" if st.get("expect") else "") + "</div>")
             if st.get("shot"): blocks.append(f"<p class='shot'>📸 Screenshot for {e(L['shot'])}: you will paste it into your Practical Exam paper.</p>")
-        secs.append(f"<section class='lab' id='lab-{L['code']}'><p class='k'>{L['label']} · Topic {L['topic']} · Day {L['day']} · {L['minutes']} min · {L['lo']}"
+        secs.append(f"<section class='lab' id='lab-{L['code']}'><p class='k'>{L['label']} · Topic {C.UNIT_LABEL[L['topic']]} · Day {L['day']} · {L['minutes']} min · {L['lo']}"
                     + (f" · {e(L['shot'])}" if L.get("shot") else "") + f"</p><h2>{e(L['title'])}</h2><p class='hook'>{e(L['hook'])}</p>"
                     f"<p class='files'><a href='{rel}/LAB-{L['code']}-Instructions.pdf'>Instructions PDF</a> · <a href='{rel}/data/'>Data</a> · <a href='{rel}/scripts/'>Checkers</a></p>" + "".join(blocks) +
                     challenge_html(L) + f"<p class='check'><b>Checkpoint:</b> {e(L['check'])}</p><p><a href='#top'>Back to the top</a></p></section>")
@@ -131,6 +136,7 @@ def prompts_page():
 <title>Lab Prompts | {e(C.TITLE)}</title><style>{CSS}
 .wrap{{max-width:900px;padding:24px 16px 70px}}nav{{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule);display:flex;gap:6px;flex-wrap:wrap}}
 nav a{{padding:7px 14px;border:1.5px solid var(--rule);border-radius:22px;text-decoration:none;font-weight:600;color:var(--ink);background:#fff}}nav a:hover{{border-color:var(--acc)}}
+.tn{{align-self:center;font-size:13px;font-weight:700;color:var(--acc);margin-left:6px}}.topic{{background:#21201C;color:#E8E5DE;border-radius:14px;padding:16px 20px;margin:34px 0 0;scroll-margin-top:60px}}.topic h2{{color:#fff;margin:2px 0 6px;font-size:28px}}.topic p{{margin:5px 0}}
 .lab{{padding-top:26px;scroll-margin-top:50px}}.prompt{{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--acc);border-radius:10px;margin:0 0 14px;overflow:hidden}}
 .prompt header{{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}}.ptool{{display:block;font-size:13px;color:var(--muted)}}.prompt pre{{margin:0 14px 12px}}.prompt .exp,.sb{{margin:0 14px 12px;font-size:14.5px}}
 .plain{{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;margin:0 0 14px}}.plain p{{margin:5px 0;font-size:14.5px}}
@@ -144,7 +150,7 @@ nav a{{padding:7px 14px;border:1.5px solid var(--rule);border-radius:22px;text-d
 This page also works offline: open <code>prompts/index.html</code> from the downloaded course folder.</p>
 <div class="intro"><b>Get the lab folders first.</b> Download the course folder from the LMS, or <a href="{C.REPO_URL}/archive/refs/heads/main.zip">download the course ZIP</a>, and unzip it.
 Each folder under <code>labs/</code> holds the instructions as a PDF, the data, optional checkers and an empty <code>outputs/</code> folder for your work.<br>
-<b>Four screenshots and two videos feed the Practical Exam.</b> Look for 📸 in Labs 2, 3, 4 and 5: Lab 2 for Task 1, Lab 3 for Task 2, Lab 4 for Task 3 (with your clip), Lab 5 for Task 4 (with your episode).<br><b>Every lab ends with a challenge.</b> The trainer shows a prompt, then you write your own, capture the result and keep it.</div>
+<b>Three topics, three Practical Exam tasks.</b> Look for 📸: Lab 3 for Task 1 (with your Pre-Production Pack), Lab 4 for Task 2 (with your clip), Lab 5 for Task 3 (with your episode).<br><b>Every lab ends with a challenge.</b> The trainer shows a prompt, then you write your own, capture the result and keep it.</div>
 <nav aria-label="Labs">{nav}</nav>{skills_html}{''.join(secs)}
 <p class="foot">{e(SYNTH)}<br>{e(FOOT)}</p></main><div id="status" role="status" aria-live="polite"></div>
 <script>

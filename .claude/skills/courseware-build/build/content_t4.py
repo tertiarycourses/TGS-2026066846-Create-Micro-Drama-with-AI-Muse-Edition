@@ -32,7 +32,7 @@ A = [
                                     "One bulb, teal shadows: the mood of the whole series"]),
       tip="A good prompt reads like a row of your shot list, because it is one.",
       x="Compare two prompts for the same shot. The vague prompt leaves framing, light, expression and even the number of people to the model. The five-part prompt fixes each of them, "
-        "and it reads like a row of the shot list. That is the point of yesterday's planning: the shot list is the prompt, written early."),
+        "and it reads like a row of the shot list. That is the point of planning: the shot list is the prompt, written early."),
  dict(k="flow", t="One Face Across Every Shot: the Character Sheet Method", s="Most AI micro dramas break here. Five habits hold a character together.",
       steps=[("user", "Generate one sheet", "Front without the head, back and a face close-up, one outfit, plain grey."),
              ("image", "Attach it every time", "Use it as the reference or start image for every shot of that character."),
@@ -157,18 +157,18 @@ _after(A, "One Face Across Every Shot: the Character Sheet Method",
       steps=[("Places: empty, with their light", "No people; they come from their own sheets. Write the light under each place."),
              ("Three-quarter view if you can", "The lobby shows more of its room than the straight-on boardroom, so the model guesses less."),
              ("Props: every angle, every state", "TinSheet: closed, open, the gap in the cards, the torn half card. The silver watch gets a close-up."),
-             ("One name, one order, one log", "Attach the place, then people, then props. Log each sheet with its prompt.")],
+             ("One name, one order, one log", "Attach the person, then the place, then the prop. Log each sheet with its prompt.")],
       label="LahLah Drama · Locations, The Last Cup", src=APP25,
       x="The screen shows the four places of The Last Cup in LahLah Drama: the office lobby, the boardroom, the coffee stall and the office pantry. Each one is empty and has its light written under it, so every shot in that room is lit the same way. "
         "Anything that appears in more than one shot gets its own reference picture. Locations are generated empty, because the people come from their own sheets. A three-quarter view shows more of the layout than a straight-on view, "
         "so the model guesses less when the camera angle changes. In your series, ShopNight is the counter, the mosaic floor and one bulb. A prop sheet shows the object from every angle and in every state it appears in, such as "
         "the tin closed, open and with the missing card. Small details, such as Mei Lin's silver watch or Vivian's jade bangle, get a separate close-up. Give each reference one name: MeiLinFace, MeiLinSheet, TinSheet, ShopNight. Name it when you attach it; in the prompt, say what it shows. "
-        "Attach them in the same order every time: the location, then the people, then the props. Each sheet is a row in the Prompt Log, with its prompt and the version you accepted."))
+        "Attach them in the same order every time: the person, then the place, then the prop, as LahLah Drama numbers them. Each sheet is a row in the Prompt Log, with its prompt and the version you accepted."))
 
 _after(B, "Voice, Dialogue and Sound: Generate What the Ear Expects",
  dict(k="table", t="Cinematic Prompting: Beyond the Five Parts", s="Keep the five-part prompt. Add these lines when the shot has people, speech or a move.",
       head=["Add", "What it does", "Example for Episode 1"],
-      body=[("REFERENCES", "Numbers the attached sheets, by content", "Image 1 is the shop, Image 2 the woman, Image 3 the tin"),
+      body=[("REFERENCES", "Numbers the attached sheets, by content", "Image 1 is the woman, Image 2 the shop, Image 3 the tin"),
             ("CAST", "Names everyone, then closes the door", "Mei Lin, and nobody else"),
             ("CAMERA", "One move, one lens", "Slow push-in, 50mm, ends on her eyes"),
             ("AUDIO", "Sound only, never speech", "Room tone, a distant motorbike, no music, no speech"),

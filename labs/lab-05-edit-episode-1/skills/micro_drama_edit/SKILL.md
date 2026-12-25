@@ -4,7 +4,7 @@ Separate clips become one episode when the cuts, the sound and the look agree. C
 
 ## Choose the route
 
-- A. LahLah Video (the course route). You edit. LahLah Drama sends the clips, captions and end card to the timeline in one press. Task 4 asks for a screenshot of YOUR editing timeline with the episode in the preview: use A or B.
+- A. LahLah Video (the course route). You edit. LahLah Drama sends the clips, captions and end card to the timeline in one press. Task 3 asks for a screenshot of YOUR editing timeline with the episode in the preview: use A or B.
 
 - B. CapCut by hand. You edit. A good second choice if you know CapCut or cannot install LahLah Video.
 
@@ -29,7 +29,7 @@ Details, timings and settings are in `references/cinematic-finishing.md`.
 1. Open LahLah Video and switch on Settings, API, Allow API control (once). In LahLah Drama press Export, add your clips in step 3, then press **Open episode 1 in LahLah Video**. Every shot lands on the timeline in order, with the captions from the script and the end card.
 2. No LahLah Drama? `muse_video` writes `lahlah-edit.json` (schema `lahlah-edit/1`) next to the clips. In LahLah Video use File > Open edit... and choose it.
 3. Muse cannot reach an app on your own computer, so you edit yourself. Drag a clip's edge to trim, press S to split, right-click a clip for a freeze frame, and give the last shot the Noir look. The command bar also takes plain words ("split here", "add text 'MEI LIN' at 3 seconds").
-4. Check the frame at the hook (t = 1), each name card and the last frame. Export, Download MP4, 1080p, 30 fps. Screenshot the timeline with the episode in the preview (Practical Exam Task 4).
+4. Check the frame at the hook (t = 1), each name card and the last frame. Export, Download MP4, 1080p, 30 fps. Screenshot the timeline with the episode in the preview (Practical Exam Task 3).
 5. Prefer CapCut? LahLah Video has a button that hands the trimmed clips and a captions file to CapCut.
 
 ## Route B: CapCut by hand
@@ -41,7 +41,7 @@ Details, timings and settings are in `references/cinematic-finishing.md`.
 5. Flashback: Effects > a soft glow or dream filter on the flashback clips, and a white flash transition in and out.
 6. Last shot: freeze frame on the face, Adjust > Saturation all the way down, 2 s, then the typed end card.
 7. Audio: voices, room tone, SFX, music under the voices.
-8. Export 1080p, 30 fps, MP4. Screenshot the timeline with the episode in the preview (Practical Exam Task 4).
+8. Export 1080p, 30 fps, MP4. Screenshot the timeline with the episode in the preview (Practical Exam Task 3).
 
 ## Route C: entirely in Muse
 
@@ -63,7 +63,7 @@ Report the duration, resolution, loudness and the exact ffmpeg commands, and giv
 3. **Fix in plain words, one change at a time**: "Move the line 0.4 s later so it starts when her lips move." Muse re-renders only what changed.
 4. Exact commands for the freeze-frame ending, white flashes, name cards, captions and music ducking are in `references/ffmpeg-recipes.md`. Paste a recipe into the chat when you want a specific effect. `scripts/burn_text.py` is the fallback when an ffmpeg build lacks `drawtext` and libass (Muse's build has libass).
 
-For the Practical Exam, open Muse's export (or the clips) in LahLah Video or CapCut and screenshot that timeline (Task 4 asks for YOUR editing timeline).
+For the Practical Exam, open Muse's export (or the clips) in LahLah Video or CapCut and screenshot that timeline (Task 3 asks for YOUR editing timeline).
 
 ## The edit decision list (course format)
 

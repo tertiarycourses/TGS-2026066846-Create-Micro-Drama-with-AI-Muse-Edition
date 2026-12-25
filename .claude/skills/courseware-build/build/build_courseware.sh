@@ -27,6 +27,7 @@ for f in "$LP" "$LG"; do "$SOFFICE" --headless --convert-to pdf --outdir "$CW" "
 "$PY" "$HERE/inject_toc.py" "$LP" "${LP%.docx}.pdf" 2
 "$PY" "$HERE/inject_toc.py" "$LG" "${LG%.docx}.pdf" 2
 for f in "$LP" "$LG"; do "$SOFFICE" --headless --convert-to pdf --outdir "$CW" "$f" >/dev/null 2>&1; done
+"$PY" "$HOME/.claude/skills/wsq-courseware/scripts/toc_settle.py" "$LP" "$LG"
 echo "==> Gates"
 "$PY" "$HOME/.claude/skills/wsq-courseware/scripts/front_matter_check.py" "$CW" || true
 "$PY" "$HOME/.claude/skills/tertiary-ppt-design/ensure_transitions.py" "$PPT" --check || true

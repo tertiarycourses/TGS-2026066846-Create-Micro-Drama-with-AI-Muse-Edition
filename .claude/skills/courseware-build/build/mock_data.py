@@ -268,8 +268,8 @@ _P2 = ("REFERENCES: Image 1 = TinSheet v2, Image 2 = ShopNight. SHOT TYPE: extre
        "AVOID: handwriting, readable text, extra fingers, camera shake.")
 _P3 = _P2.replace("REFERENCES: Image 1 = TinSheet v2, Image 2 = ShopNight.", "REFERENCES: Image 1 is the dented floral tin, Image 2 is the empty shop.")
 _PM = ("REFERENCES: Image 1 = ShopNight, Image 2 = MeiLinSheet v2, Image 3 = TinSheet. SHOT TYPE: close-up, slow push-in, vertical 9:16, face in the upper third of the frame. "
-       "SUBJECT: the same woman as Image 2: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch. ACTION: she looks down at the tin from Image 3, then up towards the door, breathing out once. "
-       "LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 1. STYLE: photorealistic drama, shallow depth of field, 35mm film grain. "
+       "SUBJECT: the same woman as Image 1: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch. ACTION: she looks down at the tin from Image 3, then up towards the door, breathing out once. "
+       "LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 2. STYLE: photorealistic drama, shallow depth of field, 35mm film grain. "
        "CAST: Mei Lin, and nobody else. AVOID: a second person, a change of outfit or hairstyle, text on screen, looking into the lens.")
 _PD = ("SHOT TYPE: medium shot, static camera, vertical 9:16, his face in the upper third. SUBJECT: a man, 30, short hair, white shirt, lanyard, property folder under one arm, and nobody else. "
        "ACTION: he steps through a half-open shutter and holds out a blank sheet of paper; his lips move as if saying one short line. LIGHTING: blue streetlight behind him, warm bulb on his face. "
@@ -448,7 +448,7 @@ viewed vs swiped away      retention at second 3: the share of viewers who staye
 completion rate            retention at the last second of the episode.
 engagement rate            (likes + comments + shares) divided by views.
 follow rate                follows divided by views.
-steepest drop              the largest fall in retention across any 6-second window AFTER second 3.
+steepest drop              the largest fall in retention across any 6-second window that starts at second 4 or later.
                            The fall in the first three seconds is the swipe decision; it is read separately as viewed vs swiped away.
 
 HOW TO READ A DROP
@@ -464,7 +464,7 @@ PLAN_HEAD = ["kind", "finding", "evidence", "cause", "change_for_episode_4", "ho
 PLAN_T = _csv([PLAN_HEAD, ["STRUCTURE", "", "", "", "", ""], ["SCRIPT", "", "", "", "", ""], ["EDIT", "", "", "", "", ""]])
 PLAN_REF = _csv([PLAN_HEAD,
  ["STRUCTURE", "Episode 2 lost 11 points in 6 seconds and finished at 33% completion; Episode 3 kept only 52% at second 4", "Ep 2, seconds 28 to 34; Ep 3, seconds 0 to 4", "the turn arrives at second 40 after 37 seconds with no new information; a recap card delays the hook of Episode 3",
-  "Land the turn of Episode 4 by second 25: open on Darren tasting with no recap card, and reveal the buyer's name at second 22", "Episode 4 completion rate 38% or higher; viewed vs swiped away 65% or higher at second 3"],
+  "Land the turn of Episode 4 by second 25: open on Darren tasting with no recap card, and reveal the buyer's name at second 22", "Episode 4 completion rate 41% or higher, the level of Episode 1; viewed vs swiped away 65% or higher at second 3"],
  ["SCRIPT", "Episode 1 lost 11 points in 6 seconds", "Ep 1, seconds 13 to 19", "the voice-over explains what the 1978 photograph already shows",
   "Cut every line that describes the picture; give the photograph 4 seconds with one line of 6 words or fewer", "no 6-second window in Episode 4 loses more than 6 points"],
  ["EDIT", "Episode 3 lost 9 points in 6 seconds", "Ep 3, seconds 43 to 49", "music drowns the dialogue and captions are missing",

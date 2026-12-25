@@ -7,7 +7,7 @@ Nine custom skills that carry the course method into Meta Muse: write the story,
 | `micro_drama_showrunner` | Runs the show: the show folder, the continuity notes, "make episode N" every day, and two hard stops (storyboard review, clip list approval) | all |
 | `micro_drama_story` | Logline, tropes, three characters with a signature detail and a voice card, the six-episode arc, hook / context / escalation / cliffhanger, the five story rules check | Lab 2, Lab 3 |
 | `muse_storyboard` | The nine-column shot list, camera angles and moves, one Muse Image frame per shot, the board page, review before any video | Lab 3 |
-| `muse_reference_sheets` | Character sheets (front with the head left out, back, face close-up on grey), looks, prop sheets with every state, empty location plates, with Muse Image | Lab 4 |
+| `muse_reference_sheets` | Character sheets (front with the head left out, back, face close-up on grey), looks, prop sheets with every state, empty location plates, with Muse Image | Lab 3 |
 | `muse_video` | Muse Video clips: five-part prompts, one shot per clip, the sheets attached, no speech in the clip, one change per version, the Prompt Log | Lab 4 |
 | `muse_voice` | One fixed voice per character; every line as its own MP3, dubbed in the edit | Lab 4 |
 | `micro_drama_edit` | LahLah Video, CapCut, or all in Muse with ffmpeg on its own computer; the cinematic finish: freeze-frame cliffhanger, name cards, captions above the buttons, white-flash flashbacks, music under the voices | Lab 5 |

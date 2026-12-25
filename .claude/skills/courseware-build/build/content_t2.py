@@ -67,10 +67,10 @@ B = [
       head=["Character", "Wants", "Blocked by", "Flaw", "Recognised in one second by"],
       body=[(n, w, o, f.split(":")[0], lk.split(", ", 1)[1]) for r, n, w, o, f, lk, fl in _CH],
       colw=[1.6, 2.5, 3.0, 2.0, 3.0],
-      tip="Want is what the camera can show them chasing. Flaw is what must change by the last episode. The look feeds your character sheet in Lab 4.",
+      tip="Want is what the camera can show them chasing. Flaw is what must change by the last episode. The look feeds your character sheet in Lab 3.",
       x="A micro drama character is built from three facts. The want is what we see them chase. The obstacle is what blocks them. The flaw is the weakness the story presses on, "
         "and for the lead it must cause a setback before it is overcome. Add a look that identifies the character in one second: hair, clothes and one signature prop. "
-        "That look is what you will give the image model tomorrow."),
+        "That look is what you will give the image model in Lab 3."),
  dict(k="rows", t="Conflict Needs an Opponent Who Is Right", dark=True,
       s="Stakes rise when both sides have a case. A villain who is simply bad gives you one episode.",
       items=[("scale", "Give the opponent a fair claim", "Vivian was Ah Ma's apprentice for nine years. She believes the recipe was promised to her."),
@@ -203,7 +203,7 @@ _after(B, "Four Honest Cliffhangers and Three That Cheat",
       items=[("One detail nobody else has", "Mei Lin's thin silver watch. Vivian's jade bangle. Darren's lanyard and property folder.", "star"),
              ("A voice card", "Mei Lin: quick, flat, clipped. Vivian: low, slow, every word placed. The voice tells us who is good.", "chat"),
              ("The same words every time", "Write the look once and paste it into every prompt, word for word. Change nothing between scenes.", "file")],
-      tip="The voice card stays the same in every scene; only the emotion is pushed up or down. The look feeds your character sheet in Lab 4.",
+      tip="The voice card stays the same in every scene; only the emotion is pushed up or down. The look feeds your character sheet in Lab 3.",
       x="A viewer must recognise each character in one second, and an AI video model needs help to keep them the same. Give every character one signature detail that nobody else "
         "in the story has, and a voice card: a short description of how they sound, which also tells the viewer who is good and who is not. Write both once and reuse them word "
         "for word in every prompt, changing only the emotion for the scene."))

@@ -15,7 +15,7 @@ SHORT_TITLE  = "Create Micro Drama with AI - Muse Edition"   # used in output fi
 EDITION      = "Muse Edition"                         # Meta Muse replaces Claude + Higgsfield; TITLE, LOs and timings unchanged
 COURSE_CODE  = "TGS-2026066846"
 COURSE_TYPE  = "CASL"                                 # TGS- code: built to the WSQ house standard, no SoA, LO-mapped
-VERSION      = "v2.1"                                 # Muse Edition numbering, kept in step with the main course v3.0
+VERSION      = "v3.0"                                 # Muse Edition (the default edition); same content as the main course v4.0
 VERSION_DATE = "25 December 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
@@ -49,7 +49,7 @@ LO_SHORT = ["Explain the format", "Construct the story", "Script and plan shots"
 LO_ICON  = ["phone", "book", "pen", "wand", "film", "chart"]
 LO_ASSESSED = ["Written Exam", "Practical Exam", "Practical Exam", "Practical Exam", "Practical Exam", "Written Exam"]
 
-# ------------------------------------------------------------------ topics (CP Section 3B: one topic per LO, 140 minutes each)
+# ------------------------------------------------------------------ topics (CP Section 3B: one unit per LO; taught as the parts of three topics, see STAGES)
 TOPICS = [
  dict(num=1, day=1, lo="LO1", title="The Micro Drama Format", short="The format", icon="phone",
       pitch="Eleven billion dollars of one-minute stories. Learn the rules of the format before you break one.",
@@ -66,14 +66,15 @@ TOPICS = [
              "Conflict, stakes and escalation across episodes",
              "Constructing the hook, the turn and the cliffhanger"]),
  dict(num=3, day=1, lo="LO3", title="Scripting and Shot Planning", short="Script and shots", icon="pen",
-      pitch="A picture takes seconds, a clip takes minutes. Plan every angle and close-up on paper first.",
+      pitch="A picture takes seconds, a clip takes minutes. Plan every angle, every face and every prompt before you film.",
       items=["Writing dialogue that carries story at speed",
              "Episode beat sheets and scene breakdowns",
              "Shot lists and storyboards for vertical framing",
              "Planning coverage: what must be generated and what can be implied",
-             "Writing to what AI tools can and cannot produce"]),
+             "Writing to what AI tools can and cannot produce",
+             "The character set, the location set and one prompt for every shot"]),
  dict(num=4, day=2, lo="LO4", title="Generating Assets with AI", short="AI assets", icon="wand",
-      pitch="One face, every shot. Character sheets, props and places first, then the clips.",
+      pitch="One prompt, one shot, one clip. The faces and the places were decided yesterday, so today you only film.",
       items=["Prompting for video: shot type, subject, action, lighting and style",
              "Prompting for images, backplates and character consistency across shots",
              "Generating voice, dialogue and sound with AI tools",
@@ -94,8 +95,33 @@ TOPICS = [
              "Reading where an audience dropped off and why",
              "Determining what to change in the next episode or series"]),
 ]
-DAY_THEMES = {1: "the format, the story and the script (Topics 1 to 3, Labs 1 to 3)",
-              2: "AI assets, the edit and the numbers (Topics 4 to 6, Labs 4 to 6), then assessment"}
+# ------------------------------------------------------------------ the three topics (course owner, 25 Dec 2026)
+# The course is taught as three topics that follow a real production. The six content units above are their parts:
+# every CP topic item and every LO is still taught, in the same order.
+STAGES = [
+ dict(num=1, key="s1", title="Pre-Production", units=[1, 2, 3], day=1, minutes=420, software="LahLah Drama", icon="book",
+      los="LO1, LO2, LO3 (and the prompt part of LO4)",
+      pitch="Decide everything on paper. Leave with a prompt for every shot, a character set and a location set.",
+      outcome="The Pre-Production Pack: one prompt for every shot, the character set and the location set"),
+ dict(num=2, key="s2", title="Production", units=[4], day=2, minutes=140, software="Meta Muse (default), Higgsfield or ChatGPT", icon="wand",
+      los="LO4",
+      pitch="Turn each prompt into a clip. Attach the character set and the location set, judge the result, change one thing.",
+      outcome="One accepted clip for every shot, with a Prompt Log"),
+ dict(num=3, key="s3", title="Post-Production", units=[5, 6], day=2, minutes=280, software="LahLah Video", icon="film",
+      los="LO5, LO6",
+      pitch="Stitch the shots, cut to the beat, check the quality, then publish and read the numbers.",
+      outcome="A finished episode that passes the quality check, ready to publish, and three changes for the next one"),
+]
+UNIT_LABEL = {1: "1A", 2: "1B", 3: "1C", 4: "2", 5: "3A", 6: "3B"}
+def stage_of(n): return next(s for s in STAGES if n in s["units"])
+for _tp in TOPICS:
+    _tp["stage"] = stage_of(_tp["num"]); _tp["label"] = UNIT_LABEL[_tp["num"]]
+def kicker(n): return f"Topic {UNIT_LABEL[n]} · {stage_of(n)['title']} · {TOPICS[n - 1]['lo']}"
+def unit_name(n):
+    """'Topic 1A · Pre-Production: The Micro Drama Format'"""
+    s = stage_of(n); return f"Topic {UNIT_LABEL[n]} · {s['title']}: {TOPICS[n - 1]['title']}"
+DAY_THEMES = {1: "Topic 1, Pre-Production: format, story, script, shots, character set, location set and prompts (Labs 1 to 3)",
+              2: "Topic 2, Production (Lab 4) and Topic 3, Post-Production (Labs 5 and 6), then assessment"}
 DAY_HOURS = {1: ("9:00 AM", "5:00 PM"), 2: ("9:00 AM", "7:00 PM")}
 
 # ------------------------------------------------------------------ instructional methods (CP Section 3C: minutes per day)
@@ -104,14 +130,15 @@ METHOD_MIN_PER_DAY = {"IP": 140, "DM": 110, "DP": 100, "DI": 70}      # = 420 in
 MODE_OF_TRAINING = "Classroom Facilitated Training"
 
 # ------------------------------------------------------------------ schedule
-# The CP fixes six 140-minute topics (two 70-minute segments each), two 15-minute session breaks and a
+# Three topics: Pre-Production 420 minutes (Day 1), Production 140 and Post-Production 280 (Day 2). The six parts are taught in
+# two segments each; Topic 1C runs longer because it ends with the whole Pre-Production Pack. Two 15-minute session breaks and a
 # 30-minute lunch a day, and 2 x 60 minutes of assessment on Day 2. Inside each topic the minutes per
 # method are chosen so that every day totals IP 140, DM 110, DP 100, DI 70 (asserted below).
 # Pattern per topic: segment 1 = IP, DI, DM; segment 2 = IP, DM, DP (the lab), DI (peer critique).
 _SPLIT = {  # topic: (seg1 IP, DI, DM), (seg2 IP, DM, DP, DI)
-    1: ((35, 15, 20), (15, 15, 30, 10)),   # IP 50, DM 35, DP 30, DI 25
-    2: ((30, 10, 30), (15, 10, 35, 10)),   # IP 45, DM 40, DP 35, DI 20
-    3: ((30, 15, 25), (15, 10, 35, 10)),   # IP 45, DM 35, DP 35, DI 25
+    1: ((35, 15, 20), (10, 10, 25, 5)),    # 120 minutes
+    2: ((30, 10, 20), (15, 15, 30, 10)),   # 130 minutes
+    3: ((30, 15, 25), (20, 20, 45, 15)),   # 170 minutes
     4: ((30, 10, 30), (15, 10, 35, 10)),
     5: ((30, 15, 25), (15, 10, 35, 10)),
     6: ((35, 15, 20), (15, 15, 30, 10)),
@@ -130,30 +157,30 @@ _ROWS = {
      "The trainer turns the Ondeh Days brief into a logline, a character sheet (want, obstacle, flaw) and a six-episode arc with an AI writing partner, then brings the bible into LahLah Drama",
      "Conflict, stakes and escalation across episodes; constructing the hook, the turn and the cliffhanger; the five story rules; good practice for episodes; every cliffhanger is the next hook; character signature details and voice cards",
      "The trainer rewrites one weak cliffhanger three ways and checks the arc with arc_check.py; prompt demonstration: three honest endings",
-     "Lab 2: Series bible. Build the logline, characters and six-episode arc for The Kueh Heiress in LahLah Drama, then write your own prompt for a stronger ending (PP Task 1 evidence: the series bible)",
+     "Lab 2: Series bible. Build the logline, characters and six-episode arc for The Kueh Heiress in LahLah Drama, then write your own prompt for a stronger ending (part of the Pre-Production Pack)",
      "Lab 2 debrief: peer critique of two series bibles. Where does the cliffhanger frustrate instead of pull?"],
  3: ["Series, episode, scene, shot and prompt: what each level decides; writing dialogue that carries story at speed; episode beat sheets and scene breakdowns",
      "Read-aloud test: which line can go? Class cuts an 85-word scene to 45 words",
      "The trainer turns the Episode 1 arc row into a timed beat sheet and a vertical shot list, marking each shot generate or imply, on the Scripts and Shots pages of LahLah Drama",
-     "Shot lists and storyboards for vertical framing: shot sizes, close-ups on the face for tension, camera angles and moves; good practice for scenes, storyboards and shots; planning coverage; writing to what AI tools can and cannot produce",
-     "The trainer rewrites two shots the tools cannot produce into shots they can, then runs shot_check.py and builds the storyboard in LahLah Drama; prompt demonstration: one flat row into a filmable shot",
-     "Lab 3: Script and shot list. Write the Episode 1 script and shot list, see the storyboard, then write your own prompt to rescue one shot (PP Task 2 evidence: the shot list)",
-     "Lab 3 debrief and Day 1 recap: swap shot lists and mark any shot your partner cannot generate"],
- 4: ["Review of Day 1. Prompting for video: shot type, subject, action, lighting and style; character, prop and location reference sheets (front without the head, back, face close-up) for consistency across shots",
+     "Shot lists and storyboards for vertical framing; planning coverage; writing to what AI tools can and cannot produce; prompting for video in five parts: shot type, subject, action, lighting and style; prompting for images: the character set and the location set that keep every shot the same",
+     "The trainer finishes the pre-production of The Last Cup in LahLah Drama: one character sheet, one empty location, then one clear prompt for every shot; the Pre-Production check",
+     "Lab 3: The Pre-Production Pack. Write the Episode 1 script and shot list, make the character set and the location set, and leave LahLah Drama with one prompt for every shot (PP Task 1 evidence)",
+     "Lab 3 debrief and Day 1 recap: swap packs. Could your partner film your episode from the pack alone?"],
+ 4: ["Review of Day 1. From pack to picture: how the prompt, the character set and the location set go into the video tool together; choosing the tool: Muse (default), Higgsfield or ChatGPT",
      "Where does AI video break the illusion? Class ranks four flaws by what a viewer will forgive",
-     "The trainer takes the prompts from LahLah Drama into Muse, generates a character sheet and Shot 1, and logs each refinement in the Prompt Log",
+     "The trainer takes the prompts from LahLah Drama into Muse, attaches the character set and the location set, generates Shot 1, and logs each refinement in the Prompt Log",
      "Generating voice, dialogue and sound; cinematic prompting and the Muse workflow (Muse Image, Muse Video, Muse voices); refining prompts until an asset matches the script; rights, likeness and disclosure",
      "The trainer generates one voice line and a room tone, fills in the disclosure row, and puts the finished clips back into LahLah Drama",
-     "Lab 4: Generate the assets. Character sheet, backplate and voice for Episode 1, then one shot from a prompt you write yourself, with a Prompt Log (PP Task 3 evidence)",
+     "Lab 4: Film the shots. Turn the prompts, the character set and the location set into clips, refine one shot, make the voices, then one shot from a prompt you write yourself, with a Prompt Log (PP Task 2 evidence)",
      "Lab 4 debrief: show your worst first result and the change that fixed it"],
  5: ["Assembly editing: building the episode from generated assets; pace, rhythm and cutting to sustain retention",
      "Same shots, two cuts: which one holds you? Class compares a slow cut and a tight cut",
      "The trainer sends Episode 1 from LahLah Drama to LahLah Video with one button: rough cut, trim to the beat sheet, fix one continuity break",
      "Continuity across shots generated separately; sound design, music and dialogue mixing; colour, cinematic effects (freeze-frame cliffhanger, flashback flash, name cards) and titling; editing in LahLah Video, CapCut or entirely in Muse",
-     "The trainer adds captions inside the safe zone, balances dialogue against music and exports the episode; prompt demonstration: a cutaway that hides a join",
-     "Lab 5: Edit Episode 1. Assemble, pace, fix continuity, add a cutaway from your own prompt, mix sound, caption and export a vertical episode (PP Task 4 evidence)",
+     "The trainer adds captions inside the safe zone, balances dialogue against music, runs the quality check and exports the episode; prompt demonstration: a cutaway that hides a join",
+     "Lab 5: Edit Episode 1. Stitch the shots, cut to the beat, fix continuity, add a cutaway from your own prompt, mix sound, caption, run the quality check and export (PP Task 3 evidence)",
      "Lab 5 debrief: screening and peer critique of two rough cuts"],
- 6: ["Export from LahLah Video to YouTube, TikTok, Instagram or an MP4; platform delivery requirements; titles, covers and trailers, captions and hooks; free-teaser and paid-episode monetisation; retention curves, completion rate and engagement metrics",
+ 6: ["Finishing the series in LahLah Video: episodes in one video or a playlist, a cover, text and end credits; export to YouTube, TikTok, Instagram or an MP4; platform delivery requirements; titles, covers and trailers, captions and hooks; free-teaser and paid-episode monetisation; retention curves, completion rate and engagement metrics",
      "What does this retention curve say about structure? Class reads two curves",
      "The trainer reads the Episode 1 to 3 analytics pack with retention_report.py and marks each drop on the beat sheet",
      "Reading where an audience dropped off and why; determining what to change in the next episode or series",
@@ -172,7 +199,7 @@ def _build_schedule():
     """rows: (start, end, minutes, kind, text, topic, method)  kind: topic/demo/lab/discuss/break/lunch/assess"""
     kindof = {"IP": "topic", "DM": "demo", "DP": "lab", "DI": "discuss"}
     out = {}
-    plan = {1: [(1, 0), "break", (1, 1), (2, 0), "lunch", (2, 1), "break", (3, 0), (3, 1)],
+    plan = {1: [(1, 0), "break", (1, 1), (2, 0), "lunch", (2, 1), (3, 0), "break", (3, 1)],
             2: [(4, 0), "break", (4, 1), (5, 0), "lunch", (5, 1), "break", (6, 0), (6, 1), "wa", "pp"]}
     for day, items in plan.items():
         now = 9 * 60; rows = []
@@ -198,7 +225,7 @@ ASSESSMENT = dict(
     practical="Practical Exam: Practical Performance Assessment (PP). 60 minutes, individual. Evidences LO2, LO3, LO4 and LO5.",
     ratio="1 assessor to 20 candidates",
     note="A minimum of 75% attendance is required to be eligible for assessment and funding.",
-    wa_los=["LO1", "LO6"], pp_los=["LO2", "LO3", "LO4", "LO5"],
+    wa_los=["LO1", "LO6"], pp_los=["LO2, LO3", "LO4", "LO5"],      # one Practical Exam task for each topic (course owner, 25 Dec 2026)
 )
 SCHEDULE = _build_schedule()
 
@@ -207,17 +234,17 @@ for _d in (1, 2):
     _m = {k: sum(r[2] for r in SCHEDULE[_d] if r[6] == k) for k in METHODS}
     assert _m == METHOD_MIN_PER_DAY, (_d, _m)
     assert sum(r[2] for r in SCHEDULE[_d] if r[3] in ("break", "lunch")) == 60
-for _tp in TOPICS:
-    assert sum(r[2] for d in SCHEDULE for r in SCHEDULE[d] if r[5] == _tp["num"]) == 140, _tp["num"]
+for _tp in TOPICS: _tp["minutes"] = sum(r[2] for d in SCHEDULE for r in SCHEDULE[d] if r[5] == _tp["num"])
+for _s in STAGES: assert sum(TOPICS[u - 1]["minutes"] for u in _s["units"]) == _s["minutes"], _s["title"]
 assert sum(r[2] for d in SCHEDULE for r in SCHEDULE[d] if r[3] not in ("break", "lunch")) == 960   # CP Section 3, cell B4
 assert SCHEDULE[1][-1][1] == "5:00 PM" and SCHEDULE[2][-1][1] == "7:00 PM"
 
 def segments(day):
-    """The CP's own lesson-plan rows: 70-minute topic segments, breaks and assessment (for the deck's LP slide)."""
+    """Topic segments, breaks and assessment (for the deck's LP slide)."""
     rows = []; cur = None
     for a, b, m, kind, text, tn, meth in SCHEDULE[day]:
         if tn:
-            if cur and cur["tn"] == tn and cur["mins"] < 70:
+            if cur and cur["tn"] == tn and meth != "IP":   # every segment opens with a presentation
                 cur["end"] = b; cur["mins"] += m
             else:
                 cur = dict(start=a, end=b, mins=m, tn=tn, kind="topic"); rows.append(cur)

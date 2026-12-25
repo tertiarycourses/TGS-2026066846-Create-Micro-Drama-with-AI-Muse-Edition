@@ -3,7 +3,7 @@
 
 House format: cover page, Document Version Control Record, TOC, Arial 11pt, colour-coded day tables.
 Every duration, method and assessment mode comes from the Course Proposal through course_data.py, and the
-builder asserts the totals (per topic 140 min, per day IP 140 / DM 110 / DP 100 / DI 70, course 960 min)."""
+builder asserts the totals (per topic 420, 140 and 280 min, per day IP 140 / DM 110 / DP 100 / DI 70, course 960 min)."""
 import json, os, sys
 from docx import Document
 from docx.shared import Pt, RGBColor
@@ -31,7 +31,7 @@ HEADER_FILL = "1F6FEB"; TOPIC_FILL = "E8F0FE"; BREAK_FILL = "FFF4E5"; LUNCH_FILL
 KIND_FILL = {"topic": TOPIC_FILL, "demo": None, "discuss": "F3F5F8", "lab": LAB_FILL, "break": BREAK_FILL, "lunch": LUNCH_FILL, "assess": ASSESS_FILL}
 
 def rng(a, b):
-    x, y = MAP[a], MAP[b] - 1
+    x, y = MAP.get(a, a), MAP[b] - 1
     return str(x) if x >= y else f"{x}–{y}"
 
 def slides_for_rows(day):
@@ -41,8 +41,9 @@ def slides_for_rows(day):
         if kind in ("break", "lunch"): out.append("—"); continue
         if kind == "assess": out.append(rng("assess", "end")); continue
         i = seen.get(tn, 0); seen[tn] = i + 1
-        keys = [(f"t{tn}", f"t{tn}disc"), (f"t{tn}disc", f"t{tn}demo1"), (f"t{tn}demo1", f"t{tn}b"), (f"t{tn}b", f"t{tn}demo2"),
-                (f"t{tn}demo2", f"lab{tn}"), (f"lab{tn}", f"lab{tn}end"), (f"t{tn}debrief", f"t{tn}end")]
+        first_ = next((1 if s["num"] == 1 else s["key"] for s in C.STAGES if s["units"][0] == tn), f"t{tn}")
+        keys = [(first_, f"t{tn}disc"), (f"t{tn}disc", f"t{tn}demo1"), (f"t{tn}demo1", f"t{tn}b"), (f"t{tn}b", f"t{tn}demo2"),
+                (f"t{tn}demo2", f"lab{tn}"), (f"lab{tn}", f"lab{tn}end"), (f"t{tn}quiz", "assess" if tn == 6 else f"t{tn}end")]
         out.append(rng(*keys[i]))
     return out
 
@@ -92,10 +93,14 @@ H("Learning Outcomes, Topics and Assessment")
 tt = doc.add_table(rows=0, cols=6); tt.style = "Table Grid"
 head_row(tt, ["Day", "LO", "Topic and content", "Lab", "Duration", "Mode of Assessment"])
 for tp in C.TOPICS:
+    st_ = tp["stage"]
+    if tp["num"] == st_["units"][0]:
+        r_ = tt.add_row().cells; m_ = r_[0].merge(r_[5])
+        set_cell(m_, f"Topic {st_['num']}: {st_['title']} ({st_['minutes']} minutes). Software: {st_['software']}. Outcome: {st_['outcome']}.", bold=True, size=10, fill="DCE8FD"); m_.paragraphs[0].paragraph_format.keep_with_next = True
     L = LABS[tp["num"] - 1]; c = tt.add_row().cells
     set_cell(c[0], tp["day"]); set_cell(c[1], tp["lo"], bold=True, fill=TOPIC_FILL)
-    set_cell(c[2], f"Topic {tp['num']}: {tp['title']}. " + "; ".join(tp["items"]) + ".")
-    set_cell(c[3], f"{L['label']}: {L['short']} ({L['minutes']} min)"); set_cell(c[4], "140 min"); set_cell(c[5], C.LO_ASSESSED[tp["num"] - 1])
+    set_cell(c[2], C.unit_name(tp["num"]) + ". " + "; ".join(tp["items"]) + ".")
+    set_cell(c[3], f"{L['label']}: {L['short']} ({L['minutes']} min)"); set_cell(c[4], f"{tp['minutes']} min"); set_cell(c[5], C.LO_ASSESSED[tp["num"] - 1])
 for los, name, mode in [("LO1, LO6", "Written Assessment, Short Answer Questions (WA-SAQ)", "Written Exam"),
                         ("LO2, LO3, LO4, LO5", "Practical Performance Assessment (PP)", "Practical Exam")]:
     c = tt.add_row().cells
@@ -109,8 +114,8 @@ doc.add_paragraph("Minutes per method and per day, as approved in the Course Pro
 mt = doc.add_table(rows=0, cols=4); mt.style = "Table Grid"
 head_row(mt, ["Instructional method", "Day 1", "Day 2", "How it is used in this course"])
 USE = {"IP": "Concept slides with questions to the class; guided viewing of episodes.",
-       "DM": "The trainer works each stage on screen in LahLah Drama, the video tool and LahLah Video, with one prompt demonstration in every topic.",
-       "DP": "Labs 1 to 6: learners work the step, then write a prompt of their own, capture the result and keep the video for the Practical Exam.",
+       "DM": "The trainer works each stage on screen in LahLah Drama, the video tool and LahLah Video, with one prompt demonstration in every part.",
+       "DP": "Labs 1 to 6: learners work the step, then write a prompt of their own, capture the result and keep the file for the Practical Exam. A ten-question quiz on the LMS closes each topic.",
        "DI": "Paired and whole-class judgement calls, and peer critique after every lab."}
 for k, name in C.METHODS.items():
     c = mt.add_row().cells; d = {day: sum(r[2] for r in C.SCHEDULE[day] if r[6] == k) for day in (1, 2)}
@@ -120,7 +125,7 @@ c = mt.add_row().cells; set_cell(c[0], "Total instructional", bold=True); set_ce
 prodoc.set_widths(mt, [1.9, 0.7, 0.7, 3.8])
 
 H("Assessment")
-for a in [C.ASSESSMENT["written"], C.ASSESSMENT["practical"] + " Evidence: one screenshot of the candidate's own work from each of Labs 2, 3, 4 and 5, one clip made from the candidate's own prompt (Lab 4) and the exported episode (Lab 5).",
+for a in [C.ASSESSMENT["written"], C.ASSESSMENT["practical"] + " Evidence: one task for each topic. Task 1, Pre-Production: a screenshot and the Pre-Production Pack (Lab 3). Task 2, Production: a screenshot of the candidate's own prompt with the clip it made (Lab 4). Task 3, Post-Production: a screenshot of the edit with the exported episode (Lab 5).",
           "Both papers are individual and summative, conducted on Day 2 from 5:00 PM, with " + C.ASSESSMENT["ratio"] + ".",
           "Candidates write their answers in the papers provided and upload them to the LMS. The Written Exam is marked against a model answer key and marking rubric. The Practical Exam is submitted as the completed work product and observation record, marked against a performance checklist.",
           "Recovery: assessors may conduct a 1:1 oral clarification of up to 10 minutes, excluded from assessment duration.",
@@ -136,7 +141,8 @@ for day in (1, 2):
     for (start, end, mins, kind, text, tn, meth), s in zip(C.SCHEDULE[day], sl):
         if tn and tn != last_tn:
             tp = C.TOPICS[tn - 1]; r = tbl.add_row().cells; m = r[0].merge(r[5])
-            set_cell(m, f"Topic {tn}: {tp['title']}  ({tp['lo']})", bold=True, size=10, fill="DCE8FD")   # no duration here: cqc_check adds every row of a Time table
+            set_cell(m, f"{C.unit_name(tn)}  ({tp['lo']})", bold=True, size=10, fill="DCE8FD")   # no duration here: cqc_check adds every row of a Time table
+            m.paragraphs[0].paragraph_format.keep_with_next = True      # never leave a topic banner alone at the foot of a page
         last_tn = tn or last_tn
         cells = tbl.add_row().cells; fill = KIND_FILL.get(kind); bold = kind in ("assess", "lab")
         set_cell(cells[0], f"{start} – {end}", bold=bold, fill=fill); set_cell(cells[1], f"{mins} min", fill=fill)
@@ -157,7 +163,7 @@ rt = doc.add_table(rows=0, cols=4); rt.style = "Table Grid"
 head_row(rt, ["Item", "Day 1", "Day 2", "Total"])
 for row in [("Instructional", "420 mins", "420 mins", "840 mins (14 hours)"), ("Assessment", "0 mins", "120 mins", "120 mins (2 hours)"),
             ("Breaks (excluded)", "60 mins", "60 mins", "120 mins"), ("Learning outcomes covered", "LO1, LO2, LO3", "LO4, LO5, LO6", "LO1 – LO6"),
-            ("Topics covered", "T1, T2, T3", "T4, T5, T6", "T1 – T6"), ("Labs", "Labs 1, 2, 3 (100 mins)", "Labs 4, 5, 6 (100 mins)", "6 labs (200 mins)")]:
+            ("Topics covered", "Topic 1, Pre-Production (1A, 1B, 1C)", "Topic 2, Production; Topic 3, Post-Production (3A, 3B)", "3 topics"), ("Labs", "Labs 1, 2, 3 (100 mins)", "Labs 4, 5, 6 (100 mins)", "6 labs (200 mins)")]:
     c = rt.add_row().cells
     for i, v in enumerate(row): set_cell(c[i], v, bold=i == 0, fill=TOPIC_FILL if i == 0 else None)
 prodoc.set_widths(rt, [2.0, 1.6, 1.6, 1.6])

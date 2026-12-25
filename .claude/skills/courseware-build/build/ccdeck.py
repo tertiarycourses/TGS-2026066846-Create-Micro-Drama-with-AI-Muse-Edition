@@ -730,7 +730,7 @@ def trainer_named(D, kicker, name, role, rows_, badges, cert_line, initials="AA"
     text(s, 2.6, 2.12, 0.8, 0.8, initials, 20, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
     text(s, 1.05, 3.02, 3.9, 0.5, name, 20, WHITE, bold=True, font=SERIF, align="c")
     text(s, 1.05, 3.52, 3.9, 0.62, role, 12.5, ACC, align="c")
-    size, gap = 1.16, 0.1
+    size, gap = (1.16, 0.1) if len(badges) < 4 else (0.9, 0.1)      # four badges stay inside the 4.2 in card
     bx = 0.9 + (4.2 - len(badges) * size - (len(badges) - 1) * gap) / 2
     for k, (img, nm) in enumerate(badges):
         pic = s.shapes.add_picture(img, Inches(bx + k * (size + gap)), Inches(1.9 + 3.25), Inches(size), Inches(size)); pic.name = nm

@@ -6,7 +6,7 @@ viewed vs swiped away      retention at second 3: the share of viewers who staye
 completion rate            retention at the last second of the episode.
 engagement rate            (likes + comments + shares) divided by views.
 follow rate                follows divided by views.
-steepest drop              the largest fall in retention across any 6-second window AFTER second 3.
+steepest drop              the largest fall in retention across any 6-second window that starts at second 4 or later.
                            The fall in the first three seconds is the swipe decision; it is read separately as viewed vs swiped away.
 
 HOW TO READ A DROP
